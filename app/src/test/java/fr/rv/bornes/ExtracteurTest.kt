@@ -35,17 +35,20 @@ class ExtracteurTest {
 
     @Test fun puissanceDoublonsEtRegroupement() {
         assertEquals(3, nb(ex("")))
-        assertEquals("22 kW ignoré", 3, nb(ex("LIDL,LIDL,LIDL,Lidl X,r,22,44.0,4.0,FRLDL9\n")))
+        assertEquals("Lidl de toute puissance", 4, nb(ex("LIDL,LIDL,LIDL,Lidl X,r,22,44.0,4.0,FRLDL9\n")))
+        for ((kw, n) in listOf(60 to 3, 99 to 3, 100 to 4, 175 to 4, 176 to 3, 350 to 3))
+            assertEquals("Autres $kw kW", n, nb(ex("Izivia,Izivia,X,Fast,r,$kw,44.0,4.0,FRIZV9\n")))
         assertTrue("même site regroupé", ex("LIDL,LIDL,LIDL,Lidl Lyon,rue B,120,45.8001,4.8,FRLDL002\n").contains("\"120\":2"))
         assertTrue("doublon ignoré", ex("LIDL,LIDL,LIDL,Lidl Lyon,rue B,120,45.8,4.8,FR*LDL*001\n").contains("\"120\":1"))
         assertTrue("watts convertis", ex("LIDL,LIDL,LIDL,Lidl Y,r,150000,44.0,4.0,FRLDL003\n").contains("\"150\":1"))
     }
 
-    @Test fun rueOuMagasinEtComplement() {
-        val ligne = "Ionity,Ionity,Ionity,Hyper,r,150,44.0,4.0,FRION001\n"
-        assertEquals(3, nb(ex(ligne)))
-        assertEquals(3, nb(ex("Total,Total,X,RELAIS MASSY LECLERC,190 avenue du Maréchal Leclerc,150,44.0,4.0,FRTOT001\n")))
-        assertEquals(4, nb(ex("Total,Total,X,E.Leclerc Massy,190 avenue du Maréchal Leclerc,150,44.0,4.0,FRTOT001\n")))
+    @Test fun autresEtComplement() {
+        val leclerc = ex("Total,Total,X,Massy,\"CC E.Leclerc, Massy\",150,44.0,4.0,FRTOT001\n")
+        assertFalse("plus de catégorie Leclerc", leclerc.contains("\"b\":\"leclerc\""))
+        assertTrue("Leclerc rangé dans Autres", leclerc.contains("\"b\":\"autres\",\"n\":\"E.Leclerc Massy\""))
+        val lidl = ex("", comp = "lidl;52.5;13.4;Berlin;Hauptstr. 1, Berlin;6;22:2/150:4;DE;Lidl;1;OSM")
+        assertTrue(lidl.contains("\"p\":{\"22\":2,\"150\":4}") && lidl.contains("\"y\":\"DE\""))
         assertEquals("déjà connu", 3, nb(ex("", comp = "tesla;45.701;4.8;SC;Lyon;8;250")))
         assertTrue(ex("", comp = "tesla;52.5;13.4;Berlin;Berlin;8;250;DE").contains("\"y\":\"DE\""))
         assertFalse(ex("").contains("\"y\":"))
@@ -64,8 +67,9 @@ class ExtracteurTest {
         assertEquals("Hotel Aquilon", Extracteur.nettoyer("Hotel Aquilon - 44600 - 5"))
         val h = "X,X,X,Hôtel Aquilon - 5,r,22,44.0,4.0,FRHOT001\n"
         assertTrue(ex(h).contains("\"k\":\"hotel\""))
-        assertEquals("Lidl 22 kW reste exclu", 3, nb(ex("LIDL,LIDL,LIDL,Lidl Hôtel,r,22,44.0,4.0,FRLDL7\n")))
-        assertEquals("charge rapide exclue", 3, nb(ex(h.replace(",22,", ",150,"))))
+        assertEquals("Lidl 22 kW n'est pas un hôtel", 3 + 1, nb(ex("LIDL,LIDL,LIDL,Lidl Hôtel,r,22,44.0,4.0,FRLDL7\n")))
+        assertEquals("charge rapide rangée dans Autres", 4, nb(ex(h.replace(",22,", ",150,"))))
+        assertFalse(ex(h.replace(",22,", ",150,")).contains("\"b\":\"hotel\""))
         val osm = listOf(Extracteur.Hebergement(44.0008, 4.0, "hotel", "Campanile", "01", ""), Extracteur.Hebergement(44.001, 4.0, "hotel", "Aquilon", "02", ""))
         assertTrue("fiche au nom concordant", ex(h, heb = osm).contains("\"tel\":\"02\""))
     }

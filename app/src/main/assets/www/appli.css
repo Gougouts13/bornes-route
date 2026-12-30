@@ -1,4 +1,4 @@
-:root{--encre:#12282d;--gris:#5b6d72;--trait:#d9e1e3;--fond:#f3f6f6;--vert:#0e3b43;--tesla:#c8102e;--leclerc:#0066b3;--lidl:#e0a800}
+:root{--encre:#12282d;--gris:#5b6d72;--trait:#d9e1e3;--fond:#f3f6f6;--vert:#0e3b43;--tesla:#c8102e;--autres:#0066b3;--lidl:#e0a800}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html,body{height:100%;margin:0}
@@ -34,7 +34,7 @@ header{position:relative;z-index:1100;padding:8px 12px;border-bottom:1px solid v
 #filtres [aria-pressed=true]{color:var(--encre);border-color:var(--encre);font-weight:600}
 #filtres [aria-pressed=true] i{background:var(--c);border-color:var(--c)}
 #filtres #reglages{flex:0 0 46px;font-size:20px}
-[data-b=tesla]{--c:var(--tesla)}[data-b=leclerc]{--c:var(--leclerc)}[data-b=lidl]{--c:var(--lidl)}[data-b=hotel]{--c:#6b3fa0}[data-b=camping]{--c:#2e7d32}[data-b=autre]{--c:#a0522d}
+[data-b=tesla]{--c:var(--tesla)}[data-b=autres]{--c:var(--autres)}[data-b=lidl]{--c:var(--lidl)}[data-b=hotel]{--c:#6b3fa0}[data-b=camping]{--c:#2e7d32}[data-b=autre]{--c:#a0522d}
 main{flex:1;position:relative;min-height:0}
 #carte{position:absolute;inset:0;background:#e8eeee}
 #moi{position:absolute;right:12px;bottom:28px;z-index:900;width:50px;height:50px;border-radius:50%;background:#fff;box-shadow:0 2px 8px #0004;font-size:24px;color:var(--vert)}

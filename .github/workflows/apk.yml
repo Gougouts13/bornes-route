@@ -1,0 +1,39 @@
+name: Bornes et APK
+# Télécharge les sources, teste et compile un APK non signé ; résultats dans les branches « sources-lidl » et « resultat ».
+on:
+  push:
+    branches: [version-1.5]
+  workflow_dispatch:
+concurrency: {group: "apk-${{ github.ref }}", cancel-in-progress: true}
+permissions:
+  contents: write
+env:
+  DEPOT: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+jobs:
+  sources:
+    if: contains(github.event.head_commit.message, '[sources]') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 outils/telecharger.py base && python3 outils/registres.py base
+      - run: |
+          cd base && git init -q -b sources-lidl && git add . && git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -qm "Sources Lidl"
+          git push -qf "$DEPOT" sources-lidl
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 17}
+      - run: |
+          chmod +x gradlew
+          curl -sSfL --retry 4 -o irve.csv https://www.data.gouv.fr/api/1/datasets/r/eb76d20a-8501-400e-b336-d85724de5435
+          ls -la irve.csv
+          ./gradlew --console=plain testReleaseUnitTest -PcsvIrve="$PWD/irve.csv"
+          ./gradlew --console=plain assembleRelease
+      - run: |
+          mkdir sortie && cp app/src/main/assets/bornes.json app/build/outputs/apk/release/*.apk sortie/
+          cd sortie && git init -q -b resultat && git add . && git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -qm "Résultat"
+          git push -qf "$DEPOT" resultat

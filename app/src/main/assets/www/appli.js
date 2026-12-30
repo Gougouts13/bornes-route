@@ -1,6 +1,6 @@
 'use strict';
 const $ = id => document.getElementById(id);
-const NOMS = { tesla: 'Tesla', leclerc: 'Leclerc', lidl: 'Lidl' };
+const NOMS = { tesla: 'Tesla', lidl: 'Lidl' };
 const GEO = 'https://data.geopf.fr/';                 // IGN : France
 const PHOTON = 'https://photon.komoot.io/api/';       // adresses hors de France
 const OSRM = 'https://router.project-osrm.org/route/v1/driving/';   // trajets hors de France
@@ -9,8 +9,11 @@ const html = t => String(t ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)}
 const km = m => m < 9950 ? (m / 1000).toFixed(1).replace('.', ',') : String(Math.round(m / 1000));
 const duree = s => { const m = Math.round(s / 60); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`; };
 
-const etat = Object.assign({ marques: { tesla: true, leclerc: true, lidl: true }, max: 175, largeur: 2000, rubrique: 'route', types: { hotel: true, camping: true, autre: true }, largeurNuit: 5000, depart: null, arrivee: null, trajet: null },
+const etat = Object.assign({ marques: { tesla: true, lidl: true, autres: true }, max: 175, lidlMin: 0, largeur: 2000, rubrique: 'route', types: { hotel: true, camping: true, autre: true }, largeurNuit: 5000, depart: null, arrivee: null, trajet: null },
   JSON.parse(localStorage.getItem('etat') || '{}'));
+if (etat.max > 175) etat.max = 175;
+etat.marques = { tesla: etat.marques.tesla, lidl: etat.marques.lidl, autres: etat.marques.autres ?? true };   // avant la 1.5 : Leclerc à part
+const retenus = s => Calculs.retenus(s, etat.max, etat.lidlMin);
 const nuit = () => etat.rubrique === 'nuit';
 const genre = s => s.b === 'hotel' ? s.k : s.b;   // couleur et filtre
 const garder = () => localStorage.setItem('etat', JSON.stringify(etat));
@@ -51,7 +54,7 @@ function marqueur(s, r) {
 
 function visibles() {
   const r = [];
-  for (const s of donnees.sites) { if ((s.b === 'hotel') !== nuit() || !(nuit() ? etat.types[s.k] : etat.marques[s.b])) continue; const c = Calculs.retenus(s, etat.max); if (c) r.push([s, c]); }
+  for (const s of donnees.sites) { if ((s.b === 'hotel') !== nuit() || !(nuit() ? etat.types[s.k] : etat.marques[s.b])) continue; const c = retenus(s); if (c) r.push([s, c]); }
   return r;
 }
 
@@ -83,7 +86,7 @@ function lister(l, compte) {
     (l.length ? l.map((x, i) => {
       const c = compte.get(x.s), e = etapes.includes(x.s);
       return `<button class="site${e ? ' etape' : ''}" data-i="${i}" data-b="${genre(x.s)}"><span class="km">${km(x.pos)}<small>km</small></span>
-        <span class="txt"><b><i class="marque"></i>${html(titre(x.s))}</b>${x.s.b === 'hotel' && x.s.a ? `<span class="lieu">${html(x.s.a)}</span>` : x.s.y ? `<span class="lieu">${html(nomPays(x.s.y))}</span>` : ''}<span>${points(c)} · à ${km(x.ecart)} km de la route</span></span>${e ? '<em>Étape</em>' : ''}</button>`;
+        <span class="txt"><b><i class="marque"></i>${html(titre(x.s))}</b>${x.s.b === 'hotel' && x.s.a ? `<span class="lieu">${html(x.s.a)}</span>` : x.s.b === 'autres' && x.s.o ? `<span class="lieu">${html(x.s.o)}</span>` : x.s.y ? `<span class="lieu">${html(nomPays(x.s.y))}</span>` : ''}<span>${points(c)} · à ${km(x.ecart)} km de la route</span></span>${e ? '<em>Étape</em>' : ''}</button>`;
     }).join('') : '<p class="vide">Aucune borne à cette distance de la route. Élargissez la recherche ci-dessus, ou réactivez un filtre.</p>') +
     '<div class="pied"><button class="principal" id="partir">Ouvrir le trajet dans Google Maps</button><button class="tesla" id="versTesla">Envoyer à ma Tesla</button></div>';
   $('liste').hidden = false;
@@ -93,8 +96,8 @@ function lister(l, compte) {
   $('liste').querySelectorAll('.site').forEach(b => { b.onclick = () => { const x = l[+b.dataset.i]; carte.setView([x.s.la, x.s.lo], Math.max(carte.getZoom(), 12)); fiche(x.s, x); }; });
 }
 
-const points = c => !c.kw ? `${c.nb ? c.nb + ' borne' + (c.nb > 1 ? 's' : '') : 'Borne'}, puissance non déclarée` : c.mixte ? `${c.nb} bornes, jusqu'à ${c.kw} kW` : `${c.nb ? c.nb + ' × ' : ''}${c.kw} kW`;
-const titre = s => s.b === 'hotel' ? s.n : s.n.toLowerCase().includes(s.b) ? s.n : `${NOMS[s.b]} ${s.n}`;
+const points = c => !c.kw ? `${c.nb ? c.nb + ' borne' + (c.nb > 1 ? 's' : '') : 'Borne'}, puissance non déclarée` : c.mixte ? `${c.nb ? c.nb + ' bornes, j' : 'J'}usqu'à ${c.kw} kW` : `${c.nb ? c.nb + ' × ' : ''}${c.kw} kW`;
+const titre = s => s.b === 'hotel' || s.b === 'autres' ? s.n : s.n.toLowerCase().includes(s.b) ? s.n : `${NOMS[s.b]} ${s.n}`;
 
 /* ---------- Fiches ---------- */
 function ouvrirFiche(contenu) { $('fiche').innerHTML = contenu; $('fiche').scrollTop = 0; $('fiche').hidden = $('voile').hidden = false; }
@@ -111,9 +114,9 @@ function fiche(s) {
 
     <dl>${ligne('Bornes', tous)}${h ? ligne('Type', TYPES[s.k]) + ligne('Nuit de 10 h', kw ? `environ ${Math.round(Math.min(kw, 11) * 10)} kWh` : '') : ''}
     ${h && s.tel ? `<dt>Téléphone</dt><dd><a href="tel:${html(s.tel.replace(/[^+\d]/g, ''))}">${html(s.tel)}</a></dd>` : ''}${h && /^https?:/.test(s.web) ? `<dt>Site</dt><dd><a href="${html(s.web)}">Ouvrir le site</a></dd>` : ''}
-    ${h ? '' : ligne('Prise', s.ccs ? 'Combo CCS' : 'CCS non déclarée')}${ligne('Exploitant', s.b === 'leclerc' || (h && s.o.toLowerCase() !== s.n.toLowerCase()) ? s.o : '')}
+    ${h ? '' : ligne('Prise', s.ccs ? 'Combo CCS' : 'CCS non déclarée')}${ligne('Exploitant', s.b === 'autres' || (s.b === 'lidl' && !/lidl/i.test(s.o)) || (h && s.o.toLowerCase() !== s.n.toLowerCase()) ? s.o : '')}
     ${ligne('Tarif', s.t || (s.g ? 'Gratuit' : ''))}${ligne('Horaires', s.h)}${ligne('Accès', s.c)}${ligne('Carte bancaire', s.cb ? 'Acceptée' : '')}
-    ${ligne('Déclaré le', s.m ? s.m.slice(0, 10).split('-').reverse().join('/') : 'Source OpenStreetMap')}</dl>
+    ${ligne('Déclaré le', s.m ? s.m.slice(0, 10).split('-').reverse().join('/') : 'Source ' + ({ OSM: 'OpenStreetMap' }[s.s] || s.s))}</dl>
     ${h ? '<p class="note">Avant de réserver, demandez si la borne est disponible pour les clients et à quel prix.</p>' : ''}
     <div class="actions"><button class="principal" id="yaller">Y aller</button><button class="tesla" id="teslaUn">Envoyer à ma Tesla</button>
     ${base ? `<button class="second" id="etape">${e ? "Retirer l'étape" : 'Ajouter comme étape'}</button>` : ''}<button class="second" id="fermer">Fermer</button></div>`);
@@ -161,17 +164,20 @@ function retenir() { etat.trajet = base ? { etapes: etapes.map(cle), envoyes } :
 const retrouver = cles => cles.map(k => donnees.sites.find(s => cle(s) === k)).filter(Boolean);
 
 function reglages() {
-  const nb = { tesla: 0, leclerc: 0, lidl: 0, hotel: 0 };
-  for (const s of donnees.sites) if (Calculs.retenus(s, etat.max)) nb[s.b]++;
+  const nb = { tesla: 0, lidl: 0, autres: 0, hotel: 0 };
+  for (const s of donnees.sites) if (retenus(s)) nb[s.b]++;
   ouvrirFiche(`<h2>Réglages</h2>
-    <label>Puissance maximale<select id="max"><option value="150">150 kW</option><option value="175">175 kW</option><option value="9999">Sans limite</option></select></label>
-    <p class="gris">Minimum : 100 kW. La limite concerne Leclerc et Lidl, pas les hébergements. Les Superchargeurs Tesla (souvent 250 kW) restent tous affichés tant que le bouton Tesla est actif.</p>
-    <p class="note">Avec ce réglage : ${nb.tesla} sites Tesla en Europe, dont ${donnees.sites.filter(s => s.b === 'tesla' && !s.y).length} en France, ${nb.leclerc} Leclerc, ${nb.lidl} Lidl.<br>Et ${nb.hotel} hôtels, campings et autres hébergements.<br>Liste du ${donnees.date.split('-').reverse().join('/')}.</p>
+    <label>Autres : jusqu'à<select id="max"><option value="150">150 kW</option><option value="175">175 kW</option></select></label>
+    <label>Lidl : à partir de<select id="lidlMin"><option value="0">Toutes</option><option value="50">50 kW</option><option value="100">100 kW</option></select></label>
+    <p class="gris">« Autres » regroupe toutes les enseignes de 100 à 175 kW, Leclerc compris. Un « ? » sur la carte : puissance non déclarée. Les Superchargeurs Tesla (souvent 250 kW) restent tous affichés tant que le bouton Tesla est actif.</p>
+    <p class="note">Avec ce réglage : ${nb.tesla} sites Tesla en Europe, dont ${donnees.sites.filter(s => s.b === 'tesla' && !s.y).length} en France.<br>${nb.lidl} sites Lidl en Europe, dont ${donnees.sites.filter(s => s.b === 'lidl' && !s.y && retenus(s)).length} en France.<br>${nb.autres} autres sites en France.<br>Et ${nb.hotel} hôtels, campings et autres hébergements.<br>Liste du ${donnees.date.split('-').reverse().join('/')}.</p>
     <div class="actions"><button class="principal" id="maj">Mettre les bornes à jour</button><button class="second" id="majAppli">Mettre l'appli à jour</button><button class="second" id="fermer">Fermer</button></div>
     <p class="gris">Bornes Route ${html(Android.version())}</p>
-    <p class="gris">Bornes : base nationale IRVE (data.gouv.fr) et © OpenStreetMap. Carte, adresses et trajets : IGN en France ; OpenStreetMap, Photon et OSRM ailleurs. Leclerc, Lidl et hébergements : France uniquement. Vérifiez l'état d'une borne dans l'appli de l'enseigne avant de compter dessus.</p>`);
+    <p class="gris">Bornes : base nationale IRVE (data.gouv.fr) et © OpenStreetMap. Carte, adresses et trajets : IGN en France ; OpenStreetMap, Photon et OSRM ailleurs. Lidl : aussi les registres officiels allemand et néerlandais. Autres et hébergements : France uniquement. Vérifiez l'état d'une borne dans l'appli de l'enseigne avant de compter dessus.</p>`);
   $('max').value = String(etat.max);
   $('max').onchange = e => { etat.max = +e.target.value; garder(); dessiner(); reglages(); };
+  $('lidlMin').value = String(etat.lidlMin);
+  $('lidlMin').onchange = e => { etat.lidlMin = +e.target.value; garder(); dessiner(); reglages(); };
   $('fermer').onclick = fermerFiche;
   $('majAppli').onclick = () => { demande = true; $('majAppli').disabled = true; $('majAppli').textContent = 'Recherche…'; Android.chercherVersion(); };
   $('maj').onclick = () => { $('maj').disabled = true; $('maj').textContent = 'Téléchargement…'; Android.mettreAJour(); };

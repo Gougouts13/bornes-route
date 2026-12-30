@@ -18,8 +18,8 @@ android {
         applicationId = "fr.rv.bornes"
         minSdk = 26
         targetSdk = 35
-        versionCode = 5
-        versionName = "1.4"
+        versionCode = 6
+        versionName = "1.5"
         // Dépôt GitHub où sont publiées les nouvelles versions (étiquette « v<versionCode> »)
         buildConfigField("String", "DEPOT", "\"Gougouts13/bornes-route\"")
     }
@@ -36,7 +36,8 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("release")
+            // Sans la clé (compilation sur GitHub), l'APK sort non signé.
+            if (cle.isNotEmpty()) signingConfig = signingConfigs.getByName("release")
         }
     }
 

@@ -1752,10 +1752,8 @@ tesla;42.271685;12.528278;près de Rignano Flaminio;près de Rignano Flaminio;0;
 tesla;40.868918;35.496614;Merzifon;Merzifon;0;250;TR
 tesla;59.608656;16.453743;Västerås;Västerås;0;250;SE
 tesla;61.033777;13.338399;Transtrand;Kläppentorget 12, 78068 Transtrand;0;250;SE
-leclerc;50.283103;2.739418;E.Leclerc;;4;150
-leclerc;45.594235;5.268044;E.Leclerc;;4;240
-leclerc;49.632589;-1.592749;Leclerc - La Borne;;4;180
-leclerc;50.281339;2.781041;E.Leclerc;;4;150
+autres;50.283103;2.739418;E.Leclerc;;4;150
+autres;50.281339;2.781041;E.Leclerc;;4;150
 hotel;47.678225;-0.971820;Le Manoir de la Vieille Douve;Segré-en-Anjou bleu;1;0;autre;;https://www.lemanoirdelavieilledouve.com/
 hotel;48.185489;6.445179;Aire de camping-car du Port d'Épinal;;4;0;camping;;
 hotel;48.176890;6.448314;ibis;Épinal;3;0;hotel;+33 329642828;http://www.accorhotels.com/fr/hotel-0890-ibis-epinal-centre-ville/
