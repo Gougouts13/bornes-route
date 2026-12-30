@@ -67,6 +67,7 @@ class ExtracteurTest {
         assertEquals("Hotel Aquilon", Extracteur.nettoyer("Hotel Aquilon - 44600 - 5"))
         val h = "X,X,X,Hôtel Aquilon - 5,r,22,44.0,4.0,FRHOT001\n"
         assertTrue(ex(h).contains("\"k\":\"hotel\""))
+        assertTrue("hôtel sans puissance déclarée gardé", ex(h.replace(",22,", ",0,")).contains("\"p\":{\"0\":1}"))
         assertEquals("Lidl 22 kW n'est pas un hôtel", 3 + 1, nb(ex("LIDL,LIDL,LIDL,Lidl Hôtel,r,22,44.0,4.0,FRLDL7\n")))
         assertEquals("charge rapide rangée dans Autres", 4, nb(ex(h.replace(",22,", ",150,"))))
         assertFalse(ex(h.replace(",22,", ",150,")).contains("\"b\":\"hotel\""))

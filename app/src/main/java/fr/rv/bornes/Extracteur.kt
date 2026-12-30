@@ -140,7 +140,7 @@ object Extracteur {
 
             var kw = v("puissance_nominale").replace(',', '.').toDoubleOrNull() ?: return@lireCsv
             if (kw > 1000) kw /= 1000            // certains exploitants déclarent des watts
-            if (kw <= 0) return@lireCsv
+            if (kw < 0) return@lireCsv         // 0 = non déclarée
             val lat = v("consolidated_latitude").toDoubleOrNull() ?: return@lireCsv
             val lon = v("consolidated_longitude").toDoubleOrNull() ?: return@lireCsv
             if (lat == 0.0 && lon == 0.0) return@lireCsv
