@@ -1,0 +1,13 @@
+allemagne ['https://data.bundesnetzagentur.de/Bundesnetzagentur/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenregister_BNetzA_2026-12-08.csv']
+allemagne.csv 59818584
+suisse.json 36
+paysbas.json 188465903
+lidl_bornes 2377 zones manquantes 0 46 s
+lidl_magasins 44,5,49,12 https://overpass-api.de <HTTPError 429: 'Too Many Requests'>
+lidl_magasins 44,5,49,12 https://overpass.private.coffee ValueError('runtime error: Query timed out in "query" at line 1 after 91 seconds.')
+lidl_magasins 12445 zones manquantes 0 160 s
+lidl_proches 34,20,44,45 https://overpass-api.de <HTTPError 429: 'Too Many Requests'>
+lidl_proches 34,20,44,45 https://overpass.private.coffee <HTTPError 504: 'Gateway Timeout'>
+lidl_proches 49,12,54,45 https://overpass-api.de <HTTPError 429: 'Too Many Requests'>
+lidl_proches 49,12,54,45 https://overpass.private.coffee <HTTPError 504: 'Gateway Timeout'>
+lidl_proches 4165 zones manquantes 0 377 s
