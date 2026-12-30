@@ -1,0 +1,1933 @@
+tesla;48.180805;4.434382;Magnant;près de Bar-sur-Aube;56;250;FR
+tesla;62.440357;6.189428;ChargePoint;Ålesund;50;250;NO
+tesla;47.245872;2.069870;Vierzon;Parc Technologique de Sologne - Le Batonnet, 18100 Vierzon;48;250;FR
+tesla;48.052868;0.166731;Le Mans - Saint-Saturnin;Rue Louis Chappée, 72650 Le Mans;48;250;FR
+tesla;54.940089;9.378830;Kliplev;près d’Aabenraa;48;250;DK
+tesla;60.312284;11.145045;Nebbenes;Råholt;44;150;NO
+tesla;59.387927;10.751487;près de Moss;près de Moss;42;150;NO
+tesla;50.562624;7.525337;Oberhonnefeld;près de Dierdorf;40;250;DE
+tesla;59.602856;10.741187;Vestby;Vestby;40;250;NO
+tesla;57.772700;14.199826;Jönköping;Jönköping;40;250;SE
+tesla;45.722045;4.923710;Bron;Bron;40;250;FR
+tesla;48.516334;9.757514;Merklingen;Nellinger Straße 25, 89188 Merklingen;40;250;DE
+tesla;59.297703;11.062793;Grålum;Sarpsborg;40;250;NO
+tesla;58.365595;15.293986;Mantorp;près de Mjölby;40;250;SE
+tesla;55.512568;9.462816;Kolding Storcenter;Kolding;40;250;DK
+tesla;56.783185;9.690832;Haverslev;près d’Aars;40;250;DK
+tesla;46.547629;0.296003;Poitiers Sud;Saint-Benoît;40;250;FR
+tesla;40.373021;-8.479918;Mealhada;près d’Arcos;40;250;PT
+tesla;59.808901;10.299498;Liertoppen;Tranby;40;250;NO
+tesla;51.191910;6.935982;Hilden;Hilden;40;250;DE
+tesla;50.546422;11.803245;Schleiz;Schleiz;40;250;DE
+tesla;60.430729;9.455452;Flå;;38;250;NO
+tesla;58.820945;9.073226;Brokelandsheia;près de Kragerø;36;250;NO
+tesla;62.114686;10.616312;Alvdal;;36;250;NO
+tesla;46.346651;4.849239;Mâcon;Mâcon;36;250;FR
+tesla;48.456603;10.030511;Ulm;Dornstadt;36;250;DE
+tesla;54.478015;9.544960;Busdorf;Wittgenstein 9, 24866 Busdorf;36;500;DE
+tesla;58.155666;7.101862;Lyngdal Handelspark;près de Kvinesdal;36;250;NO
+tesla;47.853139;3.543034;Auxerre;Monéteau;36;250;FR
+tesla;49.769589;10.470294;Geiselwind;Scheinfelder Straße 15, 96160 Geiselwind;34;250;DE
+tesla;51.413299;-0.175405;Mitcham;Mitcham;34;250;GB
+tesla;45.823692;4.997785;Beynost;Beynost;34;250;FR
+tesla;47.991452;5.512668;Val-de-Meuse;près de Langres;32;250;FR
+tesla;52.329306;4.784887;Badhoevedorp;Schipholweg 275, 1171PK Badhoevedorp;32;150;NL
+tesla;48.754776;2.373038;Thiais;Centre Commercial Régional Belle Epine Rue du Luxembourg, 94320 Thiais;32;250;FR
+tesla;52.340179;10.247567;Peine;Peine;32;250;DE
+tesla;49.709435;2.772748;Roye;Roye;32;250;FR
+tesla;48.221289;14.406685;Asten;Enns;32;250;AT
+tesla;45.753662;-0.653241;Saintes Nord;Cours du Maréchal Leclerc, 17100 Saintes;32;250;FR
+tesla;48.083019;1.864799;Artenay;près de Saran;32;250;FR
+tesla;44.112068;4.851648;Orange;Rue Cinsault, 84100 Orange;32;390;FR
+tesla;38.391712;-8.514069;Alcácer do Sal;Alcácer do Sal;32;250;PT
+tesla;39.635597;-8.688447;Fátima;Fátima;32;250;PT
+tesla;44.674992;4.795508;Extension Montélimar;près de Loriol-sur-Drôme;32;250;FR
+tesla;49.648091;5.818954;Arlon;Parc d'activités économiques Arlon - Weylet - Hondelange, 6706 Arlon;30;250;BE
+tesla;43.602392;3.920134;Montpellier;Centre Commercial Odysseum - Parking de la Mer, 34000 Montpellier;30;250;FR
+tesla;48.784094;2.220953;Vélizy 2;Avenue de l'Europe 2, 78140 Vélizy-Villacoublay;30;250;FR
+tesla;58.621900;16.154494;Norrköping;Norrköping;28;150;SE
+tesla;50.796565;6.779702;Erftstadt;An der Patria, 50374 Erftstadt;28;250;DE
+tesla;45.327130;4.805332;Salaise-sur-Sanne;Le Péage-de-Roussillon;28;250;FR
+tesla;56.657396;12.907289;Halmstad;Halmstad;28;250;SE
+tesla;45.655405;6.365659;Albertville;Albertville;28;250;FR
+tesla;48.653024;7.731855;Vendenheim;Boulevard des Enseignes 6, 67116 Mundolsheim;28;250;FR
+tesla;57.651673;11.951242;Västra Frölunda;Västra Frölunda;28;250;SE
+tesla;59.950559;10.737605;Ullevaal;Oslo;28;250;NO
+tesla;60.887599;11.515515;Elverum vest;Elverum;28;250;NO
+tesla;43.533778;6.933047;Mandelieu-la-Napoule;Mandelieu-la-Napoule;28;250;FR
+tesla;59.873784;10.503222;Slependen;Asker;28;250;NO
+tesla;59.983432;10.976479;Hellerudsletta;Strømmen;28;500;NO
+tesla;44.903819;4.879977;Valence Sud;Portes-lès-Valence;28;250;FR
+tesla;43.807970;4.363588;Nîmes;Nîmes;28;250;FR
+tesla;50.629909;2.970864;Englos;352 Route Nationale, 59320 Haubourdin;28;250;FR
+tesla;55.642825;12.274802;Taastrup - City 2;Taastrup;28;250;DK
+tesla;46.330885;2.975778;Montmarault;près de Commentry;28;250;FR
+tesla;47.500521;6.812293;Montbéliard;Montbéliard;28;250;FR
+tesla;45.896245;3.137923;Riom;Riom;28;250;FR
+tesla;49.079675;6.103694;Metz Sud;Ars-sur-Moselle;28;250;FR
+tesla;44.793739;-0.532968;Bègles;Centre Commercial Rives d'Arcins, 33130 Bègles;28;250;FR
+tesla;55.386323;10.426932;Odense;Odense;28;250;DK
+tesla;43.161746;2.982136;Narbonne Sud;Narbonne;28;250;FR
+tesla;46.796250;4.835187;Chalon-sur-Saône;Rue François Protheau, Centre Commercial la Thalie 52, 71100 Chalon-sur-Saône;28;250;FR
+tesla;48.691123;6.127564;Laxou;Laxou;28;250;FR
+tesla;43.980599;4.879871;Avignon - le Pontet;Avenue Louis Braille 533, 84130 Le Pontet;28;250;FR
+tesla;45.825132;4.761574;Dardilly Nord;Dardilly;28;250;FR
+tesla;52.167140;4.989143;Breukelen;Stationsweg 91, 3621LK Breukelen;28;150;NL
+tesla;47.043060;4.841424;Beaune Nord;Beaune;28;250;FR
+tesla;52.409715;-1.250748;Rugby;CV23 0EZ Rugby;28;250;GB
+tesla;60.381213;9.609943;Gulsvik;;26;150;NO
+tesla;47.325091;0.713822;Chambray-lès-Tours;Avenue du Grand S 213-215, 37170 Chambray-lès-Tours;26;250;FR
+tesla;49.204309;4.012894;Reims Champfleury;Cormontreuil;26;250;FR
+tesla;55.387977;11.361779;Slagelse;Slagelse;26;250;DK
+tesla;48.293246;4.130335;Troyes - Saint-Parres-aux-Tertres;Zone commerciale de Saint-Parres-aux-Tertres, 10410 Saint-Parres-aux-Tertres;26;250;FR
+tesla;55.488975;12.163067;Køge;Køge;26;150;DK
+tesla;48.284769;10.115970;Vöhringen;Vöhringen;25;250;DE
+tesla;52.531990;6.156941;Zwolle;Aalanden;24;250;NL
+tesla;43.436768;11.779584;Arezzo;Localita' Battifolle Arezzo 36, 52100 Arezzo;24;150;IT
+tesla;46.995444;11.502069;Brenner - Brennero;snc A22 Al Passo del Brennero, 39041 Brennero;24;250;AT
+tesla;58.236781;8.298718;Lillesand;Lillesand;24;150;NO
+tesla;50.708076;4.598254;Wavre;Rue de la Wastinne 45, 1301 Wavre;24;250;BE
+tesla;51.958915;6.020438;Duiven;Impuls 2, 6921RK Duiven;24;250;NL
+tesla;48.518304;11.562281;Pfaffenhofen;Pfaffenhofen an der Ilm;24;250;DE
+tesla;60.697411;8.953637;Gol vest;;24;250;NO
+tesla;59.365844;13.145131;Grums;Grums;24;150;SE
+tesla;59.179520;10.209233;Fokserød;Sandefjord;24;250;NO
+tesla;60.800837;10.691735;Gjøvik;Gjøvik;24;250;NO
+tesla;60.910282;10.811715;Rudshøgda;près de Brumunddal;24;250;NO
+tesla;50.816409;5.725316;Maastricht;Slakweg 5, 6228NB Maastricht;24;250;NL
+tesla;51.508160;-0.221960;London-Westfield;Ariel Way, W12 7GB London;24;150;GB
+tesla;45.877056;6.087843;Annecy;Seynod;24;500;FR
+tesla;51.867870;4.557725;Ridderkerk;Krommeweg 1, Ridderkerk;24;250;NL
+tesla;46.219082;6.110782;Centre Balexert;Avenue Louis-Casaï 27, 1209 Genève;24;250;CH
+tesla;60.472933;5.333251;Åsane;Åsane;24;250;NO
+tesla;52.869639;18.748200;Odolion;Szosa Ciechocińska 7, 87-700 Odolion;24;250;PL
+tesla;55.678426;12.457800;Rødovre;Rødovre;24;250;DK
+tesla;60.284404;5.253112;Blomsterdalen;Ytrebygda;24;250;NO
+tesla;51.961589;-0.512218;Harlington;Flitwick;24;250;GB
+tesla;51.018107;3.736684;Gent;Ottergemsesteenweg 702, 9000 Gent;24;250;BE
+tesla;53.358899;-2.506376;Lymm;Grappenhall;24;250;GB
+tesla;49.216432;6.171215;Metz;Route de Maizières-les-Metz, 57280 Hauconcourt;24;250;FR
+tesla;55.534359;9.717351;Fredericia;Strib;24;250;DK
+tesla;50.409641;2.974383;Noyelles-Godault;Route nationale 43, 62950 Noyelles-Godault;24;250;FR
+tesla;45.573800;4.811762;Chasse-sur-Rhône;Chasse-sur-Rhône;24;250;FR
+tesla;37.097577;-7.997929;Loulé;Almancil;24;250;PT
+tesla;56.091696;12.765849;Helsingborg;Ödåkra;24;250;SE
+tesla;43.414715;5.275287;Centre  Aix-Marseille;Les Pennes-Mirabeau;24;250;FR
+tesla;55.664339;9.551018;Vejle;Vejle;24;250;DK
+tesla;47.417932;8.396517;Dietikon;Moosmattstrasse 24, 8953 Dietikon;24;150;CH
+tesla;52.160657;4.548921;Leiderdorp;Persant Snoepweg 2, 2353KA Leiderdorp;24;150;NL
+tesla;54.779257;11.476893;Maribo Erhvervspark;Maribo;24;250;DK
+tesla;43.688423;3.354288;Le Bosc;Lodève;24;250;FR
+tesla;60.631058;11.302118;Tangen;près de Hamar;24;250;NO
+tesla;43.335875;3.284020;Béziers;Béziers;24;250;FR
+tesla;48.835969;2.799036;Centre  Paris-Val d’Europe;77700 Lagny-sur-Marne;24;250;FR
+tesla;51.407104;5.479556;Eindhoven;Aalsterweg 322, 5644RL Eindhoven;24;150;NL
+tesla;51.899498;4.982823;Meerkerk;Energieweg 116, 4231DJ Meerkerk;24;250;NL
+tesla;56.430296;10.061754;Randers South;Randers;24;250;DK
+tesla;46.144091;5.282643;Tossiat;Chemin du Champ de Chaux, 01250 Tossiat;24;250;FR
+tesla;56.952753;9.866205;Svenstrup;Svenstrup;24;250;DK
+tesla;49.645625;1.045871;près de Pavilly;près de Pavilly;24;250;FR
+tesla;45.551273;10.787265;Affi;Via San Pieretto, 37010 Affi;24;250;IT
+tesla;62.074697;9.127899;Dombås;;23;250;NO
+tesla;43.741575;5.088296;Sénas;Sénas;23;250;FR
+tesla;50.147835;-5.059828;Falmouth;Falmouth;22;250;GB
+tesla;50.922689;3.235203;Ingelmunster;Ingelmunster;22;250;BE
+tesla;49.902080;7.929696;Gensingen;Am Kieselberg 11, 55457 Gensingen;22;250;DE
+tesla;45.338665;3.273900;Lafayette;Aire de Lafayette, 43360 près de Brioude;22;250;FR
+tesla;48.039434;13.991457;Vorchdorf;Vorchdorf;21;250;AT
+tesla;43.718427;4.180294;Gallargue le Montueux;Lunel;21;250;FR
+tesla;50.989410;5.781523;Urmond;Mauritslaan 65, 6129EL Urmond;20;150;NL
+tesla;45.167210;1.483111;Brive-la-Gaillarde;Brive-la-Gaillarde;20;250;FR
+tesla;60.585107;9.985481;Valdresporten;;20;150;NO
+tesla;61.005931;14.543889;Mora;Strandgatan 8, 79230 Mora;20;150;SE
+tesla;43.956485;10.194557;Forte dei Marmi;Via Giovan Battista Vico, 55042 Forte dei Marmi;20;250;IT
+tesla;38.038210;-1.149334;Murcia;km 760 Autovía A-7, 30110 Murcia;20;250;ES
+tesla;52.657657;8.169168;Lohne;Dinklage;20;250;DE
+tesla;59.509361;11.822397;Töcksfors;près de Mysen;20;250;SE
+tesla;49.389048;1.059842;Rouen;Rue de la Mare Sansoure, 76800 Saint-Etienne-du-Rouvray;20;250;FR
+tesla;59.112085;10.108270;Ringdalskogen;Sandefjord;20;150;NO
+tesla;41.858800;2.767542;Caldes de Malavella;Km 701 Carretera N-II, 17455 Caldes de malavella;20;250;ES
+tesla;41.626011;-1.009502;Zaragoza;Km 309 A-2, 50012 Zaragoza;20;250;ES
+tesla;52.359444;7.264914;Emsbüren;Paxtonstraße 1, 48488 Emsbüren;20;250;DE
+tesla;41.498124;2.072674;Sant Cugat;Camí de Can Camps 15,17, 08174 Sant Cugat del Vallès;20;250;ES
+tesla;48.785150;9.017686;Leonberg;Leonberg;20;250;DE
+tesla;59.761183;9.905523;Eiker;près de Drammen;20;150;NO
+tesla;60.421842;5.467055;Arna;Indre Arna;20;150;NO
+tesla;62.831924;10.009898;Berkåk;;20;150;NO
+tesla;45.508487;11.626109;Torri di Quartesolo;Via Brescia, Torri di Quartesolo;20;250;IT
+tesla;59.037458;9.673749;Lasses;près de Porsgrunn;20;150;NO
+tesla;59.617585;11.003564;Jaren, Spydeberg;près d’Askim;20;150;NO
+tesla;61.243385;10.434480;Øyer;près de Lillehammer;20;150;NO
+tesla;60.878178;10.929593;Brumunddal;Brumunddal;20;150;NO
+tesla;58.971326;9.512776;Bamble;près de Kragerø;20;250;NO
+tesla;53.169573;6.853031;Zuidbroek;Burgemeester Omtaweg 2, 9636EM Zuidbroek;20;250;NL
+tesla;59.314766;14.147436;Kristinehamn;Kristinehamn;20;250;SE
+tesla;52.235537;5.230052;Eemnes;Laren;20;250;NL
+tesla;47.498989;-0.491322;Aire des Portes d'Angers;49480 Verrières-en-Anjou;20;250;FR
+tesla;57.858282;11.997907;Kungälv;Kungälv;20;250;SE
+tesla;60.685287;13.713703;Malung;Lisaringen, 782 31 Malung;20;250;SE
+tesla;57.168177;12.275303;près de Varberg;près de Varberg;20;250;SE
+tesla;57.814013;13.418960;Ulricehamn;Ulricehamn;20;150;SE
+tesla;43.481975;-1.445796;Saint-Pierre-d'Irube;Saint-Pierre-d'Irube;20;250;FR
+tesla;61.114595;10.447189;Strandtorget;Lillehammer;20;250;NO
+tesla;60.079554;11.149432;Kløfta;Kløfta;20;250;NO
+tesla;61.294919;17.020995;Söderhamn;Stickvägen 5, 826 40 Söderhamn;20;250;SE
+tesla;48.645548;11.520661;Reichertshofen;Am Auer Bach, 85084 Reichertshofen;20;250;DE
+tesla;51.485812;6.886590;Oberhausen;Brammenring 30, 46047 Oberhausen;20;250;DE
+tesla;52.233376;6.210040;Deventer;Birnieweg 4, 7418HH Deventer;20;250;NL
+tesla;49.445179;10.246937;Endsee;Baukreativstraße, 91628 Endsee;20;250;DE
+tesla;61.594542;9.726556;Vinstra nord;;20;250;NO
+tesla;50.381154;8.089595;Limburg an der Lahn;Vinzenz-Pallotti-Straße 1, Limburg an der Lahn;20;250;DE
+tesla;49.359649;0.817682;Bourg-Achard;Rue du Docteur Duvrac 510, 27310 Bourg-Achard;20;250;FR
+tesla;50.742024;3.144663;Neuville-en-Ferrain;Route de Roncq 1, 59960 Neuville-en-Ferrain;20;250;FR
+tesla;49.858890;3.253640;Saint-Quentin;Route d'Amiens 29, 02100 Saint-Quentin;20;250;FR
+tesla;43.116659;0.766983;Saint-Gaudens;10 ZAC des Landes, Avenue du Cagire, 31800 Estancarbon;20;250;FR
+tesla;46.577347;4.899386;Tournus;Tournus;20;250;FR
+tesla;44.178035;0.629824;Agen;Avenue de Lacapelette, Boé;20;250;FR
+tesla;49.204403;9.488840;Öhringen;Austraße 5, 74613 Öhringen;20;250;DE
+tesla;48.811315;11.479846;Kösching;Ruppertswies 4, 85092 Kösching;20;250;DE
+tesla;50.813733;7.107185;Troisdorf;Troisdorf;20;250;DE
+tesla;49.365009;11.207431;Feucht;Feucht;20;250;DE
+tesla;52.983479;9.925377;Soltau;Soltau;20;250;DE
+tesla;40.519787;-3.656933;Alcobendas;Avenida de Europa 13, 28108 Alcobendas;20;250;ES
+tesla;48.584552;2.604048;Cesson;RD 306, 77240 Cesson;20;250;FR
+tesla;44.821115;10.336456;Parma North;via Rocco Bormioli, Parma;20;250;IT
+tesla;52.502260;13.373832;Berlin Gleisdreieck;Schöneberger Ufer 3, 10785 Berlin;20;250;DE
+tesla;50.834817;9.574467;Kirchkeim;Hauptstraße 1, 36275 Kirchheim;20;250;DE
+tesla;52.423233;9.835113;Hannover;30916 Isernhagen;20;250;DE
+tesla;51.282473;7.256161;Wuppertal;Dieselstraße 65, 42389 Wuppertal;20;250;DE
+tesla;48.788671;12.897410;Plattling;Plattling;20;250;DE
+tesla;60.630070;8.563840;Superchargeur;;20;250;NO
+tesla;58.467399;8.721676;Arendal;Arendal;20;250;NO
+tesla;49.772388;9.584205;Wertheim-Almosenberg;Am Fuchsenacker, 97877 Wertheim;20;250;DE
+tesla;41.096207;1.150508;Vila-Seca;Vila-seca;20;250;ES
+tesla;60.167289;11.152235;Gardermoen;Jessheim;20;250;NO
+tesla;63.290328;18.704543;Örnsköldsvik sør;Rondellplan 9, 89131 Örnsköldsvik;20;250;SE
+tesla;56.671459;16.334166;Kalmar Giraffen;Kalmar;20;250;SE
+tesla;41.607571;2.340839;La Roca Village;La Roca del Vallès;20;250;ES
+tesla;51.870856;0.196477;Birchanger Green;M11 Motorway, Old Dunmow Road Jct 8, CM23 5QZ Bishop's Stortford;20;250;GB
+tesla;48.103650;-1.713812;Rennes Cleunay;Rue Jules Vallès, 35000 Rennes;20;250;FR
+tesla;42.401729;2.880510;La Jonquera;près de Ceret;20;250;ES
+tesla;62.442830;17.345300;Sundsvall North;Antennvägen 11, 863 37 Sundsvall;20;250;SE
+tesla;36.654814;-4.480155;Málaga;Torremolinos;20;250;ES
+tesla;49.042005;11.342691;Greding;Greding;20;250;DE
+tesla;39.471503;-0.485794;Aldaia;Aldaia;20;250;ES
+tesla;47.979221;16.844066;Parndorf;Parndorf;20;250;AT
+tesla;53.397217;-1.352375;Rotherham;Rotherham;20;250;GB
+tesla;38.353255;-0.472206;Alicante;Alicante;20;250;ES
+tesla;63.447966;10.913236;Hell;Stjørdal;20;250;NO
+tesla;61.130745;11.375298;Rena;près d’Elverum;20;250;NO
+tesla;60.134424;11.160958;Jessheim, Norway - Byporten;Jessheim;20;250;NO
+tesla;53.116902;9.204335;Stuckenborstel;Sottrum;20;250;DE
+tesla;40.490061;-3.898682;Majadahonda;Las Rozas de Madrid;20;250;ES
+tesla;58.313820;12.298559;Trollhättan;Trollhättan;20;250;SE
+tesla;57.924986;14.319911;Gränna;près de Bankeryd;20;250;SE
+tesla;43.206508;2.310880;Carcassonne;Carcassonne;20;250;FR
+tesla;59.181213;18.159533;Haninge;Haninge;20;250;SE
+tesla;59.187233;17.581031;Södertälje;Södertälje;20;250;SE
+tesla;55.256184;11.806196;Næstved;Næstved;20;250;DK
+tesla;45.512374;12.229915;Mestre;Zelarino;20;250;IT
+tesla;51.371866;-0.117082;Waddon;Croydon;20;250;GB
+tesla;45.423145;10.711031;Castelnuovo del Garda;Peschiera del Garda;20;250;IT
+tesla;42.287959;-3.707205;Villagonzalo;Burgos;20;250;ES
+tesla;55.681665;12.531263;Frederiksberg, Denmark - Copenhagen;Frederiksberg;20;250;DK
+tesla;52.204700;6.016054;Apeldoorn Oost;Landgoedlaan 26, 7325AW Apeldoorn;20;250;NL
+tesla;47.408042;8.598220;Wallisellen;Neue Winterthurerstrasse 99, 8304 Wallisellen;20;250;CH
+tesla;51.636549;12.200592;Sandersdorf;Sandersdorf;20;250;DE
+tesla;49.962229;11.610260;Bayreuth Nord;Bindlach;20;250;DE
+tesla;37.150597;-8.364486;Alcantarilha;Amendoeira Golf Resort, 8365-302 Alcantarilha;20;250;PT
+tesla;47.226042;-1.629317;Nantes - Atlantis;Saint-Herblain;20;250;FR
+tesla;53.846045;9.936225;Kaltenkirchen;Kaltenkirchen;20;250;DE
+tesla;48.905113;8.654322;Pforzheimer;Ispringen;20;250;DE
+tesla;45.652308;9.619005;Bergamo Dalmine;SP 525, 24044 Dalmine;20;250;IT
+tesla;45.540819;13.735655;Koper;Koper;20;250;SI
+tesla;54.070124;9.941487;Freesen Center;Böcklersiedlung-Bugenhagen;20;250;DE
+tesla;49.138504;16.630707;Modřice;U Dálnice 777, 66442 Modřice;20;250;CZ
+tesla;56.116692;10.120864;Viby J;Hasselager;20;250;DK
+tesla;41.208105;-8.688392;Matosinhos;Santa Cruz do Bispo;20;250;PT
+tesla;48.445906;1.538922;Chartres;Avenue Gustave Eiffel 24, 28000 Chartres;20;250;FR
+tesla;46.965959;9.552654;Landquart;Tardisstrasse 20a, 7302 Landquart;20;250;CH
+tesla;46.126615;7.060975;Martigny;1920 Martigny;20;250;CH
+tesla;47.488524;9.740174;Bregenz;Lauterach;20;150;AT
+tesla;47.548104;9.725662;Lindau;Hörbranz;20;250;AT
+tesla;46.129751;6.087651;Saint-Julien-en-Genevois;Route d'Annecy 9000, 74160 Saint-Julien-en-Genevois;20;250;FR
+tesla;52.880497;6.021312;Wolvega;Wolvega;20;250;NL
+tesla;52.358233;5.251803;Almere;Almere Stad;20;250;NL
+tesla;56.136209;8.998832;Herning Centret;Herning;20;250;DK
+tesla;47.046861;2.346594;Bourges Le Vallon;Bourges;20;250;FR
+tesla;44.870824;3.253092;Albaret-Sainte-Marie;près de Saint-Flour;20;250;FR
+tesla;42.775334;2.908201;Rivesaltes;Rivesaltes;20;250;FR
+tesla;50.733401;1.672129;Boulogne-sur-Mer;Saint-Martin-Boulogne;20;250;FR
+tesla;47.279786;-1.595751;Nantes - Treillières;Orvault;20;250;FR
+tesla;50.202873;11.776667;Münchberg-Nord;Münchberg;20;250;DE
+tesla;51.490925;5.424524;Best;Eindhovenseweg-Zuid 144, 5683PX Best;20;250;NL
+tesla;53.618264;12.372708;Linstow;près de Malchow;20;250;DE
+tesla;47.345066;5.157522;Arc sur Tille;Quetigny;20;250;FR
+tesla;47.782075;7.386965;Mulhouse;Sausheim;20;250;FR
+tesla;63.997042;-22.584017;Reykjanesbær;Reykjanesbær;20;250;IS
+tesla;52.048281;4.349105;Rijswijk;Laan van Hoornwijck 29, 2289DG Rijswijk;20;250;NL
+tesla;52.052619;4.402063;Nootdorp;Nootdorp;20;250;NL
+tesla;47.502050;3.984242;Avallon;Rue de la Bergerie 33, 89200 Magny;20;250;FR
+tesla;56.444907;13.603842;Markaryd;près d’Osby;20;250;SE
+tesla;49.672288;8.602186;Bensheim;An der Riedwiese 5, 64625 Bensheim;20;250;DE
+tesla;53.099362;9.977448;Bispingen;Bispingen;20;250;DE
+tesla;44.329055;3.080410;Aire de l'Aveyron;près de Millau;20;250;FR
+tesla;45.504137;6.036978;Porte de Savoie;près de Pontcharra;19;250;FR
+tesla;54.727032;-1.528339;Durham;Ferryhill;19;250;GB
+tesla;50.897843;6.682300;Kerpen;Kerpener Straße, Kerpen;19;250;DE
+tesla;51.655929;-2.431923;Michaelwood Northbound;Dursley;19;250;GB
+tesla;51.657635;-2.426097;Michaelwood Southbound;Dursley;19;250;GB
+tesla;52.391404;13.796019;Gigafactory Berlin;Grünheide;19;250;DE
+tesla;59.916014;10.741638;Oslo Sentrum p-hus;Oslo;18;250;NO
+tesla;56.931834;12.518811;Falkenberg;Mellangårdsvägen 6, 31150 Falkenberg;18;250;SE
+tesla;63.325270;10.305058;Klett;Melhus;18;150;NO
+tesla;53.067343;12.533132;Herzsprung;près de Wittstock;18;250;DE
+tesla;47.354641;13.386003;Flachau;près de Bischofshofen;18;150;AT
+tesla;61.883142;8.267024;Bismo;;18;250;NO
+tesla;47.865335;11.790807;Weyarn;Am Weiglfeld 26, 83629 Weyarn;18;150;DE
+tesla;51.151093;4.432556;Edegem;Kattenbroek 1, 2650 Edegem;18;150;BE
+tesla;53.466924;-2.354009;Manchester Trafford Centre;M17 8AA Manchester;18;250;GB
+tesla;49.528077;8.565778;Viernheim - Rhein-Neckar-Zentrum;Robert-Schuman-Straße 8, 68519 Viernheim;18;250;DE
+tesla;40.443784;-3.691744;Nuevos Ministerios Spercharger;Rios Rosas;18;250;ES
+tesla;48.146487;11.790244;Vaterstetten;Poing;18;250;DE
+tesla;47.567919;10.675920;Füssen;Kemptener Straße 88, 87629 Füssen;18;250;DE
+tesla;47.524656;7.680200;Pratteln;Hardstrasse 55, 4133 Pratteln;18;150;CH
+tesla;59.421169;5.443766;Aksdal;près de Haugesund;18;250;NO
+tesla;49.778768;10.068761;Dettelbach;Rottendorf;18;250;DE
+tesla;51.438076;0.268786;Dartford;Stone;17;150;GB
+tesla;49.208437;2.606773;Senlis;Avenue du Général-de-Gaulle 72, 60300 Senlis;16;150;FR
+tesla;57.028886;14.014860;Toftaholm;304 14 Lagan;16;250;SE
+tesla;46.604042;13.869045;Villach;Villach;16;150;AT
+tesla;45.884211;13.344953;Palmanova;33041 Aiello del Friuli;16;250;IT
+tesla;52.363124;-1.945444;Hopwood Park;Redditch Road, B48 7AU Birmingham;16;150;GB
+tesla;51.737350;-1.094870;Oxford;OX33 1LJ Oxford;16;150;GB
+tesla;51.774454;4.653010;Dordrecht;s-Gravendeel;16;150;NL
+tesla;40.753002;0.606433;L'Aldea;N-340, 43896 L'Aldea;16;250;ES
+tesla;53.105903;6.129426;Drachten;Lavendelheide 4, 9202PD Drachten;16;250;NL
+tesla;49.161202;11.260517;Hilpoltstein;An der Autobahn 2, 91161 Hilpoltstein;16;250;DE
+tesla;52.386505;0.664546;Thetford;Brandon Road, IP24 3TP Thetford;16;250;GB
+tesla;51.577478;4.729980;Breda;Princenhagelaan 5, 4813DA Breda;16;150;NL
+tesla;39.538720;-2.254607;Atalaya del Cañavate;Km 175 Ctra. Madrid-Valencia, 16710 Atalaya del Cañavate;16;250;ES
+tesla;59.490299;10.294335;Holmestrand;Holmestrand;16;150;NO
+tesla;52.061044;5.205151;Bunnik;Baan van Fectio 1, 3981HZ Bunnik;16;150;NL
+tesla;52.022504;4.684546;Gouda;Bloemendaal;16;150;NL
+tesla;51.720530;5.333505;'s-Hertogenbosch;Burgemeester Burgerslaan 50, 5245NH Rosmalen;16;150;NL
+tesla;61.064684;7.510736;Lærdal;;16;250;NO
+tesla;61.575496;6.483437;Skei;près de Førde;16;250;NO
+tesla;60.248878;11.743682;Skarnes;près de Kongsvinger;16;150;NO
+tesla;51.428447;-0.898887;Wokingham;Mill Lane, RG41 5DG Wokingham;16;150;GB
+tesla;52.992912;6.524458;Assen;Balkenweg 1, 9405CC Assen;16;250;NL
+tesla;46.051844;14.451923;Ljubljana;Ljubljana;16;250;SI
+tesla;50.355659;9.753887;Motten;Hauptstraße 13, 97786 Motten;16;150;DE
+tesla;51.535301;-3.577570;Sarn Park;CF32 9SY Bridgend;16;250;GB
+tesla;43.727720;7.186435;Nice;Boulevard du Mercantour 606, 06200 Nice;16;250;FR
+tesla;50.917900;6.833128;Frechen;Europaallee 8, 50226 Frechen;16;250;DE
+tesla;60.969143;9.291315;Leira;;16;250;NO
+tesla;45.820348;4.760195;Dardilly;Dardilly;16;250;FR
+tesla;51.495166;7.284769;Bochum - Ruhr Park;Harpen;16;250;DE
+tesla;47.273317;11.475322;Hall in Tirol;Rum;16;250;AT
+tesla;52.287265;6.773272;Hengelo;Bornsestraat 400, 7556BN Hengelo;16;250;NL
+tesla;48.247082;16.464303;Donaustadt;Donaustadt;16;250;AT
+tesla;62.395897;17.252218;Sundsvall West;Bergsgatan 127, 853 50 Sundsvall;16;250;SE
+tesla;41.663969;0.605379;Lleida;Carrer de la Variant, 25123 Torrefarera;16;250;ES
+tesla;47.611908;1.339393;Blois;Rue des Onze Arpents, 41000 Blois;16;250;FR
+tesla;49.934740;9.353649;Weibersbrunn;près de Laufach;16;250;DE
+tesla;47.271716;5.043421;Dijon;Longvic;16;250;FR
+tesla;48.691358;9.003695;Böblingen;Graf-Zeppelin-Platz 1, 71034 Böblingen;16;250;DE
+tesla;61.714920;17.042806;Hudiksvall;Medskog Norra 5, 82440 Hudiksvall;16;250;SE
+tesla;58.677161;13.814678;Mariestad;Mariestad;16;250;SE
+tesla;55.434013;13.839867;Ystad;Ystad;16;250;SE
+tesla;58.393291;11.758114;Hogstorp;451 95 Uddevalla;16;250;SE
+tesla;61.454404;10.189087;Fåvang;;16;250;NO
+tesla;48.393742;11.070511;Dasing;An der Brandleiten 6, 86453 Dasing;16;250;DE
+tesla;51.924834;4.372153;Schiedam;Hargalaan 6, 3118JA Schiedam;16;250;NL
+tesla;47.923448;10.209269;Woringen;Bahnhofstraße 12, 87789 Woringen;16;250;DE
+tesla;47.408623;9.305677;St. Gallen;Zürcher Strasse 464, 9015 St. Gallen;16;250;CH
+tesla;51.177145;-1.756316;Amesbury;Mid Summer Place, Amesbury;16;250;GB
+tesla;52.471279;-1.874217;Birmingham-St Andrews;Small Heath Highway 110, B10 0BW Birmingham;16;250;GB
+tesla;47.422809;14.759226;près de Trofaiach;près de Trofaiach;16;250;AT
+tesla;55.933918;-3.407749;Edinburgh-Newbridge;Cliftonhall Road 23, EH28 8PW Edinburgh;16;250;GB
+tesla;51.489454;0.286554;Grays;Arterial Road West, RM20 2ZP Thurrock Grays;16;250;GB
+tesla;51.526793;-0.283485;London-Park Royal;Dukes Road 152, W3 0SL London;16;250;GB
+tesla;43.647638;1.369716;Blagnac;Blagnac;16;250;FR
+tesla;48.430704;-4.470130;Brest;Kergaradec - Centre Commercial E. Leclerc, 29850 Gouesnou;16;250;FR
+tesla;46.835792;0.541946;Châtellerault;rue de la Désirée 25, 86100 Châtellerault;16;250;FR
+tesla;44.036401;1.378389;Montauban;Route du Nord 445, 82000 Montauban;16;250;FR
+tesla;43.294067;-3.005096;MegaPark Barakaldo;Avenida de la Ribera, Barakaldo;16;250;ES
+tesla;50.671290;5.543253;Liège;Chaussée de Tongres 269, 4000 Liège;16;250;BE
+tesla;50.715615;-3.464931;Exeter;Sandygate Roundabout, Exeter;16;250;GB
+tesla;51.480755;-0.444227;Heathrow Terminals 2 & 3;Cranford;16;250;GB
+tesla;50.733955;9.241398;Alsfeld;36304 Alsfeld;16;250;DE
+tesla;44.483750;11.268051;Bologna - Casalecchio di Reno;Via Aldo Moro 64, 40033 Casalecchio di Reno;16;250;IT
+tesla;60.933188;11.676286;Hernes;près d’Elverum;16;150;NO
+tesla;52.335859;5.643490;Harderwijk;Harderwijk;16;250;NL
+tesla;50.869882;4.502003;Zaventem;Weiveldlaan 29, 1930 Zaventem;16;250;BE
+tesla;46.682230;14.679092;Völkermarkt;près de Mežica;16;250;AT
+tesla;47.437106;10.766048;Heiterwang;Reutte;16;250;AT
+tesla;58.972030;5.736919;Stavanger;Stavanger;16;250;NO
+tesla;47.033508;15.414534;Straßgang;Straßgang;16;250;AT
+tesla;47.928744;13.502271;près d’Attnang-Puchheim;près d’Attnang-Puchheim;16;250;AT
+tesla;47.218692;10.731525;Imst;Imst;16;250;AT
+tesla;50.027573;19.950967;Krakow;Kraków;16;250;PL
+tesla;51.871882;-0.397283;Luton;Luton;16;250;GB
+tesla;40.945584;-5.639484;Salamanca;Santa Marta de Tormes;16;250;ES
+tesla;44.236366;5.913081;Sisteron  Val de Durance;Allée des Tilleuls, 04200 Sisteron;16;250;FR
+tesla;45.012300;-0.424888;Saint-André-de-Cubzac;Avenue de l'Europe 1040, 33240 Saint-André-de-Cubzac;16;250;FR
+tesla;53.316268;-1.280986;Woodall;Killamarsh;16;250;GB
+tesla;44.903773;6.629984;Briançon;Briançon;16;250;FR
+tesla;60.425152;7.247472;Vøringsfossen;;16;250;NO
+tesla;45.086582;10.856255;Mantova;Cerese;16;250;IT
+tesla;41.951934;8.792844;Ajaccio;Ajaccio;16;250;FR
+tesla;46.573155;1.502363;Argenton sur Creuse;Argenton-sur-Creuse;16;250;FR
+tesla;43.818835;5.796769;Manosque;Manosque;16;250;FR
+tesla;48.848264;-1.211758;Villedieu les Poêles;près d’Avranches;16;250;FR
+tesla;55.719822;-3.953747;Larkhall;Larkhall;16;250;GB
+tesla;41.006960;0.908950;l'Hospitalet de l'Infant;près de Mont-roig del Camp;16;250;ES
+tesla;48.705635;2.255543;Villebon sur Yvette;Villebon-sur-Yvette;16;250;FR
+tesla;41.965854;2.780818;Salt;Salt;16;250;ES
+tesla;50.083590;4.524148;Couvin;Couvin;16;250;BE
+tesla;61.448513;5.886170;Førde;Førde;16;250;NO
+tesla;49.347568;6.125362;Terville;Terville;16;250;FR
+tesla;62.657137;9.882088;Oppdal East;;16;250;NO
+tesla;59.924147;10.726168;Bogstadveien;Oslo;16;250;NO
+tesla;53.378804;9.898491;Rosengarten;Eckeler Straße 7, 21224 Seevetal;16;250;DE
+tesla;51.488542;-0.388811;Heston Eastbound;Heston;16;250;GB
+tesla;45.388770;9.258818;San Giuliano Milanese;San Donato Milanese;16;250;IT
+tesla;51.720232;-0.037307;Cheshunt;Cheshunt;16;250;GB
+tesla;52.026204;5.138120;Houten;Nieuwegein;16;250;NL
+tesla;49.582247;6.126161;Luxembourg Urban;Gasperich;16;250;LU
+tesla;51.412918;-0.306492;Kingston upon Thames;Kingston upon Thames;16;250;GB
+tesla;51.899357;-0.207756;Stevenage;Stevenage;16;250;GB
+tesla;42.220334;-3.998678;Villaquirán de los Infantes;près de Burgos;16;250;ES
+tesla;52.686785;-2.015664;Cannock;Cannock;16;250;GB
+tesla;52.429809;-2.017195;Frankley - Southbound;Bartley Green;16;250;GB
+tesla;56.884174;14.763345;Växjö;Växjö;16;250;SE
+tesla;53.924261;-1.078008;York;York;16;250;GB
+tesla;53.770447;-1.750519;Bradford;Bradford;16;250;GB
+tesla;56.231406;15.258105;Ronneby;Ronneby;16;250;SE
+tesla;57.263223;16.427706;Oskarshamn;Oskarshamn;16;250;SE
+tesla;64.901780;25.535597;Kempele;Kempele;16;250;FI
+tesla;63.037044;10.291830;Støren;près de Melhus;16;250;NO
+tesla;44.882270;-0.563377;Bordeaux Lac;Le Bouscat;16;250;FR
+tesla;60.656795;6.437202;Skulestadmo;Voss;16;250;NO
+tesla;59.608726;16.622419;Västerås;Västerås;16;250;SE
+tesla;52.353265;16.837775;Poznan;Plewiska;16;250;PL
+tesla;52.170363;20.936039;Warsaw;Włochy;16;250;PL
+tesla;54.646839;-2.781279;Rheged;Penrith;16;250;GB
+tesla;61.903253;6.717821;Stryn Tonningsgata;Stryn;16;250;NO
+tesla;51.564905;-1.796786;Swindon;Swindon;16;250;GB
+tesla;41.969667;12.540630;Roma North;Casal de' Pazzi;16;250;IT
+tesla;55.454775;11.786719;Ringsted;Ringsted;16;250;DK
+tesla;47.083282;17.925386;Veszprém;Dornyai Béla utca, Veszprém;16;250;HU
+tesla;39.028378;-1.886983;Albacete;Albacete;16;250;ES
+tesla;47.518006;-0.606551;Avrillé;Avrillé;16;500;FR
+tesla;45.785946;3.141571;Clermont-Ferrand;Clermont-Ferrand;16;250;FR
+tesla;49.163932;-0.424737;Caen;Caen;16;250;FR
+tesla;56.122257;9.172500;Ikast;Ikast;16;250;DK
+tesla;51.281760;5.650986;Weert;Eindhovenseweg 101, 6002TB Weert;16;250;NL
+tesla;51.911385;7.398569;Nottuln;Nottuln;16;250;DE
+tesla;49.544047;11.028710;Erlangen;Erlangen;16;250;DE
+tesla;55.786386;9.667898;Hedensted;Løsning;16;150;DK
+tesla;52.388715;13.498069;Schönefeld;Schönefeld;16;250;DE
+tesla;57.389280;10.510393;Frederikshavn;Frederikshavn;16;250;DK
+tesla;59.658987;17.076958;Enköping;Enköping;16;150;SE
+tesla;51.005105;2.280983;Grande-Synthe;Route Nationale 40, 59760 Grande-Synthe;16;250;FR
+tesla;48.493433;-2.722731;Saint-Brieuc;Rue de la Landelle 5, 22360 Saint-Brieuc;16;250;FR
+tesla;50.456619;3.940294;Mons;Mons;16;250;BE
+tesla;55.640169;11.830563;Kirke Såby;près de Holbæk;16;250;DK
+tesla;55.732387;9.134694;Billund;Billund;16;250;DK
+tesla;57.004167;9.871364;Aalborg;Svenstrup;16;250;DK
+tesla;45.532309;10.164798;Brescia;Via D'Antona e Biagi, 25030 Roncadelle;16;250;IT
+tesla;39.806499;-7.515669;Castelo Branco;Castelo Branco;16;250;PT
+tesla;51.083938;-0.199169;Pease Pottage;Broadfield;16;250;GB
+tesla;49.994008;9.070730;Kleinostheim;Kleinostheim;16;250;DE
+tesla;51.510027;-2.156306;Leigh Delamere Westbound;Chippenham;16;250;GB
+tesla;46.624983;7.037397;Bulle;Rue de l'Industrie 31, 1630 Bulle;16;250;CH
+tesla;47.011960;6.996455;Neuchâtel;Av. des Champs-Montants 2, 2074 Neuchâtel;16;250;CH
+tesla;46.891903;7.542760;Rubigen;Belpstrasse 103, 3113 Rubigen;16;150;CH
+tesla;55.932675;12.259987;Hillerød;Hillerød;16;250;DK
+tesla;47.272979;9.617595;Rankweil;Rankweil;16;250;AT
+tesla;46.194776;6.255298;Annemasse;Ville-la-Grand;16;250;FR
+tesla;54.996851;-3.059644;près d’Annan;près d’Annan;16;250;GB
+tesla;53.196205;6.516250;Groningen;Hoogkerk;16;250;NL
+tesla;51.566514;4.469797;Roosendaal;Oud Gastel;16;250;NL
+tesla;48.444668;-2.068302;Dinan;Dinan;16;250;FR
+tesla;55.598019;13.096028;Malmö Toftanäs;Arlöv;16;250;SE
+tesla;63.466394;10.917978;Stjørdal;Stjørdal;16;150;NO
+tesla;46.174867;-1.170261;La Rochelle;La Rochelle;16;500;FR
+tesla;50.583385;3.089844;Lille;Faches-Thumesnil;16;150;FR
+tesla;51.492440;0.271023;Thurrock;Aveley;16;250;GB
+tesla;43.120993;5.850806;Toulon;Chemin de la Capellane 80, 83500 La Seyne-sur-Mer;16;250;FR
+tesla;55.308813;10.809717;Nyborg;Nyborg;16;250;DK
+tesla;44.351682;8.565483;Varazze;Via Maestri d'Ascia 24, 17019 Varazze;16;250;IT
+tesla;49.863477;2.278243;Amiens;Route d'Amiens, Dury;16;250;FR
+tesla;68.238879;14.565986;Svolvær;;16;250;NO
+tesla;49.252752;3.975822;Reims-Tinqueux;Route de Soissons, 51430 Tinqueux;16;250;FR
+tesla;45.265707;5.876379;Crolles;Crolles;16;250;FR
+tesla;46.894953;18.057879;Siófok;Siófok;16;250;HU
+tesla;45.553147;6.645692;Aime La Plagne;près de Bourg-Saint-Maurice;16;250;FR
+tesla;45.526082;5.975792;Aire de l’Abis  2;La Ravoire;16;250;FR
+tesla;52.238284;8.162964;Bissendorf;Zum Eistruper Feld 1, 49143 Bissendorf;16;250;DE
+tesla;44.864840;4.864977;Aire Portes les Valences Ouest;Portes-lès-Valence;16;250;FR
+tesla;51.401508;12.181332;Leipzig-Flughafen;An der Autobahn 1, Schkeuditz;16;250;DE
+tesla;50.133679;8.561119;Eschborn;Eschborn;16;250;DE
+tesla;50.115554;7.597929;Pfalzfeld;près de Kastellaun;16;150;DE
+tesla;51.543074;5.111792;Tilburg;Dokter Bloemenlaan 8, 5022KW Tilburg;16;250;NL
+tesla;51.796294;5.254726;Zaltbommel;Zaltbommel;16;150;NL
+tesla;53.259676;7.455586;Leer - Ems Park;Nüttermoorer Straße 2, Leer;16;250;DE
+tesla;48.958057;2.477356;Aulnay-sous-Bois;Le Blanc-Mesnil;16;250;FR
+tesla;52.423751;10.733055;Westhagen;Westhagen;16;250;DE
+tesla;52.687472;13.566716;Bernau bei Berlin;Bernau bei Berlin;16;250;DE
+tesla;52.213228;4.503382;Sassenheim;Warmonderweg 8, 2171AH Sassenheim;16;250;NL
+tesla;47.603594;18.388261;Tatabánya;Tatabánya;16;250;HU
+tesla;57.455827;10.040698;Hjørring;Hjørring;16;250;DK
+tesla;50.661560;4.380547;Braine-l'Alleud;Chau. de Nivelles 300, 1420 Braine-l'Alleud;16;250;BE
+tesla;51.202491;9.468547;Guxhagen;Guxhagen;16;250;DE
+tesla;49.768458;9.940129;Würzburg;Mergentheimer Straße 31, 97084 Würzburg;16;250;DE
+tesla;51.370189;9.633769;Lutterberg;Triftstraße 11, 34355 Staufenberg;16;250;DE
+tesla;45.398224;10.972241;Verona;Ca' di David;16;250;IT
+tesla;52.948412;-0.678252;Grantham;NG32 2AB Grantham;16;150;GB
+tesla;49.410019;2.113718;Beauvais;Beauvais;16;250;FR
+tesla;47.844356;21.141820;Polgár;Polgár;16;500;HU
+tesla;50.485945;4.797164;Namur;Avenue d'Ecolys 2, 5020 Suarlée;15;250;BE
+tesla;51.412809;0.134096;London - Sidcup;Maidstone road, DA14 5BQ Sidcup;15;250;GB
+tesla;47.649061;12.197622;Kiefersfelden;Kiefersfelden;15;250;DE
+tesla;49.815498;8.620221;Pfungstadt;Pfungstadt;15;250;DE
+tesla;47.199973;8.794537;Seedamm Center;Gwattstrasse 11, 8808 Pfäffikon;15;250;CH
+tesla;53.718916;-2.653884;Preston;Clayton-le-Woods;15;250;GB
+tesla;51.305509;0.902156;Faversham;Faversham;15;250;GB
+tesla;47.825852;12.386476;Bernau am Chiemsee;Bernau am Chiemsee;15;250;DE
+tesla;41.175381;-8.565707;Rio Tinto;Rio Tinto;15;250;PT
+tesla;59.426408;15.827339;Arboga;Burskapsvägen 1, 73295 Arboga;14;150;SE
+tesla;55.766355;12.990464;Löddeköpinge;Löddeköpinge;14;150;SE
+tesla;51.526732;-2.599723;Bristol-Cribbs Causeway;BS34 5DG Bristol;14;150;GB
+tesla;60.648514;17.120364;Gävle;Gävle Brovägen, 80591 Gävle;14;150;SE
+tesla;59.496459;17.924360;Sollentuna;Upplands Väsby;14;250;SE
+tesla;58.227105;14.668428;Ödeshög;près de Hjo;14;150;SE
+tesla;55.507934;-3.694838;Abington;ML12 6RG Biggar;14;150;GB
+tesla;55.007797;-3.083315;Gretna Green;DG16 5HQ Gretna Green;14;150;GB
+tesla;47.804543;16.210611;Wiener Neustadt;Wiener Neustadt;14;250;AT
+tesla;38.921816;-6.375152;Mérida;Polígono Industrial el Prado, Calle las Palmas 7, 06800 Mérida;14;250;ES
+tesla;52.266776;12.922258;Beelitz;Dr.-Herrmann-Straße, 14547 Beelitz;14;150;DE
+tesla;51.095062;4.011858;Lokeren;Zelebaan 100, 9160 Lokeren;14;250;BE
+tesla;60.193053;5.464821;près de Nesttun;près de Nesttun;14;150;NO
+tesla;49.138415;8.562465;Bruchsal;Kammerforststraße 17, 76646 Bruchsal;14;150;DE
+tesla;51.268113;4.402919;Antwerp;Luithagen-Haven 6, 2030 Antwerpen;14;250;BE
+tesla;53.028260;8.808818;Brinkum;Bremer Straße 112, 28816 Stuhr;14;150;DE
+tesla;56.024874;14.116945;Kristianstad;Kristianstad;14;250;SE
+tesla;48.218876;10.127589;Illertissen;Illertissen;14;250;DE
+tesla;47.281458;15.993793;Hartberg;près de Gfangen;14;250;AT
+tesla;43.036522;-7.569009;Lugo;Rúa Veiga Grande, 27003 Lugo;14;250;ES
+tesla;45.694489;0.178857;Angoulême;Rue des Meneaux 122, 16430 Angoulême;14;250;FR
+tesla;57.980009;16.482509;Edsbruk;590 98 Edsbruk;14;250;SE
+tesla;60.129711;12.998155;Torsby;près de Sunne;14;150;SE
+tesla;52.483418;-2.113462;Merry Hill;Brierley Hill;14;250;GB
+tesla;45.567329;9.362371;Agrate Brianza;Caponago;14;250;IT
+tesla;42.873756;12.021964;Fabro;près d’Orvieto;14;250;IT
+tesla;51.169967;3.196687;Brugge;Leikendreef 1, 8200 Brugge;14;250;BE
+tesla;47.003870;9.525837;Maienfeld;Werkhofstrasse 1, 7304 Maienfeld;14;125;CH
+tesla;49.345013;0.096508;Deauville;Trouville-sur-Mer;14;250;FR
+tesla;46.556725;6.561624;Bussigny;Route de Condémine 35, 1030 Bussigny;14;130;CH
+tesla;47.310783;7.935035;Oftringen;Zürichstrasse 52, 4665 Oftringen;14;125;CH
+tesla;49.912236;10.000720;Gramschatzer Wald;Rimpar;14;250;DE
+tesla;50.643679;10.684627;Zella-Mehlis;An der Quelle 5, 98544 Zella-Mehlis;14;250;DE
+tesla;50.993354;5.242181;Heusden-Zolder;Industrieweg 15, 3550 Heusden-Zolder;14;250;BE
+tesla;44.441059;26.154460;Bucharest Mega Mall;Sector 2;14;250;RO
+tesla;52.301879;21.088137;Warsaw Radzymińska;Ząbki;13;250;PL
+tesla;51.626535;4.869813;Oosterhout;Beneluxweg 1, 4904SJ Oosterhout;12;150;NL
+tesla;59.770830;10.260771;Lier nord;Tranby;12;250;NO
+tesla;59.570142;7.992534;Åmot;;12;150;NO
+tesla;50.588808;4.308028;Nivelles-Sud;Chaussée de Mons 22, 1400 Nivelles;12;150;BE
+tesla;51.504467;-0.015762;London - Canary Wharf;Canada Square, E14 5EW London;12;250;GB
+tesla;58.351635;11.811564;Uddevalla;près d’Uddevalla;12;250;SE
+tesla;68.860177;18.346578;Setermoen;;12;150;NO
+tesla;52.278997;9.350845;Lauenau;Rodenberg;12;250;DE
+tesla;50.685997;-3.450003;Exeter;EX3 0QH Exeter;12;250;GB
+tesla;44.574221;10.981224;Modena;Strada Vignolese 1684, 41126 Modena;12;150;IT
+tesla;52.481701;13.356707;Berlin EUREF;Schöneberg;12;250;DE
+tesla;51.687541;-0.223549;South Mimms;Bignell's Corner, EN6 3QQ Potters Bar;12;150;GB
+tesla;64.464830;12.316508;Grong;;12;150;NO
+tesla;50.482828;7.750302;Mogendorf;Im Reimersheck 4, 56424 Mogendorf;12;250;DE
+tesla;53.617883;10.239377;Braak;Braaker Bogen 33, 22145 Braak;12;250;DE
+tesla;42.372079;12.471607;Magliano Sabina;Via Flaminia 64, 02046 Magliano Sabina;12;150;IT
+tesla;59.122013;9.707461;Porsgrunn;Porsgrunn;12;150;NO
+tesla;51.441808;6.611964;Moers;Krefelder Straße 169, 47447 Moers;12;150;DE
+tesla;61.590477;9.721481;Vinstra;;12;150;NO
+tesla;52.084309;-0.748384;Newport Pagnell, UK - Southbound;MK16 8DS Newport Pagnell;12;250;GB
+tesla;63.810543;20.250353;Umeå;Marknadsgatan 19, 90421 Umeå;12;150;SE
+tesla;38.143132;-3.722914;Guarromán;23210 Guarromán;12;250;ES
+tesla;50.336722;3.455976;Valenciennes;Rue de Maugré, 59220 Rouvignies;12;250;FR
+tesla;44.225839;5.912316;Sisteron;Allée des Tilleuls, 04200 Sisteron;12;250;FR
+tesla;43.511979;5.466397;Aix-en-Provence - Val de l'Arc;Aix-en-Provence;12;250;FR
+tesla;51.839062;5.090632;Vuren;Zeiving 21, 4214KT Vuren;12;150;NL
+tesla;52.178305;5.912630;Apeldoorn;Van Golsteinlaan 20, 7339GT Ugchelen;12;150;NL
+tesla;51.470047;6.057100;Horst;Tienrayseweg 2, 5961NL Horst;12;250;NL
+tesla;52.650795;5.038886;Hoorn;Westfriese Parkweg 1, 1625MA Hoorn;12;150;NL
+tesla;42.701165;-2.919520;Rivabellosa;Poligono Industrial Arasur, 01213 Rivabellosa;12;250;ES
+tesla;59.561358;7.356798;Hovden;;12;150;NO
+tesla;62.557785;7.685355;Åndalsnes;près de Molde;12;150;NO
+tesla;50.592199;5.848572;Verviers;Rue de la Station 4, 4800 Verviers;12;250;BE
+tesla;47.070950;15.578136;Hart bei Graz;Hart bei Graz;12;150;AT
+tesla;50.921443;4.032660;Aalst;Villalaan 20, 9300 Aalst;12;250;BE
+tesla;50.805509;3.274515;Kortrijk;President Kennedylaan 100, 8500 Kortrijk;12;150;BE
+tesla;63.734363;11.281415;Levanger;Levanger;12;150;NO
+tesla;59.816850;6.752256;Røldal;;12;150;NO
+tesla;66.306219;14.150533;Mo i Rana;Mo i Rana;12;150;NO
+tesla;64.847633;13.015713;Brekkvasselv;;12;250;NO
+tesla;56.386047;-3.479557;Perth;PH2 0PX Perth;12;150;GB
+tesla;47.728358;11.362095;Sindelsdorf;Penzberg;12;250;DE
+tesla;41.623188;-3.687728;Aranda de Duero;N-I, Km 152, 09471 Fuentespina;12;250;ES
+tesla;51.880809;0.788626;Colchester;London Road, CO6 1DU Colchester;12;150;GB
+tesla;47.439460;18.889775;Törökbálint;Torbágy utca 1, 2045 Törökbálint;12;250;HU
+tesla;48.695114;21.235599;Košice;Košice;12;250;SK
+tesla;44.243036;12.081474;Forlì;Forlì;12;250;IT
+tesla;48.625628;12.320234;Wörth;près d’Essenbach;12;250;DE
+tesla;52.724202;6.883407;Emmen;Bargeres;12;250;NL
+tesla;48.282728;12.554809;Erharting;Rohrbach;12;250;DE
+tesla;53.823232;10.503625;Reinfeld;Im Weddern, 23858 Reinfeld;12;250;DE
+tesla;42.007728;-5.663305;Benavente;Calle Simón Bolívar, 49600 Benavente;12;250;ES
+tesla;53.630561;-2.692559;Charnock Richard;PR7 5LR Chorley;12;150;GB
+tesla;48.956083;9.245447;Murr;Gottlieb-Daimler-Straße 37, 71711 Murr;12;250;DE
+tesla;58.435438;15.590951;Linköping;Linköping;12;250;SE
+tesla;49.273898;8.695474;Rauenberg;Rauenberg;12;150;DE
+tesla;51.731820;9.972779;Northeim Nord;Westerlange 1, 37154 Northeim;12;250;DE
+tesla;48.407812;10.599547;Zusmarshausen;Am Innovationspark 2, 86441 Zusmarshausen;12;250;DE
+tesla;62.537300;15.919012;Ånge;Borgsjöbyn 141, 84197 Ånge;12;250;SE
+tesla;40.906895;9.515987;Olbia;Via Ragazzi del 99, 07026 Olbia-Tempio;12;250;IT
+tesla;52.656312;1.287642;Norwich Service Centre;Norwich;12;250;GB
+tesla;52.168156;0.109053;Trumpington;Hauxton Road, CB2 9FT Great Chesterford;12;250;GB
+tesla;45.952728;6.628589;Sallanches;Sallanches;12;250;FR
+tesla;47.017386;4.837784;Beaune;Beaune;12;150;FR
+tesla;48.039664;11.661340;Brunnthal;Ottobrunn bei München;12;250;DE
+tesla;52.170550;11.485004;Irxleben;près de Barleben;12;250;DE
+tesla;53.057646;9.165032;Posthausen;Ottersberg;12;250;DE
+tesla;49.982450;10.555642;Knetzgau;Knetzgau;12;250;DE
+tesla;47.817058;12.120641;Rosenheim;Am Oberfeld 25, 83026 Rosenheim;12;250;DE
+tesla;53.879255;11.454036;Wismar;Querstraße 1, 23970 Wismar;12;250;DE
+tesla;46.298232;-0.375338;Vouillé;Aire du Poitou-Charentes, 79230 Vouillé;12;250;FR
+tesla;60.478809;15.438901;Borlänge;Bygatan 33, 78434 Borlänge;12;250;SE
+tesla;62.034522;14.366178;Sveg;Vallarvägen 5, 84233 Sveg;12;250;SE
+tesla;48.826929;2.118592;Parly 2  (Niveau 2;Avenue Charles de Gaulle, 78150 Le Chesnay-Rocquencourt;12;250;FR
+tesla;60.410324;7.325257;Maurset;;12;250;NO
+tesla;61.904626;6.725761;Stryn;Stryn;12;250;NO
+tesla;62.739444;7.199849;Molde;Molde;12;250;NO
+tesla;59.566830;9.218931;Notodden;Notodden;12;250;NO
+tesla;51.710836;8.713938;Paderborn;Balhorner Feld 11, 33106 Paderborn;12;250;DE
+tesla;48.306438;11.634775;Eching;Eching;12;250;DE
+tesla;52.213237;8.814490;Bad Oeynhausen;Bad Oeynhausen;12;250;DE
+tesla;59.328015;17.016397;Strängnäs;Kvartsgatan 6, 64547 Strängnäs;12;250;SE
+tesla;47.383494;19.026853;Szigetszentmiklós;Budatétény;12;250;HU
+tesla;52.122746;10.229359;Burgdorf;Grundstöber 11-12, 38272 Burgdorf;12;250;DE
+tesla;50.552816;8.532822;Wetzlar;Am Leitz-Park 4, Wetzlar;12;250;DE
+tesla;59.480722;8.635656;Seljord;près de Notodden;12;250;NO
+tesla;62.595827;9.689120;Oppdal;;12;250;NO
+tesla;45.058618;7.612598;Torino Grugliasco;Via Crea 10, 10095 Grugliasco Torino;12;250;IT
+tesla;52.072930;-1.341760;Banbury;Lockheed Close, OX16 1LX Banbury;12;250;GB
+tesla;52.918517;-1.472403;Derby;DE1 2PL Derby;12;150;GB
+tesla;55.835916;-3.984242;Eurocentral;Parklands Avenue, ML1 4WQ Motherwell;12;150;GB
+tesla;52.956128;-1.146419;Nottingham City Centre;Glasshouse Street, NG1 3QB Nottingham;12;250;GB
+tesla;51.502356;-0.001845;North Greenwich;Waterview Drive 1, SE10 0TW London;12;150;GB
+tesla;51.577796;0.184899;Romford;Western Road, Romford;12;250;GB
+tesla;51.729657;-1.249505;Oxford Redbridge;Abingdon Road, OX1 4XG Oxford;12;250;GB
+tesla;51.545696;-0.474397;Uxbridge;Chippendale Waye, UB8 1QJ Uxbridge;12;150;GB
+tesla;51.067223;-1.299999;Winchester;Easton Lane, SO23 7RR Winchester;12;250;GB
+tesla;49.593949;8.632450;Hemsbach;Seeweg 8, 69502 Hemsbach;12;250;DE
+tesla;48.128946;7.368816;Colmar;Rue du Buhlfeld, 68125 Houssen;12;250;FR
+tesla;50.951669;5.353203;Hasselt;Kempische Steenweg 293/16, 3500 Hasselt;12;250;BE
+tesla;40.724038;31.464931;Bolu;près de Bolu;12;250;TR
+tesla;43.389129;-5.803820;Lugones;km. 4,5 Autovía de la Plata, 33429 Lugones;12;250;ES
+tesla;42.078112;-7.715078;Xinzo de Limia;s/n Pista de Morgade, Xinzo de Limia;12;250;ES
+tesla;46.786405;13.522180;Spittal an der Drau;Spittal an der Drau;12;250;AT
+tesla;44.916669;8.599629;Alessandria;20 Via Vecchia Torino, 15121 Alessandria;12;250;IT
+tesla;60.040234;9.155109;Veggli;;12;250;NO
+tesla;61.578466;26.009547;Hartola;Yhdystie, Hartola;12;250;FI
+tesla;67.258832;15.401040;Fauske;Fauske;12;250;NO
+tesla;51.601736;-2.934299;Newport;NP18 1HQ Newport;12;250;GB
+tesla;53.613529;7.166853;Norden;Zum Bahnkolk, 26506 Norden;12;250;DE
+tesla;44.637139;-0.960373;Biganos;Aushopping, 33380 Biganos;12;250;FR
+tesla;45.467501;8.462231;Vicolungo;Piazza Santa Caterina 1, 28060 Vicolungo;12;250;IT
+tesla;50.452373;4.430227;Charleroi;Rue Hubert Bastin 7, 6040 Charleroi;12;250;BE
+tesla;42.220715;-8.724909;Vigo;Rua do Miradoiro 2, 36210 Vigo;12;250;ES
+tesla;47.017180;8.301256;Kriens;Ringstrasse 19, 6010 Kriens;12;250;CH
+tesla;44.265360;8.425223;Vado Ligure;Via Piave, 17047 Vado Ligure Savona;12;250;IT
+tesla;37.823226;-0.809719;San Pedro del Pinatar;San Pedro del Pinatar;12;250;ES
+tesla;51.313590;9.493845;Kassel Galeria;Neue Fahrt 9, 34117 Kassel;12;250;DE
+tesla;49.257985;10.501796;Herrieden;Am Eichelberg 1, 91567 Herrieden;12;250;DE
+tesla;52.985461;7.248120;Heede;Green Energy Park 1, 26892 Heede;12;250;DE
+tesla;53.479762;10.025175;Hamburg - Stillhorn;Stillhorner Weg, 21109 Hamburg;12;250;DE
+tesla;48.148241;11.464630;München - Pasing Arcaden;Pasing;12;250;DE
+tesla;48.821599;9.296723;Waiblingen;Stuttgarter Straße 13, 71332 Waiblingen;12;250;DE
+tesla;48.999839;12.148529;Regensburg - Ostenviertel;Regensburg;12;150;DE
+tesla;51.632656;9.909909;Nörten-Hardenberg;Obere Dorfstraße 32, 37176 Nörten-Hardenberg;12;250;DE
+tesla;51.438631;-0.968857;Reading - Katesgrove;Basingstoke Road 160, RG2 0HJ Reading;12;250;GB
+tesla;51.249526;-0.559487;Guildford;GU1 1UP Guildford;12;250;GB
+tesla;49.414062;0.266338;Honfleur;Avenue de Normandie, 14600 Honfleur;12;250;FR
+tesla;60.354488;10.572335;Gran;près de Hønefoss;12;250;NO
+tesla;44.419657;7.849971;Mondovì;Breo;12;250;IT
+tesla;37.440199;-5.885649;San José de la Rinconada;Calle Finca los Espartales, 41309 San José de la Rinconada;12;250;ES
+tesla;43.984165;11.215806;Barberino di Mugello;Barberino di Mugello;12;250;IT
+tesla;55.772478;12.505087;Lyngby Storcenter;Kongens Lyngby;12;250;DK
+tesla;46.497544;3.362686;Aire du Bourbonnais;près d’Yzeure;12;250;FR
+tesla;60.292637;24.061906;Lohja;Lohja;12;250;FI
+tesla;43.294376;5.479667;Marseille La Valentine;Saint-Marcel;12;250;FR
+tesla;60.879594;6.845605;Gudvangen;près de Hermansverk;12;250;NO
+tesla;40.217537;-0.939659;près de Teruel;près de Teruel;12;250;ES
+tesla;58.897058;5.703707;Forus;Sola;12;250;NO
+tesla;62.221127;9.545076;Hjerkinn;;12;250;NO
+tesla;59.776014;5.487482;Stord;Leirvik;12;250;NO
+tesla;60.151844;15.191803;Ludvika;Prästgårdsgatan 13, 77132 Ludvika;12;250;SE
+tesla;59.311459;18.175273;Nacka;Per Hallströms Väg 15, 13139 Nacka;12;250;SE
+tesla;59.297787;15.206336;Örebro;Boglundsgatan 2, 70374 Örebro;12;250;SE
+tesla;61.827617;16.094889;Ljusdal;Norra Järnvägsgatan 36, 82732 Ljusdal;12;250;SE
+tesla;47.149643;18.431411;Székesfehérvár;Székesfehérvár;12;250;HU
+tesla;40.004581;-0.055879;Castellón;Castelló de la Plana;12;250;ES
+tesla;51.488339;-0.395607;Heston Westbound;Heston;12;250;GB
+tesla;52.084200;1.117500;Ipswich;Ipswich;12;250;GB
+tesla;47.466780;-0.524652;Angers Espace Anjou;Angers;12;250;FR
+tesla;52.202844;6.888999;Enschede;Enschede;12;250;NL
+tesla;61.556734;23.562438;Ylöjärvi;Ylöjärvi;12;250;FI
+tesla;50.141144;8.581114;Globus Eschborn;Eschborn;12;250;DE
+tesla;51.858348;-4.311563;Carmarthen;Carmarthen;12;250;GB
+tesla;51.453502;0.246758;Dartford Service Centre;Capstan Court, DA2 6QG Dartford;12;250;GB
+tesla;48.783484;8.192313;Cité;Sinzheim;12;250;DE
+tesla;57.063431;12.352787;près de Varberg;près de Varberg;12;250;SE
+tesla;51.547140;5.997181;Venray;Venray;12;250;NL
+tesla;47.096640;13.632726;St. Michael im Lungau;près de Spittal an der Drau;12;250;AT
+tesla;37.789999;-3.776158;Jaén;Jaén;12;250;ES
+tesla;45.454336;11.856281;Padova;Limena;12;250;IT
+tesla;42.846593;-2.740107;Gasteiz / Vitoria;Gasteiz / Vitoria;12;250;ES
+tesla;53.381927;14.670352;Szczecin;Dąbie;12;250;PL
+tesla;51.469404;13.869288;Schwarzheide;Naundorfer Straße 44, 01987 Schwarzheide;12;250;DE
+tesla;60.246043;9.355161;Superchargeur;;12;250;NO
+tesla;56.191087;14.847087;Karlshamn;Jannebergsvägen 2, 374 32 Karlshamn;12;250;SE
+tesla;46.486390;11.336429;Bolzano;Bolzano;12;250;IT
+tesla;45.461095;4.494928;St Chamond;Saint-Chamond;12;250;FR
+tesla;60.635097;6.457994;Voss Handelshus;Voss;12;250;NO
+tesla;51.950938;8.568340;Bielefeld;Friedrichsdorf;12;250;DE
+tesla;44.908535;2.426150;Aurillac;Aurillac;12;250;FR
+tesla;45.306165;1.561571;St Pardoux;près de Malemort-sur-Corrèze;12;250;FR
+tesla;50.718484;7.152107;Bonn;Oberkassel;12;250;DE
+tesla;65.958915;29.156670;Kuusamo;Kuusamo;12;250;FI
+tesla;39.916994;-2.798455;Saelices;près de Tarancón;12;250;ES
+tesla;51.295840;-0.854572;Fleet;Fleet;12;150;GB
+tesla;51.282193;22.570386;Lublin;Lublin;12;250;PL
+tesla;60.065767;6.548742;Odda;;12;250;NO
+tesla;49.025889;2.198429;Taverny;Beauchamp;12;250;FR
+tesla;49.800198;18.223683;Ostrava;Ostrava;12;250;CZ
+tesla;61.127497;10.451420;Lillehammer Rosenlund;Lillehammer;12;250;NO
+tesla;41.026523;29.127645;Ümraniye İstanbul;Ümraniye;12;250;TR
+tesla;61.912498;5.980291;Nordfjordeid;près de Volda;12;250;NO
+tesla;52.368498;13.558978;Waltersdorf;Am Rondell 1, 12529 Schönefeld;12;250;DE
+tesla;61.451660;23.769847;Vuores;Vuores;12;250;FI
+tesla;62.472473;6.364449;Ålesund;près de Ålesund;12;250;NO
+tesla;68.696884;15.418668;Sortland;Sortland;12;250;NO
+tesla;68.436739;17.425026;Narvik;Narvik;12;250;NO
+tesla;67.281015;14.542930;Bodø;près de Bodø;12;250;NO
+tesla;59.230483;10.273229;Gjennestad;Stokke;12;250;NO
+tesla;62.566314;11.375112;Røros;Røros;12;250;NO
+tesla;61.870100;9.103547;Vågå;;12;250;NO
+tesla;43.989698;1.335614;Montauban-Les Chaumes;Montauban;12;250;FR
+tesla;51.404264;0.019394;Bromley;Shortlands;12;250;GB
+tesla;47.811557;10.303026;Dietmannsried;Dietmannsried;12;250;DE
+tesla;50.487908;9.708838;Eichenzell;Eichenzell;12;250;DE
+tesla;45.033195;5.051745;Bourg-de-Péage;Bourg-de-Péage;12;250;FR
+tesla;53.571600;9.860508;Osdorf;Osdorf;12;250;DE
+tesla;52.519334;13.416463;Berlin;Berlin;12;250;DE
+tesla;53.912717;10.732747;Lübeck, Germany - Dänischburg;Bad Schwartau;12;250;DE
+tesla;42.896763;13.883606;San Benedetto del Tronto;Centobuchi;12;250;IT
+tesla;56.316055;10.424732;Rønde;Hornslet;12;250;DK
+tesla;52.256409;0.016662;Cambridge;Histon;12;250;GB
+tesla;41.067396;29.017226;Istanbul;Yıldız;12;250;TR
+tesla;52.667574;-1.167562;Leicester;Anstey;12;250;GB
+tesla;45.164264;26.814213;Buzău;Buzău;12;250;RO
+tesla;61.688385;27.280593;Mikkeli;Mikkeli;12;250;FI
+tesla;63.974092;25.760590;Kärsämäki;près de Haapavesi;12;250;FI
+tesla;60.418677;23.162561;Salo;Salo;12;250;FI
+tesla;53.599975;-1.549903;Haigh;Huddersfield Road 600, S75 4DE Darton;12;250;GB
+tesla;55.867486;-4.239240;Glasgow;Glasgow;12;250;GB
+tesla;53.223519;-4.264582;Anglesey;près de Bangor;12;250;GB
+tesla;60.277792;25.082299;Vantaa;Hakunila;12;250;FI
+tesla;63.792938;11.489352;Verdal;Verdal;12;250;NO
+tesla;65.660230;-20.274904;Blönduós;près de Sauðárkrókur;12;250;IS
+tesla;52.400349;-1.817992;Solihull;Shirley;12;250;GB
+tesla;64.242688;-20.550958;Laugarvatn;;12;250;IS
+tesla;48.907425;-0.206967;Falaise;Falaise;12;250;FR
+tesla;48.196851;11.605363;München Freimann;Unterföhring;12;250;DE
+tesla;53.482041;-2.203903;Manchester Ashton New Road;Manchester;12;250;GB
+tesla;48.167426;17.178780;Bratislava;Vrakuňa;12;250;SK
+tesla;39.909956;32.777363;Cankaya Ankara;Bahçelievler;12;250;TR
+tesla;45.840323;13.487832;Ronchi dei Legionari;Ronchi dei Legionari;12;250;IT
+tesla;51.184635;16.169321;Legnica;Legnica;12;250;PL
+tesla;48.132050;14.840798;Amstetten;Amstetten;12;250;AT
+tesla;53.937493;10.297417;Bad Segeberg;Bad Segeberg;12;250;DE
+tesla;43.294279;1.953436;Castelnaudary;Castelnaudary;12;250;FR
+tesla;53.727939;-0.370204;Hull;Kingston upon Hull;12;250;GB
+tesla;58.582612;7.796157;Evje;près de Vennesla;12;250;NO
+tesla;62.258465;8.208009;Bjorli;;12;250;NO
+tesla;53.048174;-0.778260;Newark on Trent;Newark on Trent;12;250;GB
+tesla;46.630891;13.825893;Villach;Lind;12;250;AT
+tesla;45.774012;21.211583;Timișoara;Timişoara;12;250;RO
+tesla;51.052213;16.968129;Wrocław;Krzyki-Partynice;12;250;PL
+tesla;60.216884;24.665936;Espoo IKEA;Espoo;12;250;FI
+tesla;58.628164;8.916863;Tvedestrand;Tvedestrand;12;250;NO
+tesla;53.350324;10.147551;Soetebier;Scharmbecker Dorfstraße 2a, 21423 Winsen (Luhe);12;250;DE
+tesla;38.859258;-6.364270;Calamonte;Calamonte;12;250;ES
+tesla;41.149930;1.391175;Torredembarra;Torredembarra;12;250;ES
+tesla;50.295175;8.254264;Bad Camberg;Bad Camberg;12;250;DE
+tesla;47.814354;12.118814;Raubling;Raubling;12;250;DE
+tesla;53.612079;10.076182;Hamburg Bramfeld;Steilshoop;12;250;DE
+tesla;50.198905;15.782594;Hradec Králové;Hradec Králové;12;250;CZ
+tesla;60.388093;25.606488;Porvoo;Porvoo;12;250;FI
+tesla;59.608278;17.894538;Arlandastad;Cederströms Slinga 80, 195 61 Märsta;12;250;SE
+tesla;38.754960;30.556132;Afyonkarahisar;Afyonkarahisar;12;250;TR
+tesla;63.354519;10.374676;Tiller;près de Trondheim;12;250;NO
+tesla;39.420116;-0.502694;Torrent;Torrent;12;250;ES
+tesla;50.049648;14.293326;Zličín;Zlíčín;12;250;CZ
+tesla;44.716162;10.636311;Reggio;Reggio nell'Emilia;12;250;IT
+tesla;54.216641;16.114265;Koszalin;Koszalin;12;250;PL
+tesla;51.089520;1.123867;Folkestone;Folkestone;12;150;GB
+tesla;54.890519;-1.557903;Washington Southbound;Washington;12;250;GB
+tesla;51.532528;-3.573503;Bridgend;Coity;12;250;GB
+tesla;62.823790;27.607263;Kuopio North;près de Kuopio;12;250;FI
+tesla;38.670878;29.424319;Uşak;Uşak;12;250;TR
+tesla;43.269874;-2.270934;Zestoa;Zumaia;12;250;ES
+tesla;37.362189;-6.200918;Benacazón;Diseminado Autovia 3, 41805 Benacazón;12;250;ES
+tesla;53.741742;-7.803332;Longford;Longford;12;250;IE
+tesla;55.352213;11.141514;Korsør;Korsør;12;250;DK
+tesla;52.514463;20.528729;près de Nowy Dwór Mazowiecki;près de Nowy Dwór Mazowiecki;12;250;PL
+tesla;45.823092;24.144361;Sibiu;Sibiu;12;250;RO
+tesla;45.671666;25.619698;Brașov;Braşov;12;250;RO
+tesla;64.849363;-22.733749;Superchargeur;;12;250;IS
+tesla;46.675703;19.819774;Kiskunfélegyháza;Kiskunfélegyháza;12;250;HU
+tesla;40.243667;-3.687583;Pinto;Pinto;12;250;ES
+tesla;47.175574;7.598843;Kriegstetten;Hauptstrasse 61, 4566 Kriegstetten;12;150;CH
+tesla;47.451850;8.704460;Kemptthal;Kemptpark 2, 8310 Kemptthal;12;250;CH
+tesla;44.117509;9.945821;Sarzana;Via Variante Cisa 40, Sarzana;12;250;IT
+tesla;51.340561;0.608586;Medway Eastbound;Rainham;12;250;GB
+tesla;48.080747;10.858618;Kaufering;Kaufering;12;250;DE
+tesla;55.511265;9.764819;Middelfart;Middelfart;12;150;DK
+tesla;47.561027;19.049358;Óbuda;Rómaifürdő;12;250;HU
+tesla;51.423582;-1.038855;Reading Services Westbound;Calcot;12;250;GB
+tesla;50.966068;7.014132;Mülheim;Mülheim;12;250;DE
+tesla;57.252400;9.582525;Blokhus;près de Åbybro;12;250;DK
+tesla;48.986048;2.511533;Roissy-en-France;Villepinte;12;250;FR
+tesla;48.092839;-0.758633;Hôtel Campanile Laval Nord;Changé;12;250;FR
+tesla;56.120531;8.122208;Søndervig;près de Ringkøbing;12;250;DK
+tesla;52.644063;-2.058412;Hilton Park Northbound;WV11 2AT Essington;12;150;GB
+tesla;54.453506;-2.606175;Tebay Southbound;près de Kendal;12;250;GB
+tesla;48.183672;15.417901;Inning;près de Spratzern;12;250;AT
+tesla;48.293394;6.936380;Saint-Dié-des-Vosges;Saint-Dié-des-Vosges;12;500;FR
+tesla;45.633201;9.852005;Telgate;Grumello del Monte;12;250;IT
+tesla;41.503407;-7.800982;Ribeira de Pena;Ribeira de Pena;12;250;PT
+tesla;52.313237;10.635057;Lehre;Lehre;12;250;DE
+tesla;48.836860;2.385843;Bercy;Bercy;12;250;FR
+tesla;50.386003;7.553794;Koblenz;56070 Koblenz;12;250;DE
+tesla;49.428171;15.701413;Polná;156, 58821 Polná;12;250;CZ
+tesla;53.698581;-1.265565;Ferrybridge;WF11 0AF Knottingley;12;250;GB
+tesla;47.271126;8.439659;Affoltern;8910 Affoltern;12;250;CH
+tesla;46.943424;7.370555;Westside;Wohlen;12;250;CH
+tesla;45.974758;8.927969;Lugano Sud;Via Cantonale, 6916 Grancia;12;250;CH
+tesla;45.844388;9.015803;Morbio Inferiore;Viale Serfontana 20, 6834 Morbio Inferiore;12;250;CH
+tesla;47.605171;7.543318;Saint-Louis;Saint-Louis;12;250;FR
+tesla;47.626543;7.599539;Eimeldingen;Im Rebacker 1, 79591 Eimeldingen;12;250;DE
+tesla;53.567501;-2.229391;Birch Westbound;Middleton;12;250;GB
+tesla;51.630312;-0.263770;London Gateway;Edgwarebury;12;250;GB
+tesla;51.678674;-3.994025;Swansea;Gorseinon;12;250;GB
+tesla;53.405315;-1.414311;Sheffield;Burngreave;12;250;GB
+tesla;51.611441;-0.043326;Tottenham;Northumberland Park;12;250;GB
+tesla;44.881921;10.094126;Fidenza;Fidenza;12;250;IT
+tesla;53.741806;9.708069;Elmshorn;Elmshorn;12;250;DE
+tesla;51.841353;5.009018;Gorinchem;Gorinchem;12;250;NL
+tesla;45.653690;15.655523;Jastrebarsko;Jastrebarsko;12;250;HR
+tesla;52.369374;4.648268;Haarlem;Haarlem;12;250;NL
+tesla;43.957719;2.154929;Albi;Albi;12;250;FR
+tesla;54.112753;12.192145;Rostock-Bentwisch;Dierkow-Neu;12;250;DE
+tesla;47.677362;-2.803562;Vannes;Vannes;12;250;FR
+tesla;49.968318;8.390343;Rüsselsheim;Ginsheim-Gustavsburg;12;250;DE
+tesla;55.465730;8.443983;Esbjerg;Esbjerg;12;250;DK
+tesla;49.200802;-0.399119;Saint-Contest;Caen;12;250;FR
+tesla;64.019445;11.491448;Steinkjer;Steinkjer;12;250;NO
+tesla;63.441782;10.457214;Trondheim;Trondheim;12;250;NO
+tesla;62.673129;8.563951;Sunndalsøra;;12;250;NO
+tesla;62.520191;6.916015;Ørskog;près de Molde;12;150;NO
+tesla;59.757809;9.993287;Krokstad;près de Drammen;12;250;NO
+tesla;59.836112;9.579337;Lampeland;près de Kongsberg;12;150;NO
+tesla;58.631886;6.077918;Vikeså;près d’Egersund;12;150;NO
+tesla;45.867700;1.271173;Limoges;Avenue d'Uzurat 2, 87280 Limoges;12;150;FR
+tesla;43.074786;1.640628;Verniolle;Pamiers;12;250;FR
+tesla;43.298410;3.472239;Agde;Agde;12;250;FR
+tesla;56.480011;8.586488;Struer;Struer;12;250;DK
+tesla;46.554940;6.570661;Crissier;Crissier;12;250;CH
+tesla;47.855592;8.793360;Engen;Engen;12;250;DE
+tesla;44.004857;1.382706;Montauban;Montauban;12;250;FR
+tesla;49.981947;6.908842;Wittlich;Wittlich;12;250;DE
+tesla;46.034691;0.180291;Ruffec;près de Gond-Pontouvre;12;250;FR
+tesla;48.102767;16.318260;Wiener Neudorf;Wiener Neudorf;12;250;AT
+tesla;54.351022;18.522430;Kokoszki;Kokoszki;12;250;PL
+tesla;49.248816;1.182808;Val de Reuil;Val-de-Reuil;12;250;FR
+tesla;47.216583;5.946505;Besançon Chateaufarine;Besançon;12;250;FR
+tesla;43.725118;-0.267290;Aire sur l'Adour;Aire-sur-l'Adour;12;250;FR
+tesla;46.460550;16.906708;Sormas;Nagykanizsa;12;250;HU
+tesla;45.396250;5.466709;Colombe;Rives;12;250;FR
+tesla;51.200924;6.713843;Neuss;Neuss;12;250;DE
+tesla;50.889873;11.871415;Hermsdorf;Hermsdorf;12;250;DE
+tesla;50.497479;12.170179;Plauen;Äußere Reichenbacher Straße 64, 08529 Plauen;12;250;DE
+tesla;50.521409;1.599698;Le Touquet;Le Touquet-Paris-Plage;12;250;FR
+tesla;48.706981;9.306415;Denkendorf;Marie-Curie-Straße 3, 73770 Denkendorf;12;250;DE
+tesla;51.671411;5.602955;Uden;Rondweg 2, 5406NK Uden;12;250;NL
+tesla;46.774553;5.522143;Aire du Jura;près de Lons-le-Saunier;12;250;FR
+tesla;52.597830;8.118885;Holdorf;Holdorf;12;250;DE
+tesla;54.301974;13.095999;Stralsund;Stralsund;12;250;DE
+tesla;51.715780;14.352336;Cottbus;Cottbus;12;350;DE
+tesla;56.452896;9.449350;Viborg;Viborg;12;250;DK
+tesla;45.506548;10.232781;Brescia Via della Volta;Borgosatollo;12;250;IT
+tesla;47.589663;7.593155;Huningue;Huningue;12;250;FR
+tesla;63.995824;-21.193185;près de Selfoss;près de Selfoss;12;250;IS
+tesla;43.167707;2.985846;Narbonne;Rue de l'Hôtellerie 130, 11100 Narbonne;12;150;FR
+tesla;57.372799;9.728587;Løkken;Løkken;12;150;DK
+tesla;48.184482;11.532348;München - OEZ;Munich;12;250;DE
+tesla;39.403031;-9.148115;Caldas da Rainha;Caldas da Rainha;12;250;PT
+tesla;68.145066;13.620625;Leknes;;12;250;NO
+tesla;43.226931;11.798676;Foiano della Chiana;Foiano della Chiana;12;250;IT
+tesla;44.435958;25.958029;Bucharest;Chiajna;12;250;RO
+tesla;53.386838;-1.059587;Blyth;Bircotes;12;250;GB
+tesla;50.256090;18.654410;Gliwice;Knurów;12;250;PL
+tesla;48.398887;10.868192;Augsburg;Neusäß;12;250;DE
+tesla;36.580524;-4.595649;Fuengirola;Avenida del Higuerón 48, 29640 Fuengirola;11;250;ES
+tesla;51.649656;7.671228;Bergkamen;Werne;11;250;DE
+tesla;52.038816;8.543847;Bielefeld Beckhaus Center;Bielefeld;11;250;DE
+tesla;53.562997;10.031376;Hamburg;Borgfelde;11;250;DE
+tesla;60.862417;8.555447;Hemsedal;;11;250;NO
+tesla;48.999070;8.428579;Karlsruhe;Karlsruhe;11;250;DE
+tesla;50.188659;9.186140;Gelnhausen;Gelnhausen;11;250;DE
+tesla;54.585740;18.371376;Rumia;Rumia;11;250;PL
+tesla;44.542500;-0.253912;Langon;Boulevard Pierre Lagorce, 33210 Langon;11;250;FR
+tesla;47.534732;12.092990;Langkampfen;Kirchbichl;11;250;AT
+tesla;58.358001;26.679900;Tartu;Tartu;11;250;EE
+tesla;51.125173;1.316990;Dover;Dover;11;250;GB
+tesla;48.994745;12.150675;Regensburg-Ost;Obertraubling;10;150;DE
+tesla;61.130461;10.434631;Lillehammer;Lillehammer;10;150;NO
+tesla;49.181217;10.069335;Satteldorf;Marco-Polo-Straße 1, 74589 Satteldorf;10;250;DE
+tesla;50.645417;8.989834;Mücke;Gottesrain 2, 35325 Mücke;10;250;DE
+tesla;49.532255;12.134799;Wernberg-Köblitz;Keplerstraße 1, 92533 Wernberg-Köblitz;10;250;DE
+tesla;51.082509;13.274096;Nossen;Nossen;10;250;DE
+tesla;45.412347;10.970186;Verona;Via Belgio 16, 37135 Verona;10;150;IT
+tesla;66.814105;15.401669;Storjord;;10;150;NO
+tesla;53.507315;11.096892;Wittenburg;Wittenburg;10;250;DE
+tesla;67.962333;15.929772;Innhavet;;10;250;NO
+tesla;53.104292;9.981827;Bispingen;Horstfeldweg 9, 29646 Bispingen;10;150;DE
+tesla;37.181744;-3.928573;Granada;s/n A-92, 18370 Moraleda de Zafayona;10;250;ES
+tesla;47.633235;17.660869;Györ;Győr;10;250;HU
+tesla;46.111662;11.091756;Trento;Via Innsbruck, Trento;10;150;IT
+tesla;44.834199;-0.680962;Bordeaux Merignac;Avenue J. F. Kennedy 80, 33700 Merignac;10;250;FR
+tesla;52.727428;5.764667;Emmeloord;Het Hooiveld 9, 8302AE Emmeloord;10;150;NL
+tesla;39.791599;-5.695533;Almaraz;km 200 Carretera Madrid-Extremadura, 10350 Almaraz;10;150;ES
+tesla;42.358914;1.462818;La Seu d'Urgell;Carrer del Bisbe Benlloch 34, 25700 La Seu d'Urgell;10;150;ES
+tesla;60.372297;6.141043;Norheimsund;près de Voss;10;150;NO
+tesla;61.103699;5.512982;Lavik;;10;150;NO
+tesla;48.227019;7.753683;Herbolzheim;Breisgauallee 2-4, 79336 Herbolzheim;10;150;DE
+tesla;50.483864;5.700334;Remouchamps;Square Philippe Gilbert 1, 4920 Remouchamps;10;250;BE
+tesla;65.841893;13.188515;Mosjøen nord;Mosjøen;10;150;NO
+tesla;59.939287;17.656219;Uppsala;Fullerö backe 101, Uppsala;10;150;SE
+tesla;43.413963;6.451254;Aire de Vidauban Sud;A8 - Aire de Vidauban Sud, Vidauban;10;150;FR
+tesla;52.202400;-0.291500;Wyboston;Eaton Socon;10;250;GB
+tesla;43.424062;5.990340;Aire de Cambarette;A8 - Aire de Cambarette, 83170 Brignoles;10;150;FR
+tesla;42.183169;11.787859;Tarquinia;Via Flaminia 64, 02046 Magliano Sabina;10;150;IT
+tesla;51.480253;3.636457;Middelburg;Paukenweg 3, 4337WH Middelburg;10;250;NL
+tesla;36.692381;-6.160249;Jerez;S/N Ronda Aurora Boreal, 11408 Cadiz;10;150;ES
+tesla;37.392888;-6.010189;Sevilla;Calle Camino de los Descubrimientos, 41092 Sevilla;10;150;ES
+tesla;53.943765;13.397024;Gützkow;près d’Universitäts- und Hansestadt Greifswald;10;150;DE
+tesla;47.049369;2.344779;Bourges;Rue Joseph Aristide Auxenfans 3, 18000 Bourges;10;150;FR
+tesla;49.969731;6.861785;Wittlich;Wittlich;10;150;DE
+tesla;46.759080;11.638094;Bressanone;Bressanone;10;250;IT
+tesla;40.335953;-3.524325;Rivas-VaciaMadrid;Rivas-Vaciamadrid;10;250;ES
+tesla;61.316070;12.264480;Trysil;;10;250;NO
+tesla;50.398477;8.076605;Limburg;Limburg an der Lahn;10;250;DE
+tesla;53.068615;-1.252664;Annesley;Kirkby in Ashfield;10;250;GB
+tesla;53.652154;-1.523509;Horbury;Horbury;10;250;GB
+tesla;42.037686;-3.754714;Lerma;près de Burgos;10;250;ES
+tesla;46.496145;5.310447;Aire du Poulet de Bresse;près de Louhans;10;150;FR
+tesla;50.167373;1.755294;Aire de la Baie de Somme;A16 - Aire de la Baie de Somme, 80970 Sailly-Flibeaucourt;10;150;FR
+tesla;47.327035;7.805508;Egerkingen;Höhenstrasse 12, 4622 Egerkingen;10;150;CH
+tesla;46.515155;8.670575;Quinto;Via di Mezzo 16, 6776 Quinto;10;150;CH
+tesla;46.832306;6.859249;Lully;Restoroute 3, 1470 Lully;10;82;CH
+tesla;45.954202;8.950558;Melide;Via Cantonale 13, 6815 Melide;10;125;CH
+tesla;47.165205;9.507646;Schaan;Steckergass 7, Schaan;10;125;LI
+tesla;46.383879;15.573741;Slovenska Bistrica;Slovenska Bistrica;10;250;SI
+tesla;53.081197;-0.806466;Newark on Trent;Newark on Trent;10;250;GB
+tesla;47.835999;13.059084;Salzburg Nord;Salzburg;10;250;AT
+tesla;55.068108;9.360802;Rødekro  2 (Sunset Boulevard;Rødekro;10;250;DK
+tesla;48.706543;2.297392;Chilly-Mazarin;Longjumeau;10;250;FR
+tesla;48.281346;7.777536;Kappel-Grafenhausen;Ettenheim;10;150;DE
+tesla;48.349428;2.607388;Fontainebleau;Chemin de Melun, 77760 Ury;10;150;FR
+tesla;60.214605;24.653136;Espoo West;Espoo;10;250;FI
+tesla;47.130652;10.270453;près de Landeck;près de Landeck;10;250;AT
+tesla;47.826452;11.898393;Irschenberg;Bruckmühl;9;250;DE
+tesla;59.206511;9.609231;Skien;Skien;9;250;NO
+tesla;45.871869;6.630826;Megève;Route de Sallanches 271, 74120 Megève;9;250;FR
+tesla;48.183477;13.785901;près de Wimpassing;près de Wimpassing;9;250;AT
+tesla;48.689721;13.212704;Eging am See;près de Vilshofen;9;250;DE
+tesla;48.586021;2.449286;Villabé;Villabé;9;250;FR
+tesla;46.513804;-1.777044;Les Sables d'Olonne;Les Sables-d'Olonne;9;250;FR
+tesla;48.749735;1.350625;Dreux;Dreux;9;250;FR
+tesla;49.021035;2.467810;Goussainville;Goussainville;9;250;FR
+tesla;48.825128;1.968220;Clayes sous Bois;Plaisir;9;250;FR
+tesla;41.570937;9.273776;Porto-Vecchio;Porto-Vecchio;9;250;FR
+tesla;46.573254;-1.117944;Aire de la Vendée;A83 - Aire de la Vendée, 85210 Sainte-Hermine;9;250;FR
+tesla;46.701236;-1.431963;La Roche sur Yon;La Roche-sur-Yon;9;250;FR
+tesla;48.590445;2.300847;Brétigny sur Orge;Brétigny-sur-Orge;9;250;FR
+tesla;47.608842;1.327990;Blois;Blois;9;250;FR
+tesla;43.348091;3.255609;Béziers rue Zenobe Gramme;Béziers;9;250;FR
+tesla;45.146801;1.480088;Brive la Gaillarde 2;Brive-la-Gaillarde;9;250;FR
+tesla;48.032823;0.176570;Le Mans Grand Frais;Coulaines;9;250;FR
+tesla;45.844495;1.288547;Limoges Centre;Panazol;9;250;FR
+tesla;43.476328;6.531576;Le Muy;Le Muy;9;250;FR
+tesla;47.996064;2.673526;Pannes Montargis;Villemandeur;9;250;FR
+tesla;46.141495;6.095418;St Julien Grand Frais;Saint-Julien-en-Genevois;9;250;FR
+tesla;47.880344;10.040526;Aichstetten;Am Waizenhof 12, 88317 Aichstetten;8;150;DE
+tesla;49.211938;9.077329;Bad Rappenau;Bad Rappenau;8;150;DE
+tesla;50.816914;8.085914;Wilnsdorf;Elkersberg 2, 57234 Wilnsdorf;8;250;DE
+tesla;60.702285;8.986203;Gol;;8;150;NO
+tesla;51.570256;7.675151;Kamen;Kamen;8;150;DE
+tesla;51.947215;10.140501;Rhüden;Am Zainer Berg 2, 38723 Seesen;8;250;DE
+tesla;59.766317;10.257975;Lier sør;Drammen;8;150;NO
+tesla;60.883982;11.541332;Elverum;Elverum;8;150;NO
+tesla;45.749951;-0.661687;Saintes;Cours Genet 132, 17100 Saintes;8;150;FR
+tesla;48.765504;13.046633;Hengersberg;Donaustraße 6, 94491 Hengersberg;8;250;DE
+tesla;51.087228;9.485105;Malsfeld;Melsungen;8;250;DE
+tesla;62.398460;17.339033;Sundsvall;Gillebergsgatan 1, 85630 Sundsvall;8;150;SE
+tesla;63.328686;14.430010;Krokom;Krokomsporten 3, 83532 Krokom;8;150;SE
+tesla;58.918186;17.367939;Sillekrog;près de Trosa;8;150;SE
+tesla;53.369707;9.802068;Rade;Buchholz in der Nordheide;8;250;DE
+tesla;60.442977;22.605590;Paimio;Länsiportti 1, 21530 Paimio;8;150;FI
+tesla;48.510743;11.582052;Schweitenkirchen;Robert-Koch-Straße, Schweitenkirchen;8;150;DE
+tesla;48.959186;10.173619;Ellwangen - Hotel Montana;Max-Eyth-Straße 44, 73479 Ellwangen (Jagst);8;250;DE
+tesla;43.769336;1.361405;Toulouse - Castelnau-d'Estrétefonds;Avenue de Saint-Guillan Castelnau-d'Estrétefonds, 31620 Toulouse;8;150;FR
+tesla;61.181140;23.885130;Akaa-Toijala;Satamatie 43, 37800 Akaa;8;150;FI
+tesla;45.348391;9.282107;Melegnano;via Dosetti 2, 20080 Carpiano;8;150;IT
+tesla;51.308753;9.545988;Kassel;Göttinger Straße 33, 34123 Kassel;8;250;DE
+tesla;51.096002;1.120928;Folkestone - Eurotunnel Terminal;Ashford Road, CT18 8XX Folkestone;8;150;GB
+tesla;54.887614;-1.557456;Washington;Emerson Road, NE37 1LB Washington;8;150;GB
+tesla;44.686655;10.851353;Campogalliano;Via del Passatore 160, 41011 Campogalliano;8;150;IT
+tesla;61.112036;25.930344;Vierumäki;Tervalammentie 1, 19110 Vierumäki;8;150;FI
+tesla;45.389411;8.130037;Cavaglià;Santhià;8;150;IT
+tesla;41.544251;13.511936;Ceprano;Ceprano;8;150;IT
+tesla;37.554067;-2.613850;Cúllar;18850 Cúllar;8;150;ES
+tesla;47.282719;-1.550064;Nantes - La Chapelle-sur-Erdre;Rue de la Vrière 34, 44240 La Chapelle-sur-Erdre;8;250;FR
+tesla;39.542992;-0.451506;Valencia, Spain - Paterna;Carrer de Leonardo Da Vinci, 46980 Paterna;8;500;ES
+tesla;52.308907;13.444605;Blankenfelde-Mahlow;15827 Rangsdorf;8;150;DE
+tesla;47.559339;14.252574;Liezen;Liezen;8;150;AT
+tesla;47.814415;12.367735;Bernau am Chiemsee;Theodor-Sanne-Straße 4, 83233 Bernau am Chiemsee;8;250;DE
+tesla;41.515999;-4.943105;Tordesillas;Km 147 Ctra. Burgos Salamanca, 47100 Tordesillas;8;150;ES
+tesla;56.466383;-3.062937;Dundee;DD2 5JT Dundee;8;150;GB
+tesla;41.306351;15.899622;Cerignola;Via Manfredonia, 71042 Cerignola;8;150;IT
+tesla;49.459783;7.821419;Kaiserslautern;Eselsfürth 10, 67657 Kaiserslautern;8;150;DE
+tesla;51.290164;12.137415;Nempitz;Bad Dürrenberg;8;150;DE
+tesla;37.256808;-4.986115;Aguadulce;Av. Aguadulce, 41550 Aguadulce;8;250;ES
+tesla;46.670371;0.362648;Poitiers;Avenue René Monory, 86360 Chasseneuil-du-Poitou;8;150;FR
+tesla;47.788002;-3.331253;Lorient;Rue Pierre Landais 758, 56850 Caudan;8;250;FR
+tesla;48.082056;-1.684341;Rennes;Allée d'Ukraine, 35200 Rennes;8;250;FR
+tesla;47.948884;1.868298;Orléans;Chemin des Sablons, 45770 Saran;8;150;FR
+tesla;48.925072;1.996571;Orgeval;Route de Quarante Sous 482, 78630 Orgeval;8;150;FR
+tesla;48.638331;6.184310;Nancy;Heillecourt;8;150;FR
+tesla;43.810237;11.177964;Firenze;Via Tevere 23, 50019 Sesto Fiorentino;8;150;IT
+tesla;53.784538;-1.532429;Leeds-Whitehouse Street;Whitehouse Street 7, LS10 1AD Leeds;8;250;GB
+tesla;40.290351;-3.696321;Getafe;Avenida Lovelace, 28906 Getafe;8;250;ES
+tesla;42.623492;-6.453130;Bembibre;Camino Real 1, 24318 Bembibre;8;250;ES
+tesla;39.134624;-2.039068;Albacete;KM 52 La Gineta Carretera Madrid - Albacete, 02110 La Gineta;8;150;ES
+tesla;43.355598;-4.094948;Reocín;Km 234 Autovía del Cantábrico, 39530 Reocín;8;250;ES
+tesla;60.467336;7.068901;Eidfjord;;8;150;NO
+tesla;51.076436;-0.831565;Liphook;GU30 7PE Liphook;8;150;GB
+tesla;63.011454;7.977802;Aspøya;près de Kristiansund;8;150;NO
+tesla;50.887722;4.453072;Machelen;Zaventem;8;150;BE
+tesla;50.104967;8.916062;Hanau;Großauheim;8;250;DE
+tesla;44.973320;7.730155;Moncalieri;Trofarello;8;150;IT
+tesla;50.847750;-0.991134;Portsmouth;Langstone Road, PO9 1SA Havant;8;150;GB
+tesla;62.417090;22.791911;Jalasjärvi;Keisarintie 145, 61710 Pentinmäki;8;150;FI
+tesla;53.417588;-2.639628;Burtonwood;WA5 3AX Warrington;8;150;GB
+tesla;42.399254;14.163989;San Giovanni Teatino;Sambuceto;8;250;IT
+tesla;50.643693;-4.284622;Lifton;Fore Street 1, PL16 0AA Lifton;8;150;GB
+tesla;47.406952;0.742889;Tours;Quai de la Loire 19, 37210 Rochecorbon;8;150;FR
+tesla;46.274798;20.102597;Szeged;Szeged;8;150;HU
+tesla;48.057906;20.799100;Miskolc;Martin Kertváros;8;150;HU
+tesla;47.540318;21.585549;Debrecen;Debrecen;8;150;HU
+tesla;46.435352;12.222693;Borca di Cadore;près de Cortina d'Ampezzo;8;250;IT
+tesla;48.568065;-1.543327;Mont-Saint-Michel;Za Le Point du Jour, 35610 Saint-Georges-de-Gréhaigne;8;150;FR
+tesla;46.889383;-1.032980;Les Herbiers;Les Herbiers;8;250;FR
+tesla;42.789163;11.115754;Grosseto;Via Ecuador 64, 02046 Grosseto;8;250;IT
+tesla;52.547484;4.722737;Akersloot;Geesterweg 1A, 1921NV Akersloot;8;250;NL
+tesla;48.641299;8.037704;Achern;Achern;8;150;DE
+tesla;43.892556;8.039096;Imperia;Imperia;8;500;IT
+tesla;45.561321;9.056147;Arese;Arese;8;250;IT
+tesla;52.735229;0.413871;King's Lynn;Beveridge Way, PE30 4NB King's Lynn;8;250;GB
+tesla;53.196007;-2.909118;Chester;Chester;8;250;GB
+tesla;51.750353;0.511416;London-Chelmsford;White Hart Lane 1, CM2 5EF Chelmsford;8;250;GB
+tesla;52.620770;13.541526;Panketal;Neu Buch;8;250;DE
+tesla;49.896795;8.614175;Weiterstadt;Weiterstadt;8;250;DE
+tesla;54.442031;-1.671252;Scotch Corner;DL10 6NR Darlington;8;150;GB
+tesla;43.816555;4.345128;Nîmes, France - Nimotel;Rue Claude Nicolas Ledoux 152, 30900 Nîmes;8;150;FR
+tesla;41.815999;12.400977;Roma West;Vitinia;8;250;IT
+tesla;52.936125;-1.134347;Nottingham-Loughborough Road;Loughborough Road 5-27, NG2 7LJ Nottingham;8;250;GB
+tesla;49.736826;4.744077;Charleville-Mézières;Rue Louise Michel, 08000 Charleville-Mézières;8;250;FR
+tesla;40.619813;17.902603;Brindisi;Brindisi;8;250;IT
+tesla;45.040326;9.751801;Piacenza;Piacenza;8;250;IT
+tesla;44.918852;11.594075;Occhiobello;Santa Maria Maddalena;8;250;IT
+tesla;45.584694;12.287218;Mogliano Veneto;Marcon-Gaggio-Colmello;8;250;IT
+tesla;36.752401;-2.805365;El Ejido;s/n Parque Comercial COPO, A-389, 04700 El Ejido, Almería;8;250;ES
+tesla;38.816898;0.022202;Ondara;Avenida Costa Blanca, 03760 Ondara;8;250;ES
+tesla;39.672852;-0.266255;Sagunto;s/n Carrer Moreres, 46500 Sagunto;8;250;ES
+tesla;54.942160;24.006459;Kaunas;Dainava (Kaunas);8;250;LT
+tesla;48.990214;1.671508;Buchelay;Avenue du Béarn 2, 78200 Buchelay;8;150;FR
+tesla;50.935022;1.812964;Calais - Eurotunnel Terminal;Calais;8;210;FR
+tesla;51.886777;19.384343;Lućmierz;Zgierz;8;250;PL
+tesla;45.513013;15.547540;Karlovac;Karlovac;8;150;HR
+tesla;45.175296;18.063245;Slavonski Brod;Gospodarska ulica 11, Slavonski Brod;8;150;HR
+tesla;50.511689;14.052620;Lovosice;8. května, 41002 Lovosice;8;250;CZ
+tesla;51.695464;7.967181;près de Beckum;près de Beckum;8;250;DE
+tesla;45.518722;6.482549;La Léchère-les-Bains;près d’Albertville;8;150;FR
+tesla;44.202789;-0.926746;Labouheyre;Allée des Genêts 67, 40210 Labouheyre;8;250;FR
+tesla;46.378483;2.586578;Montluçon;Montluçon;8;250;FR
+tesla;45.152363;0.789994;Perigueux;Rue Jules Supervielle, 24330 Perigueux;8;250;FR
+tesla;68.450152;22.481251;Karesuvanto;Käsivarrentie Karesuvanto, 99470 Enontekiö;8;250;FI
+tesla;62.820648;27.608016;Kuopio South;Naulakatu, 70800 Kuopio;8;250;FI
+tesla;63.309975;12.109254;Storlien;Vintergatan 1, 83799 Storlien;8;150;SE
+tesla;65.092617;17.107625;Storuman;Blå vägen 219, Storuman;8;150;SE
+tesla;61.163981;13.202807;Sälen;780 67 Sälen;8;250;SE
+tesla;65.911573;22.657091;Töre;Klippgränd 3, Töre;8;150;SE
+tesla;62.640526;14.371391;Åsarna;Olstavägen 45, 84551 Åsarna;8;250;SE
+tesla;57.414904;15.090318;Vetlanda;Vetlanda;8;250;SE
+tesla;59.018794;8.523850;Treungen;;8;250;NO
+tesla;42.783855;-1.630886;Pamplona;s / n Barrio La Morea, 31191 Cordovilla;8;250;ES
+tesla;42.062435;14.778956;Montenero di Bisaccia;Contrada Padula / SS 16 Adriatica, 86036 Montenero di Bisaccia;8;250;IT
+tesla;49.839973;8.143692;Wörrstadt;Sophie-Opel-Straße 4, 55286 Wörrstadt;8;250;DE
+tesla;52.219092;-1.501292;Warwick - Southbound;Ashorne;8;150;GB
+tesla;43.046327;12.408053;Perugia Sud;Via Tiberina Sud 41, Perugia;8;250;IT
+tesla;65.144789;-21.084971;Staðarskáli;Norðurlandsveg, 500 Staður;8;250;IS
+tesla;57.110270;-2.092644;Aberdeen-Wellington Circle;Wellington Circle, AB12 3JG Aberdeen;8;250;GB
+tesla;50.227562;-5.280078;Redruth;Trevenson Lane, TR15 3GF Redruth;8;250;GB
+tesla;51.531436;-3.140090;Cardiff;Croescadarn Road, CF23 8HE Cardiff;8;250;GB
+tesla;53.232227;-3.142078;Flint Mountain;Northop Road, CH6 5QG Flint;8;250;GB
+tesla;51.477139;-2.706254;Gordano;BS20 7XG Bristol;8;150;GB
+tesla;52.992944;-2.290287;Keele Northbound;ST5 5HG Newcastle-under-Lyme;8;150;GB
+tesla;52.594651;-1.180651;Leicester;LE19 1HY Leicester;8;250;GB
+tesla;51.135145;-0.191308;London-Gatwick;County Oak Way, RH11 7ST Crawley;8;250;GB
+tesla;53.109079;-1.312197;Alfreton;Mansfield Road, DE55 2JW Alfreton;8;250;GB
+tesla;52.962998;-2.196705;Trentham;Stone Road, ST4 8JG Stoke-on-Trent;8;250;GB
+tesla;51.302713;0.160902;Sevenoaks;London Road, TN13 2TD Dunton Green;8;250;GB
+tesla;52.677471;-2.399175;Telford;Telford Services, TF11 8TG Shifnal;8;150;GB
+tesla;51.226326;-0.723676;Tongham;GU10 1EX Tongham;8;250;GB
+tesla;52.216254;-1.504079;Warwick - Northbound;Ashorne;8;150;GB
+tesla;41.789720;1.897844;Sallent;Sallent;8;250;ES
+tesla;39.949602;32.832927;Ankara;Bahçelievler;8;250;TR
+tesla;41.003740;29.071252;Istanbul Asia;Altunizade;8;250;TR
+tesla;37.889812;-4.749666;Córdoba;Córdoba;8;250;ES
+tesla;62.214371;25.722400;Jyväskylä;Jyväskylä;8;250;FI
+tesla;46.368114;13.073001;Valli di Carnia;33020 Amaro Udine;8;250;IT
+tesla;63.960202;10.226667;Åfjord;;8;250;NO
+tesla;47.764080;12.904317;Piding;Lattenbergstraße, 83451 Piding;8;250;DE
+tesla;46.753716;23.532636;Florești;Strada Avram Iancu, 407280 Florești;8;250;RO
+tesla;45.082260;6.711187;Bardonecchia;KM 73 Autostrada A32 Torino-Bardonecchia, 10052 Bardonecchia Torino;8;250;IT
+tesla;40.298035;-3.820973;Fuenlabrada - Service Center;11, 28942 Fuenlabrada;8;250;ES
+tesla;36.135150;-5.461646;Algeciras;Salida 106 Autovía del Mediterráneo A-7, 11203 Algeciras;8;250;ES
+tesla;39.633044;2.733233;Marratxí;km. 7,1 - Sortida 8 Autovía Ma-13 Palma-Inca, 07141 Marratxí;8;250;ES
+tesla;38.089663;13.409804;Palermo East;Ciaculli;8;250;IT
+tesla;40.933166;14.357392;Napoli North;Acerra;8;250;IT
+tesla;44.040689;12.589278;Rimini;Via Caduti di Nassiriya 20, Rimini;8;250;IT
+tesla;45.768965;9.056864;Grandate;Via Giacomo Leopardi 2, 22070 Grandate;8;250;IT
+tesla;44.735769;8.839813;Serravalle Scrivia;Via della Moda 1, 15069 Serravalle Scrivia;8;250;IT
+tesla;44.470426;8.900828;Genova North;Pedemonte;8;250;IT
+tesla;51.356537;-0.116762;London - Croydon;Airport House Purley Way, CR0 0XZ Croydon;8;250;GB
+tesla;62.140422;6.090191;Volda;Volda;8;250;NO
+tesla;64.596104;18.674212;Lycksele;Lycksele;8;250;SE
+tesla;47.194090;14.722843;Judenburg;Judenburg;8;250;AT
+tesla;46.730393;14.378565;Sankt Veit an der Glan;Sankt Veit an der Glan;8;250;AT
+tesla;51.130163;6.995961;Solingen;Ohligs;8;250;DE
+tesla;50.071156;8.475334;Hattersheim;Hattersheim;8;250;DE
+tesla;47.626816;13.000642;Berchtesgaden;Berchtesgaden;8;250;DE
+tesla;60.266072;8.945651;Rødberg;;8;250;NO
+tesla;66.868024;13.703622;Ørnes;;8;250;NO
+tesla;37.113340;-4.566767;Antequera;Carretera Córdoba - Málaga km 114, Autovia de Malaga A-45 salida 92 N-331, 29200 Antequera;8;250;ES
+tesla;42.591354;-5.619584;Leon;Av. del Párroco Pablo Díez, s/n, 24010 Leon;8;250;ES
+tesla;44.328726;23.772216;Craiova;Craiova;8;250;RO
+tesla;48.200872;6.477433;Épinal;Épinal;8;250;FR
+tesla;40.748017;-3.033422;Torija;19190 Torija;8;250;ES
+tesla;48.864268;18.023018;Trencin;Trenčín;8;250;SK
+tesla;46.340207;-0.384197;Chauray;Niort;8;250;FR
+tesla;52.313611;13.605001;Wildau;Königs Wusterhausen;8;250;DE
+tesla;64.104676;-21.860820;Álfabakki;Kópavogur;8;250;IS
+tesla;58.177087;8.135984;Kristiansand;près de Kristiansand;8;250;NO
+tesla;52.907558;-1.856187;Uttoxeter;Uttoxeter;8;250;GB
+tesla;52.386640;-0.696854;Kettering;Kettering;8;250;GB
+tesla;46.087049;13.179803;Martignacco;Martignacco;8;250;IT
+tesla;49.406081;11.761057;Ursensollen;près d’Amberg;8;250;DE
+tesla;44.983359;7.707264;Moncalieri;Moncalieri;8;250;IT
+tesla;41.627441;-4.789516;Arroyo de la Encomienda;Arroyo de la Encomienda;8;250;ES
+tesla;39.934108;-3.489786;Ocaña;Ocaña;8;250;ES
+tesla;39.863286;-3.974132;Toledo;Toledo;8;250;ES
+tesla;51.321669;6.602012;Krefeld;Oppum;8;250;DE
+tesla;50.595613;8.818729;Reiskirchen;Bänningerstraße 3, 35447 Reiskirchen;8;250;DE
+tesla;50.588384;8.707947;Gießen;Grünberger Straße, Gießen;8;250;DE
+tesla;44.569457;6.104396;Gap;Gap;8;250;FR
+tesla;50.675302;8.280024;Herborn  V4;Auf den Lüppen 1, Herborn;8;250;DE
+tesla;53.881266;10.660215;Lübeck, Germany - Stockelsdorf;Stockelsdorf;8;250;DE
+tesla;45.880187;12.317139;Conegliano;Conegliano;8;350;IT
+tesla;38.779708;-3.388781;Valdepeñas;Valdepeñas;8;259;ES
+tesla;48.534098;7.702026;Strasbourg;Illkirch-Graffenstaden;8;150;FR
+tesla;68.906658;27.025269;Inari;Inari;8;250;FI
+tesla;49.111604;6.855298;Farébersviller;Farébersviller;8;250;FR
+tesla;47.024856;3.147316;Varennes-Vauzelles;Varennes-Vauzelles;8;250;FR
+tesla;48.145928;13.975072;Wels;Lichtenegg;8;250;AT
+tesla;63.112498;21.656440;Korsholm;Korsholm;8;250;FI
+tesla;47.468949;15.344969;Deuchendorf;Deuchendorf;8;250;AT
+tesla;43.263015;6.580389;St Tropez;Cogolin;8;250;FR
+tesla;46.460651;-1.130340;Luçon;Luçon;8;250;FR
+tesla;67.785864;24.818435;Levi;près de Kittilä;8;250;FI
+tesla;50.116708;8.530259;Sulzbach;Sulzbach;8;250;DE
+tesla;43.429286;-3.838234;Camargo;El Astillero;8;250;ES
+tesla;48.724630;8.110449;Bühl;Bühl;8;250;DE
+tesla;37.776064;-1.454507;Totana;Totana;8;250;ES
+tesla;50.046185;8.219908;Wiesbaden;Äppelallee 69, 65203 Wiesbaden;8;250;DE
+tesla;49.602750;-1.602326;Cherbourg;La Glacerie;8;250;FR
+tesla;37.143767;-3.605598;Granada;Armilla;8;250;ES
+tesla;50.893045;5.955551;Heerlen;Terworm 10, 6411RV Heerlen;8;250;NL
+tesla;51.144149;6.426766;Mönchengladbach;Reststrauch 211, 41199 Mönchengladbach;8;250;DE
+tesla;48.988951;2.208516;Franconville;Montigny-lès-Cormeilles;8;250;FR
+tesla;43.870516;-1.137248;Castets;près de Saint-Paul-lès-Dax;8;250;FR
+tesla;66.501853;25.723153;Rovaniemi;Rovaniemi;8;250;FI
+tesla;39.605376;22.441439;Larisa South;Λάρισα;8;250;GR
+tesla;45.127244;7.736684;Settimo Torinese;Settimo Torinese;8;250;IT
+tesla;65.799981;24.503949;Keminmaa;Keminmaa;8;250;FI
+tesla;66.808785;23.996293;Superchargeur;;8;250;FI
+tesla;40.389494;29.141535;Gemlik Istanbul Bound;Gemlik;8;250;TR
+tesla;44.712602;20.560184;Belgrade;Астрид Линдгрен 23, 11231 Београд;8;250;RS
+tesla;45.667192;12.537377;Noventa di Piave;Noventa di Piave;8;250;IT
+tesla;47.355714;5.032338;Fontaine lès Dijon;Fontaine-lès-Dijon;8;250;FR
+tesla;48.015582;-4.081703;Quimper;Quimper;8;250;FR
+tesla;50.856550;8.011393;Siegen;Siegen;8;250;DE
+tesla;60.828233;7.507345;Østerbø;;8;250;NO
+tesla;61.309465;7.806794;Øvre Årdal;près de Luster;8;250;NO
+tesla;45.935277;15.483507;Krško;Krško;8;250;SI
+tesla;61.869982;25.235152;Jämsä;Jämsä;8;250;FI
+tesla;51.506727;7.192040;Bochum;Bochum;8;250;DE
+tesla;68.497513;16.702959;Evenes;près de Narvik;8;250;NO
+tesla;62.622508;7.089417;Vestnes;près de Molde;8;250;NO
+tesla;61.248564;8.901503;Beitostølen;;8;250;NO
+tesla;60.826760;23.577956;Forssa;Forssa;8;250;FI
+tesla;49.804387;12.184229;Windischeschenbach;Windischeschenbach;8;250;DE
+tesla;47.881224;11.702240;Holzkirchen;Holzkirchen;8;250;DE
+tesla;49.230746;7.408122;Zweibrücken;Contwig;8;250;DE
+tesla;47.983565;7.719264;Tiengen;Schallstadt;8;250;DE
+tesla;46.024110;8.278548;Vogogna;Villadossola;8;250;IT
+tesla;50.254265;8.643778;Friedrichsdorf;Friedrichsdorf;8;250;DE
+tesla;45.478018;9.154248;Milan;De Angeli - Monte Rosa;8;250;IT
+tesla;48.173265;11.264419;Fürstenfeldbruck;Fürstenfeldbruck;8;250;DE
+tesla;48.093977;11.282462;Gilching;Gilching;8;250;DE
+tesla;48.132753;11.689748;München Riem Arcaden;Feldkirchen;8;250;DE
+tesla;45.856318;11.001823;Rovereto;Mori;8;250;IT
+tesla;53.018495;9.070206;Achim-Ost;Achim;8;250;DE
+tesla;51.450238;6.913411;Mülheim;Mülheim;8;250;DE
+tesla;53.049637;8.820573;Bremen;Bremen;8;250;DE
+tesla;41.902501;12.438820;Roma;Della Vittoria;8;250;IT
+tesla;52.243845;10.510726;Braunschweig;Wilhelmitor - Süd;8;250;DE
+tesla;50.887849;12.136593;Gera;Gera;8;250;DE
+tesla;52.426440;13.393209;Mariendorfer Damm;Mariendorf;8;250;DE
+tesla;40.836058;14.190893;Napoli;Fuorigrotta;8;250;IT
+tesla;52.262298;0.397698;Newmarket;Newmarket;8;250;GB
+tesla;40.422896;-3.708808;Madrid;Universidad;8;250;ES
+tesla;38.027963;-4.165977;Marmolejo;Marmolejo;8;250;ES
+tesla;36.893138;30.704271;Muratpaşa Antalya;Antalya;8;250;TR
+tesla;37.819862;29.056340;Denizli;Merkezefendi;8;250;TR
+tesla;62.358490;26.571062;Hankasalmi;près de Pieksämäki;8;250;FI
+tesla;40.906644;33.644930;Ilgaz Çankırı;Ilgaz;8;250;TR
+tesla;52.242584;-0.834092;Northampton;Northampton;8;250;GB
+tesla;39.757739;27.963019;Balıkesir - Izmir Bound;près de Balıkesir;8;250;TR
+tesla;51.473689;-2.564970;Bristol East;Bristol;8;250;GB
+tesla;52.449750;-1.848212;Acocks Green;Acocks Green;8;250;GB
+tesla;64.222931;27.739027;Kajaani;Kajaani;8;250;FI
+tesla;62.635757;17.924167;Härnösand;Härnösand;8;250;SE
+tesla;48.472930;7.924849;Offenburg, Germany - Wilhelm-Röntgen-Straße;Offenburg;8;250;DE
+tesla;49.441676;7.707813;Kaiserslautern;Kaiserslautern;8;250;DE
+tesla;48.376949;10.006334;Neu-Ulm;Neu-Ulm;8;250;DE
+tesla;50.002591;14.573457;Čestlice;Uhříněves;8;250;CZ
+tesla;58.387696;24.501142;Pärnu;Pärnu;8;250;EE
+tesla;59.136001;9.640197;Porsgrunn;Porsgrunn;8;250;NO
+tesla;49.982781;7.547150;Simmern;Simmern;8;250;DE
+tesla;48.816719;9.538344;Schorndorf;Schorndorf;8;250;DE
+tesla;50.922415;10.553425;Laucha;Waltershausen;8;250;DE
+tesla;43.392956;-0.555445;Artix;Mourenx;8;250;FR
+tesla;37.798507;27.469860;Aydin;près de Söke;8;250;TR
+tesla;40.394160;-5.791968;Béjar;Béjar;8;250;ES
+tesla;45.868818;11.014057;Rovereto;Rovereto;8;250;IT
+tesla;41.607343;-0.887963;Zaragoza - Puerto Venecia;Montecanal;8;250;ES
+tesla;46.264680;16.378697;Varazdin;Varaždin;8;250;HR
+tesla;50.088904;8.761040;Offenbach;Offenbach;8;250;DE
+tesla;48.388553;16.180916;Stockerau;Stockerau;8;250;AT
+tesla;54.287081;10.877057;Oldenburg;Oldenburg in Holstein;8;250;DE
+tesla;37.213678;-1.898370;Antas;Vera;8;250;ES
+tesla;55.027627;-1.509285;Newcastle upon Tyne;Silverlink North 2FHR+37Q, NE27 0BY Newcastle upon Tyne;8;250;GB
+tesla;50.205708;6.425938;Prüm;Prüm;8;250;DE
+tesla;45.730577;10.939175;Avio;Ala;8;250;IT
+tesla;51.213275;6.824412;Düsseldorf Erkrather;Wersten;8;250;DE
+tesla;44.478990;26.103197;Bucharest;Sector 2;8;250;RO
+tesla;53.287450;9.508051;Sittensen;Stader Straße 24, 27419 Sittensen;8;250;DE
+tesla;40.988883;27.577213;Edirne;Tekirdağ;8;250;TR
+tesla;38.927785;27.703290;près d’Akhisar;près d’Akhisar;8;250;TR
+tesla;39.358570;30.056511;Kütahya;près de Kütahya;8;250;TR
+tesla;46.064368;18.182492;Pécs;Makay István út 5, 7634 Pécs;8;250;HU
+tesla;42.058262;-6.662146;Puebla de Sanabria;près de Bragança;8;250;ES
+tesla;51.197797;9.747099;Hessisch Lichtenau;Hessisch Lichtenau;8;250;DE
+tesla;49.260412;10.242482;Wörnitz;près de Feuchtwangen;8;250;DE
+tesla;54.280671;10.133569;Kiel;Elmschenhagen;8;250;DE
+tesla;50.996526;13.798209;Dresden Dohnaer;Leuben;8;250;DE
+tesla;51.009111;10.991510;Erfurt;Johannesvorstadt;8;250;DE
+tesla;50.796731;6.103715;Aachen;Aachen;8;250;DE
+tesla;51.346868;12.394383;Leipzig;Leipzig;8;250;DE
+tesla;45.634343;8.835811;Busto Arsizio;Busto Arsizio;8;250;IT
+tesla;49.547374;8.456387;Mannheim;Lampertheim;8;250;DE
+tesla;50.008167;8.435333;Raunheim;Flörsheim;8;250;DE
+tesla;52.159174;11.607304;Magdeburg;Neue Neustadt;8;250;DE
+tesla;54.795069;9.377704;Harrislee;Harrislee;8;250;DE
+tesla;40.988128;29.195444;İstanbul North;Sancaktepe;8;250;TR
+tesla;69.231138;18.003445;Finnsnes;près de Lenvik;8;250;NO
+tesla;60.625029;25.290217;Mäntsälä;Mäntsälä;8;250;FI
+tesla;47.383708;2.918079;Cosne-Cours-sur-Loire;Cosne-Cours-sur-Loire;8;250;FR
+tesla;51.486266;10.743307;Werther;Nordhausen;8;250;DE
+tesla;49.481529;11.196882;Schwaig;Schwaig;8;250;DE
+tesla;51.536677;13.910336;Schipkau;Schipkau;8;250;DE
+tesla;48.167309;16.347896;Wien;Meidling;8;250;AT
+tesla;51.751807;-0.275201;St Albans;Fleetville;8;250;GB
+tesla;62.005527;23.009356;Parkano;Parkano;8;250;FI
+tesla;40.874187;26.641494;Keşan;Keşan;8;250;TR
+tesla;42.663952;23.289661;Sofia;Sofia;8;250;BG
+tesla;60.510604;14.233156;Vansbro;;8;250;SE
+tesla;39.444387;31.568961;Eskişehir;Sivrihisar;8;250;TR
+tesla;40.754968;29.947023;İzmit;İzmit;8;250;TR
+tesla;41.224813;36.430312;Tekkeköy Samsun;Tekkeköy;8;250;TR
+tesla;43.250697;6.095401;Cuers;Cuers;8;250;FR
+tesla;51.280683;6.508732;Willich;Willich;8;250;DE
+tesla;41.019901;28.627934;İstanbul Gurpinar;Büyükçekmece;8;250;TR
+tesla;58.918914;6.892354;Superchargeur;;8;250;NO
+tesla;53.578325;10.193346;Barsbüttel;Barsbüttel;8;250;DE
+tesla;47.079242;-0.834353;Cholet;Cholet;8;250;FR
+tesla;37.910229;30.311181;Isparta;Keçiborlu;8;250;TR
+tesla;38.898371;-1.503433;Villar de Chinchilla;A-31, Villar de Chinchilla;8;250;ES
+tesla;53.198988;-0.612684;Bracebridge Heath;Bracebridge Heath;8;250;GB
+tesla;45.452412;28.033804;Galaţi;Galaţi;8;250;RO
+tesla;47.237197;16.654852;Szombathely;Szombathely;8;250;HU
+tesla;54.951101;-7.713352;Letterkenny;Letterkenny;8;250;IE
+tesla;39.565100;-5.832383;Trujillo;près de Trujillo;8;250;ES
+tesla;49.707599;11.069790;Forchheim;Forchheim;8;250;DE
+tesla;41.826062;-5.379826;Villalpando;près de Medina de Ríoseco;8;250;ES
+tesla;65.701001;-21.686049;Superchargeur;;8;250;IS
+tesla;52.182618;1.018770;Stowmarket;Gun Cotton Way 52M9+2FX, IP14 5XF Stowmarket;8;250;GB
+tesla;53.853560;-2.191918;Colne;Colne;8;250;GB
+tesla;53.753454;-2.440323;Rishton;Rishton;8;250;GB
+tesla;53.686611;-2.668599;Clayton-le-Woods;Clayton-le-Woods;8;250;GB
+tesla;39.919875;-5.184157;Oropesa;près de Candeleda;8;250;ES
+tesla;39.883260;32.808326;Ankara;Bahçelievler;8;250;TR
+tesla;38.194145;-3.670638;Los Ríos;près de La Carolina;8;250;ES
+tesla;43.962764;8.142836;Andora;Andora;8;250;IT
+tesla;48.135323;11.413758;Freiham;Gräfelfing;8;250;DE
+tesla;65.669537;-18.080321;Akureyri;Akureyri;8;250;IS
+tesla;48.039695;7.861117;Gundelfingen;Gundelfingen;8;500;DE
+tesla;47.827902;11.903267;Irschenberg Wendling;Bruckmühl;8;500;DE
+tesla;51.892645;19.592794;près de Głowno;près de Głowno;8;250;PL
+tesla;40.606858;15.058851;Eboli;Eboli;8;250;IT
+tesla;37.322682;28.165081;Muğla;Yatağan;8;250;TR
+tesla;39.066980;34.370304;Kırşehir;Mucur;8;250;TR
+tesla;50.378962;18.889860;Bytom;Radzionków;8;250;PL
+tesla;49.772155;6.658172;Trier;Trier;8;250;DE
+tesla;46.455789;9.791009;Silvaplana;près de Sondrio;8;250;CH
+tesla;65.289602;25.374709;Ii;Ii;8;250;FI
+tesla;47.325442;11.199037;Zirl;Zirl;8;250;AT
+tesla;40.132708;15.763079;Lauria;Lagonegro;8;250;IT
+tesla;40.631342;15.834095;Potenza;Potenza;8;250;IT
+tesla;56.518296;21.023842;Liepāja;Parka iela 15A, LV-3401 Liepāja;8;250;LV
+tesla;43.342748;11.304409;Siena;Siena;8;250;IT
+tesla;46.780117;7.088632;Matran;Villars-sur-Glâne;8;250;CH
+tesla;42.431197;-2.280600;Agoncillo;près de Logroño;8;250;ES
+tesla;36.987090;-3.605411;Cozvijar;Dúrcal;8;250;ES
+tesla;48.214090;15.349454;Melk;près de Spratzern;8;250;AT
+tesla;36.752350;-4.096538;Torre del Mar;Torre del Mar;8;250;ES
+tesla;44.918926;4.878096;Valence;Guilherand-Granges;8;250;FR
+tesla;45.587475;4.787537;Vienne - Chasse sur Rhône;Givors;8;150;FR
+tesla;50.346282;7.507297;Koblenz;56072 Koblenz;8;250;DE
+tesla;49.787132;3.335606;Aire d'Urvillers;A26 - Aire d'Urvillers, 02690 Urvillers;8;150;FR
+tesla;43.332243;-0.358848;Pau;Rue Suzanne Lenglen 2, 64000 Pau;8;250;FR
+tesla;47.450396;15.317585;Hafendorf;Hafendorf;8;150;AT
+tesla;51.481242;-1.556105;Membury Westbound;RG17 7TZ Hungerford;8;150;GB
+tesla;51.818827;-2.224377;Gloucester Southbound;Gloucester;8;250;GB
+tesla;56.786989;8.830202;Nykøbing Mors;Nykøbing Mors;8;250;DK
+tesla;43.276169;-1.987867;Hernani;Hernani;8;250;ES
+tesla;54.899831;11.896920;Nørre Alslev;près de Vordingborg;8;150;DK
+tesla;53.273947;-6.217825;Dublin;Sandyford;8;250;IE
+tesla;52.866858;-7.482195;Ballacolla;près de Portlaoise;8;150;IE
+tesla;53.301372;-8.762065;Athenry;près de Loughrea;8;250;IE
+tesla;53.924245;-6.411655;Castlebellingham Southbound;près de Dundalk;8;150;IE
+tesla;53.932333;-6.417678;Castlebellingham Northbound;près de Dundalk;8;150;IE
+tesla;49.208104;7.027056;Saarbrücken;Saarbrücken;8;250;DE
+tesla;40.948066;14.489140;San Vitaliano;San Vitaliano;8;250;IT
+tesla;51.992200;7.571105;Münster;Nienberge;8;250;DE
+tesla;51.085217;13.693447;Dresden;Mickten;8;250;DE
+tesla;49.413799;8.543385;Schwetzingen;Brühl;8;250;DE
+tesla;38.645540;-8.247813;Montemor-o-Novo;Montemor-o-Novo;8;150;PT
+tesla;40.558928;-7.230903;Guarda;6300-389 Guarda;8;500;PT
+tesla;51.246882;-0.331115;Dorking;Dorking;8;250;GB
+tesla;49.314364;12.146546;Schwandorf Globus;Am Brunnfeld 8, 92421 Schwandorf;8;250;DE
+tesla;50.864110;12.867756;Chemnitz-Center;Chemnitz;8;250;DE
+tesla;49.009348;8.353711;Karlsruhe;Karlsruhe;8;250;DE
+tesla;51.401117;12.397796;Leipzig Sachsenpark;Breitenfeld;8;250;DE
+tesla;47.413078;8.616749;Dietlikon Erlenweg;Erlenweg 1, 8305 Dietlikon;8;150;CH
+tesla;47.721004;8.646720;Schaffhausen;Hohberg 20, 8207 Schaffhausen;8;125;CH
+tesla;46.310366;7.749534;Steg-Hohtenn;Besche Mattenstrasse 1, 3940 Steg-Hohtenn;8;125;CH
+tesla;46.909078;6.337878;Pontarlier;Rue de Salins 66, 25300 Pontarlier;8;250;FR
+tesla;46.137219;6.124363;Archamps;Saint-Julien-en-Genevois;8;150;FR
+tesla;48.042475;10.619986;Türkheim;Türkheim;8;250;DE
+tesla;48.411062;10.440327;Jettingen;Jettingen-Scheppach;8;150;DE
+tesla;49.494358;10.994247;Fürth-Ronhof;Fürth;8;250;DE
+tesla;51.530475;7.471549;Dortmund-Nord;Dortmund;8;250;DE
+tesla;50.223553;11.052524;Ebersdorf bei Coburg;Sonnefeld;8;250;DE
+tesla;51.503289;7.108567;Gelsenkirchen;Gelsenkirchen;8;250;DE
+tesla;45.945973;12.724065;Fiume Veneto;Fiume Veneto;8;250;IT
+tesla;51.457434;6.983409;Essen;Essen;8;500;DE
+tesla;46.627249;14.344516;Klagenfurt;Sankt Peter;8;250;AT
+tesla;46.403532;14.130519;Žirovnica;Breznica;8;250;SI
+tesla;48.615898;2.423820;Évry-Courcouronnes;Courcouronnes;8;250;FR
+tesla;52.210695;11.670152;Magdeburg;Barleben;8;250;DE
+tesla;52.533810;12.997231;Wustermark;Wustermark;8;250;DE
+tesla;48.193259;-2.757983;Loudéac;Loudéac;8;250;FR
+tesla;54.492551;-6.067731;Sprucefield;Lisburn;8;250;GB
+tesla;69.020355;23.048944;Kautokeino;;8;250;NO
+tesla;63.521623;9.109141;Hitra;;8;250;NO
+tesla;58.827760;7.795327;Bygland;;8;150;NO
+tesla;45.136159;0.700643;Sanilhac;Coulounieix-Chamiers;8;250;FR
+tesla;50.378135;-4.942799;près de Newquay;près de Newquay;8;250;GB
+tesla;52.627622;1.383720;Norwich - East;Brundall;8;250;GB
+tesla;47.631455;6.140269;Vesoul;Vesoul;8;250;FR
+tesla;46.164607;9.677338;Sondrio;près de Morbegno;8;150;IT
+tesla;43.864587;3.313267;Aire du Caylar;près de Lodève;8;150;FR
+tesla;47.492457;14.483712;Trieben;près de Liezen;8;250;AT
+tesla;49.989870;14.490493;Vestec;Vídeňská 360, 25242 Kunratice;8;250;CZ
+tesla;43.493794;-1.452396;Bayonne;Bayonne;8;250;FR
+tesla;48.933954;2.880549;Nanteuil-lès-Meaux;Nanteuil-lès-Meaux;8;500;FR
+tesla;44.835304;0.447697;Bergerac;Bergerac;8;250;FR
+tesla;44.594774;2.061470;Figeac;Figeac;8;250;FR
+tesla;36.457180;-5.061501;Estepona;près de San Pedro Alcántara;8;250;ES
+tesla;45.276667;9.458654;Lodi;Lodi Vecchio;8;250;IT
+tesla;48.887952;14.436304;près de České Budějovice;520, 37007 près de České Budějovice;8;250;CZ
+tesla;47.784999;22.871673;Satu Mare;Satu Mare;8;250;RO
+tesla;50.020701;10.215206;Schweinfurt;Schweinfurt;8;250;DE
+tesla;46.439117;4.301675;Charolles;près de Paray-le-Monial;8;250;FR
+tesla;46.523937;8.601579;Airolo;près de Biasca;8;250;CH
+tesla;46.269633;20.138275;Szeged;Szeged;8;240;HU
+tesla;50.099536;1.857348;Abbeville;Abbeville;8;250;FR
+tesla;55.900213;-4.137918;Stepps;Stepps;8;250;GB
+tesla;48.250025;7.765621;Ringsheim;Ettenheim;8;250;DE
+tesla;48.469898;7.931793;Offenburg;Offenburg;8;250;DE
+tesla;49.507397;8.637460;Hirschberg;Goldbeckstraße 1, 69493 Hirschberg an der Bergstraße;8;250;DE
+tesla;45.266662;6.372968;St Jean de Maurienne;Saint-Jean-de-Maurienne;8;250;FR
+tesla;49.923980;7.825683;Waldlaubersheim;près de Bingen am Rhein;8;150;DE
+tesla;50.878691;4.373128;Bruxelles Docks;Schaerbeek;8;250;BE
+tesla;46.070172;6.551100;Scionzier;Scionzier;8;250;FR
+tesla;48.772780;7.243270;Phalsbourg;près de Saverne;8;250;FR
+tesla;48.041726;0.175396;Le Mans;ZAC du Moulin aux Moines, Route d'Alençon, 72650 La Chapelle St Aubin;8;150;FR
+tesla;51.271835;9.526878;Lohfelden;Lohfelden;8;250;DE
+tesla;48.754794;1.934619;Coignières;La Verrière;8;250;FR
+tesla;51.188642;14.454546;Bautzen;Gesundbrunnen;8;250;DE
+tesla;51.528375;9.887812;Göttingen;Göttingen;8;250;DE
+tesla;53.586599;13.419076;près de Neubrandenburg;près de Neubrandenburg;8;250;DE
+tesla;43.549769;10.339597;Livorno;Livorno;8;250;IT
+tesla;43.664544;0.591124;Auch;Auch;8;250;FR
+tesla;45.544628;9.327612;Carosello Carugate;Carugate;8;250;IT
+tesla;43.435183;6.793087;St Raphaël;Saint-Raphaël;8;250;FR
+tesla;43.392227;6.347723;Cannet des Maures;Le Luc;8;250;FR
+tesla;48.574382;-3.853180;Morlaix;Saint-Martin-des-Champs;8;250;FR
+tesla;46.863026;1.716045;Châteauroux;Avenue Marcel Dassault 1, 36130 Coings;8;150;FR
+tesla;54.584745;-5.959230;Belfast;Belfast;8;250;GB
+tesla;41.448086;-8.343259;Silvares;Brito;8;250;PT
+tesla;47.825568;16.531964;Eisenstadt;Ruster Straße 146, 7000 Eisenstadt;8;250;AT
+tesla;62.792918;22.795808;Seinäjoki, Finland;Suupohjantie 57, 60320 Seinäjoki;8;250;FI
+tesla;48.838301;12.119239;Schierling;Schierling;8;250;DE
+tesla;44.577155;15.392704;Gospić;Gospić;8;250;HR
+tesla;49.194370;-0.453722;Carpiquet;Caen;8;250;FR
+tesla;40.554590;22.994964;Thessaloniki;570 01 Πυλαία;8;250;GR
+tesla;47.234511;5.901284;Besançon;près de Besançon;8;150;FR
+tesla;49.391536;8.797030;Neckargemünd;Neckargemünd;8;250;DE
+tesla;46.841692;16.868040;Zalaegerszeg;Zalaegerszeg;8;250;HU
+tesla;60.489068;26.554871;Pyhtää;Kotitie 10, 49270 Pyhtää;8;150;FI
+tesla;47.529828;21.608831;Debrecen, Kishegyesi út;Debrecen;8;250;HU
+tesla;45.119771;11.771213;Boara Pisani;Rovigo;8;250;IT
+tesla;44.637929;22.633975;Drobeta-Turnu Severin;Drobeta-Turnu Severin;8;250;RS
+tesla;47.185972;27.454365;Iași;Leţcani;8;250;RO
+tesla;36.834038;30.596003;Antalya;près d’Antalya;8;250;TR
+tesla;40.736509;31.568131;Bolu;Bolu;8;250;TR
+tesla;47.890247;11.721850;Holzkirchen;Holzkirchen;8;250;DE
+tesla;48.428608;11.583760;Allershausen;près de Petershausen;8;250;DE
+tesla;49.522647;0.104314;Le Havre;Sainte-Adresse;8;500;FR
+tesla;43.636300;1.502026;Balma;Balma;8;500;FR
+tesla;49.560905;17.262375;Olomouc;Olomouc;8;250;CZ
+tesla;42.082140;13.060384;Carsoli Oricola;près de Subiaco;8;150;IT
+tesla;47.581880;19.162454;Fót;Káposztásmegyer;8;250;HU
+tesla;51.566827;8.130292;Soest;Soest;7;250;DE
+tesla;61.904740;29.812766;Kesälahti;près de Kerimäki;7;250;FI
+tesla;52.458318;9.716285;Langenhagen;Langenhagen;7;250;DE
+tesla;49.337102;8.533205;Hockenheim;Hockenheim;7;250;DE
+tesla;46.232721;9.039990;Arbedo-Castione;Via S. Gottardo 24a, 6532 Arbedo-Castione;7;250;CH
+tesla;43.235120;0.045894;Tarbes;Tarbes;7;250;FR
+tesla;48.927543;2.548415;Livry-Gargan;Livry-Gargan;7;250;FR
+tesla;43.228794;0.096025;Tarbes Séméac;Aureilhan;7;250;FR
+tesla;49.045881;2.335697;Moisselles;Domont;7;250;FR
+tesla;49.006265;2.169168;Herblay sur Seine;Herblay-sur-Seine;7;250;FR
+tesla;45.647097;-1.048958;Vaux sur Mer;Royan;7;250;FR
+tesla;50.342434;3.094136;Douai Férin;Dechy;7;250;FR
+tesla;49.512815;5.730819;Lexy;Longwy;7;250;FR
+tesla;48.630829;2.494680;St Germain les Corbeil;Saint-Germain-lès-Corbeil;7;250;FR
+tesla;52.174069;11.494509;Hohenwarsleben;près de Barleben;6;150;DE
+tesla;60.898695;7.211273;Aurland;près de Hermansverk;6;150;NO
+tesla;50.181928;9.006722;Langenselbold;Langenselbold;6;250;DE
+tesla;61.778011;6.213270;Sandane;près de Stryn;6;150;NO
+tesla;45.147232;8.991210;Dorno  Est;Dorno;6;150;IT
+tesla;58.327579;13.132270;près de Skara;près de Skara;6;150;SE
+tesla;48.343033;8.662597;v2 Sulz-Vöhringen;Sulz am Neckar;6;250;DE
+tesla;51.286269;0.545718;Maidstone;Bearsted Road, ME14 3EN Maidstone;6;150;GB
+tesla;52.185765;-0.891259;Northampton;NN4 5EZ Northampton;6;150;GB
+tesla;65.834865;13.191510;Mosjøen;Mosjøen;6;150;NO
+tesla;50.934217;11.289776;Weimar;Kastanienallee 1, 99428 Weimar;6;150;DE
+tesla;49.521724;15.347513;Humpolec;39601 Humpolec;6;150;CZ
+tesla;43.587361;16.576435;Split;Hrvatska matice 4, 21204 Dugopolje;6;125;HR
+tesla;42.312333;-3.704179;Burgos;Km 235 Autovía A1, 09100 Burgos;6;150;ES
+tesla;43.802829;13.015363;Fano;Via Luigi Einaudi, 61032 Fano;6;150;IT
+tesla;41.313207;-2.002230;Ariza;Carretera de Madrid 197, 50220 Ariza;6;150;ES
+tesla;52.400258;16.893008;Poznan;Poznań;6;150;PL
+tesla;56.821383;-5.103748;Fort William;Fort William;6;250;GB
+tesla;46.532980;15.699239;Maribor;Miklavž na Dravskem Polju;6;150;SI
+tesla;51.450586;11.304438;Sangerhausen;Sangerhausen;6;150;DE
+tesla;69.392410;20.268336;Superchargeur;;6;150;NO
+tesla;48.132179;17.108357;Bratislava;Bratislava;6;130;SK
+tesla;69.792397;20.939164;Sørkjosen;;6;150;NO
+tesla;48.676474;16.622809;près de Mistelbach;près de Mistelbach;6;150;AT
+tesla;64.762316;21.002649;Skellefteå;Nöppelbergsvägen 1, 93176 Skellefteå;6;150;SE
+tesla;48.754439;2.350976;Rungis;Rue du Pont des Halles 1, 94150 Rungis;6;150;FR
+tesla;48.057660;4.960624;Aire de Châteauvillain - Orges;A5 - Aire de Châteauvillain-Orges, Châteauvillain;6;150;FR
+tesla;45.767095;16.233628;Zagreb;Dugoselska ulica 1, Zagreb;6;150;HR
+tesla;53.714228;-1.743670;Hartshead Moor - Westbound;Cleckheaton;6;150;GB
+tesla;53.711996;-1.746976;Hartshead Moor East;HD6 4JX Brighouse;6;150;GB
+tesla;49.119372;4.245696;Aire de Reims-Champagne-Nord;A4 - Aire de Reims-Champagne-Nord, Les Petites-Loges;6;150;FR
+tesla;56.673181;16.321368;Kalmar;Kalmar;6;150;SE
+tesla;47.372475;10.886236;près de Telfs;près de Telfs;6;150;AT
+tesla;43.204028;17.373893;Vrgorac;Zagrebacka ulica 31, Vrgorac;6;150;HR
+tesla;70.432074;24.506363;Skaidi;;6;250;NO
+tesla;63.829277;23.148533;Kokkola;Heinolankaari 2, 67700 Kokkola;6;150;FI
+tesla;45.755121;21.233128;Timișoara;Timişoara;6;250;RO
+tesla;45.607382;13.931547;Kozina;Bazoviška cesta 23, 6240 Kozina;6;150;SI
+tesla;65.590537;19.183693;Arvidsjaur;Storgatan 43, 93333 Arvidsjaur;6;150;SE
+tesla;44.823811;24.909505;Pitești;Piteşti;6;250;RO
+tesla;45.775548;24.170946;Sibiu;Sibiu;6;250;RO
+tesla;46.601760;13.883434;Villach-Ost;Villach;6;250;AT
+tesla;40.771997;14.745958;Mercato San Severino;Mercato San Severino;6;150;IT
+tesla;44.893127;15.184165;Otočac;;6;250;HR
+tesla;44.114047;15.407155;Zadar;près de Zadar;6;125;HR
+tesla;49.725175;13.326061;Plzeň;Univerzitní 1209/65, 30100 Pilsen;6;150;CZ
+tesla;61.168407;22.680156;Huittinen;Loimijoentie 89, 32700 Huittinen;6;250;FI
+tesla;66.605718;19.824967;Jokkmokk;Klippgatan 1, 96232 Jokkmokk;6;250;SE
+tesla;67.440227;21.115592;Puoltikasvaara;Stora vägen 1, 98205 Puoltikasvaara;6;250;SE
+tesla;69.961180;23.232873;Alta;Alta;6;250;NO
+tesla;53.962329;-1.528584;Harrogate;Crimple Hall Leeds Road, HG3 1EW Harrogate;6;250;GB
+tesla;44.203857;28.631830;Constanța;Bulevardul Alexandru Lăpușneanu 116C, Constanța;6;250;RO
+tesla;52.404671;-4.064617;Aberystwyth;Ffordd Parc y Llyn, SY23 3TL Aberystwyth;6;250;GB
+tesla;55.564953;-1.791837;Adderstone;NE70 7JU Belford;6;250;GB
+tesla;51.522897;-2.609218;Bristol-Lysander Road;Lysander Road, BS10 7UB Bristol;6;150;GB
+tesla;51.052462;0.454826;Flimwell;Hawkhurst Road, TN5 7FJ Flimwell;6;250;GB
+tesla;57.481714;-4.225473;Inverness;Rose Street 24, IV1 1NQ Inverness;6;250;GB
+tesla;38.034909;23.790966;Athens - North;Αθήνα;6;150;GR
+tesla;41.680606;26.582047;Edirne;Edirne;6;250;TR
+tesla;53.387867;9.796975;Hof Bartels;Zur Heidekoppel 1, 21629 Neu Wulmstorf;6;250;DE
+tesla;67.934783;13.094050;Reine;;6;250;NO
+tesla;59.880385;8.625783;Rjukan;;6;250;NO
+tesla;63.395112;13.087801;Åre;;6;150;SE
+tesla;48.244978;14.234424;Traun;Traun;6;250;AT
+tesla;48.161434;11.602912;Bogenhausen;Bogenhausen;6;250;DE
+tesla;49.539920;8.595184;Viernheim;Viernheim;6;250;DE
+tesla;48.695990;9.686980;Eislingen/Fils;Steinbeisstraße 6, 73054 Eislingen/Fils;6;250;DE
+tesla;53.786876;-2.779606;Preston;Preston;6;250;GB
+tesla;39.603582;20.862157;Ioannina;55 00 Ιωάννινα;6;250;GR
+tesla;46.055296;4.064300;Roanne;Mably;6;250;FR
+tesla;42.657822;23.313693;Sofia;Sofia;6;250;BG
+tesla;53.125805;23.169505;Bialystok;Białystok;6;250;PL
+tesla;48.860457;9.198241;Kornwestheim;Kornwestheim;6;250;DE
+tesla;61.302138;7.208422;Hafslo;près de Luster;6;250;NO
+tesla;58.719081;9.225841;Risør;près de Kragerø;6;250;NO
+tesla;48.394288;13.426410;Schärding;Schärding;6;250;AT
+tesla;53.751732;-2.881583;Freckleton;Freckleton;6;250;GB
+tesla;48.302110;14.310254;Linz;Linz;6;500;AT
+tesla;45.698039;4.975491;Aire de Saint-Priest;Saint-Priest;6;150;FR
+tesla;50.924222;1.803814;Calais;Calais;6;250;FR
+tesla;51.483907;-1.556824;Membury Eastbound;RG17 7TZ Hungerford;6;150;GB
+tesla;46.139236;8.907207;Monte Ceneri;via Monte Ceneri 8, 6802 Rivera;6;150;CH
+tesla;59.381498;13.467387;Karlstad;Karlstad;6;150;SE
+tesla;56.433673;10.055559;Randers;Randers;6;130;DK
+tesla;53.406117;-6.838159;Enfield;A83 V070 Enfield;6;250;IE
+tesla;52.757800;-8.408888;Birdhill;V94 720P Birdhill;6;130;IE
+tesla;46.971077;8.459145;Beckenried;Buochs;6;125;CH
+tesla;46.912905;8.622862;Flüelen;Altdorf;6;150;CH
+tesla;51.852598;0.522474;Braintree;Blackley Lane, CM77 7QW Braintree;6;250;GB
+tesla;46.113759;3.415613;Vichy;Rue Rhin et Danube 5, 03700 Bellerive-sur-Allier;6;250;FR
+tesla;47.375493;0.670201;Tours Menneton;La Riche;6;250;FR
+tesla;47.737748;7.281494;Morschwiller le Bas;Lutterbach;6;250;FR
+tesla;49.770736;9.576213;Wertheim, Germany - Bettingen;Wertheim;6;250;DE
+tesla;62.175609;27.840485;Joroinen;près de Varkaus;6;250;FI
+tesla;44.770559;-1.113569;Ares Cap Ferret;Arès;6;250;FR
+tesla;44.109340;4.100535;Alès;Alès;6;250;FR
+tesla;45.737258;7.372418;Aosta, Italy - A5 dir. Torino;Aosta;6;150;IT
+tesla;51.510962;-0.460437;London-Heathrow;Horton Road, UB7 8JD West Drayton;5;150;GB
+tesla;48.272532;12.549954;Mühldorf;Gewerbepark 3, 84513 Erharting;4;150;DE
+tesla;51.420601;-0.988034;Reading;South Oak Way 250, RG2 6UG Reading;4;150;GB
+tesla;46.496868;9.842545;St. Moritz;près de Davos;4;125;CH
+tesla;44.989320;14.897587;Senj;Obala Dr. Franje Tudjmana, 52370 Senj;4;150;HR
+tesla;53.460907;9.940574;Hamburg;Eißendorf;4;150;DE
+tesla;47.394963;10.887549;près de Reutte;près de Reutte;4;150;AT
+tesla;48.627394;19.103473;Zvolen;Tehelňa 1022, 96231 Sielnica;4;125;SK
+tesla;55.695121;37.380169;Zarech’ye;Zarech’ye;4;250;RU
+tesla;51.037359;16.584214;Kostomłoty;près de Żarów;4;150;PL
+tesla;50.059831;8.345181;Wiesbaden;Ostring 9, 65205 Wiesbaden;4;150;DE
+tesla;63.715194;25.920066;Pyhäjärvi;Liiketie 2, 86800 Pyhäjärvi;4;150;FI
+tesla;62.516780;25.691329;Äänekoski;Suonenjoentie 10, 44250 Koivisto;4;150;FI
+tesla;43.603651;7.011151;Mougins;Avenue du Golf 205, 06250 Mougins;4;150;FR
+tesla;50.254593;19.046579;Katowice;Murckowska 22, Katowice;4;150;PL
+tesla;47.264877;11.428383;Amras;Amras;4;400;AT
+tesla;43.666417;7.127400;Cagnes sur Mer;Avenue des Alpes 119, 06800 Cagnes-sur-Mer;4;250;FR
+tesla;39.876051;16.064878;Morano Calabro;près de Castrovillari;4;150;IT
+tesla;45.593110;5.898179;Chambéry;La Motte-Servolex;4;150;FR
+tesla;43.510648;5.456439;Aix-en-Provence;Hotel Novotel - Avenue Arc de Meyran, 13100 Aix-en-Provence;4;150;FR
+tesla;39.006343;-3.383276;Manzanares;Km 173 Autovia de Andalucía Manzanares, 13200 Manzanares;4;150;ES
+tesla;52.875232;18.774921;Ciechocinek;Ciechocinek;4;150;PL
+tesla;62.392071;17.263391;Sundsvall;Sundsvall;4;250;SE
+tesla;51.378674;21.128073;Radom;Radom;4;150;PL
+tesla;63.789034;-18.052244;Kirkjubæjarklaustur;Klausturvegur, 880 Kirkjubæjarklaustur;4;250;IS
+tesla;45.511544;9.634849;Adda Nord;Caravaggio;4;250;IT
+tesla;43.528865;21.709347;Aleksinac;Aleksinac;4;150;RS
+tesla;64.117627;-21.899567;Fossvogur;Kringlumýrarbraut, 108 Reykjavík;4;120;IS
+tesla;66.390712;16.965033;Jäckvik;Byavängen 10, 93895 Jäckvik;4;150;SE
+tesla;50.220126;18.990245;Katowice-E.Leclerc;Murcki;4;150;PL
+tesla;50.089185;22.045807;Trzebownisko;Rzeszów;4;150;PL
+tesla;41.998380;2.817268;Girona;Carrer de Francesc Ferrer 16-18, 17006 Girona;4;150;ES
+tesla;37.551578;15.066780;Catania North;Gravina di Catania;4;250;IT
+tesla;39.890094;8.599808;Oristano;Oristano;4;150;IT
+tesla;38.366956;15.869571;Palmi;Palmi;4;150;IT
+tesla;45.560848;5.949649;Chambéry Barberaz;Barberaz;4;150;FR
+tesla;42.033244;0.104235;Barbastro;N-240 km. 162, 22300 Barbastro;4;250;ES
+tesla;42.144587;24.768972;Plovdiv;Лев Толстой 6, 4017 Пловдив;4;150;BG
+tesla;61.052676;28.261149;Lappeenranta;Hirsimäenkatu 1, 53500 Lappeenranta;4;250;FI
+tesla;64.261400;16.417807;Dorotea;Parkvägen 6, 91731 Dorotea;4;250;SE
+tesla;69.471885;25.509329;Karasjok;;4;250;NO
+tesla;65.697416;-18.139232;Akureyri;Austursíða 2, 603 Akureyri;4;250;IS
+tesla;57.189718;-3.836189;Aviemore;près de Westhill;4;150;GB
+tesla;56.924302;24.176821;Riga;Latgales iela 257, LV-1019 Rīga;4;250;LV
+tesla;56.514847;27.351244;Rezekne;Stacijas iela 30, LV-4601 Rēzekne;4;150;LV
+tesla;41.389375;2.133711;Barcelona - L'Illa Diagonal;Avinguda Diagonal 557, 08029 Barcelona;4;125;ES
+tesla;38.658870;23.071181;Atalanti West;près d’Orchomenós;4;250;GR
+tesla;38.661181;23.073876;Atalanti East;près d’Orchomenós;4;250;GR
+tesla;38.325441;21.868350;Psathopyrgos North;26504 Ψαθόπυργος;4;250;GR
+tesla;43.232273;13.749851;Porto Sant'Elpidio;Via dell'Economia 9, Porto Sant'Elpidio;4;250;IT
+tesla;55.863219;-3.708033;Whitburn;Whitburn;4;250;GB
+tesla;49.381731;11.344484;Altdorf;Altdorf bei Nürnberg;4;250;DE
+tesla;48.262800;14.261287;Servicecenter Leonding;Hart;4;250;AT
+tesla;36.504945;-4.925107;Marbella;Marbella;4;250;ES
+tesla;38.496374;-1.636710;Hellín;Hellín;4;250;ES
+tesla;42.594756;9.437283;Bastia;Biguglia;4;250;FR
+tesla;49.905609;1.078187;Dieppe;Dieppe;4;250;FR
+tesla;51.022514;-0.462137;Billingshurst;Billingshurst;4;250;GB
+tesla;60.239292;5.749735;Eikelandsosen;près de Nesttun;4;150;NO
+tesla;48.623641;4.963326;St Dizier;Saint-Dizier;4;250;FR
+tesla;67.419869;26.591171;Sodankylä;Sodankylä;4;250;FI
+tesla;51.887632;-0.208257;Stevenage;Stevenage;4;250;GB
+tesla;48.180340;14.063526;Wels;Wels;4;250;AT
+tesla;48.297560;10.899199;Augsburg-Haunstetten;Königsbrunn;4;250;DE
+tesla;51.986369;-1.068770;Buckingham;Buckingham;4;250;GB
+tesla;53.545144;-1.082066;Kirk Sandall;Kirk Sandall;4;250;GB
+tesla;62.601154;29.782092;Joensuu;Joensuu;4;250;FI
+tesla;50.883295;7.111884;Eil;Eil;4;250;DE
+tesla;40.797287;16.915499;Ewiva Stazione di ricarica;Via Lagomagno, 71, 70023 Gioia del Colle;4;300;IT
+tesla;62.119918;5.318993;Stadlandet;près d’Ulsteinvik;4;250;NO
+tesla;45.355833;14.350720;Vrata Jadrana Sjever;Kastav;4;250;HR
+tesla;44.751073;15.373413;Janjče West;près de Gospić;4;250;HR
+tesla;48.070903;8.456060;Villingen-Schwenningen;Villingen-Schwenningen;4;250;DE
+tesla;49.490582;8.352140;Maxdorf;Maxdorf;4;250;DE
+tesla;56.438127;-4.711190;Superchargeur;;4;250;GB
+tesla;38.084266;-6.257367;près de Llerena;près de Llerena;4;250;ES
+tesla;52.353124;-1.159317;près de Rugby;près de Rugby;4;250;GB
+tesla;53.727543;-2.535719;Blackburn;Blackburn;4;250;GB
+tesla;53.928902;-1.794637;Ilkley;Ilkley;4;250;GB
+tesla;53.735658;-1.721349;Cleckheaton;Cleckheaton;4;250;GB
+tesla;53.788342;-2.261562;Burnley;Burnley;4;250;GB
+tesla;60.128746;19.932859;Mariehamn;Mariehamn;4;250;AX
+tesla;54.093201;13.087732;Süderholz;Grimmen;4;250;DE
+tesla;47.959258;16.256074;Kottingbrunn;Kottingbrunn;4;500;AT
+tesla;39.558915;2.700250;Palma;Coll d'en Rabassa;4;250;ES
+tesla;41.470451;-2.528551;Almazán;Almazán;4;250;ES
+tesla;47.289924;11.887673;près de Jenbach;près de Jenbach;4;250;AT
+tesla;51.886587;-8.396805;Cork;Douglas;4;250;IE
+tesla;52.260694;-9.659100;Tralee;Tralee;4;250;IE
+tesla;53.513679;-2.910205;Maghull;Maghull;4;250;GB
+tesla;46.166742;8.795988;Locarno;Via Vincenzo Vela 5, 6600 Locarno;4;250;CH
+tesla;51.156340;-0.153529;Gatwick - Gridserve Electric Forecourt;Horley;4;250;GB
+tesla;42.682748;13.760129;Teramo;San Nicolò a Tordino;4;250;IT
+tesla;50.331356;6.945202;Nürburgring;près de Daun;4;250;DE
+tesla;54.487509;-6.751557;Dungannon;Dungannon;4;250;GB
+tesla;53.428925;-2.920338;West Derby;West Derby;4;250;GB
+tesla;53.330859;-1.909067;EV On the Move;Chapel en le Frith;4;250;GB
+tesla;48.991987;4.245343;Châlons-en-Champagne;Route Nationale 8, 51510 Matougues;4;150;FR
+tesla;46.152066;8.937301;Cadenazzo;Via Stazione 10, 6593 Cadenazzo;4;250;CH
+tesla;45.797157;15.181067;Novo Mesto;Novo Mesto;4;250;SI
+tesla;49.054769;19.579123;Demänová;Liptovský Mikuláš;4;150;SK
+tesla;51.940616;6.081812;Zevenaar;Doesburgseweg 43, 6902PL Zevenaar;3;150;NL
+tesla;47.459243;12.386034;Kitzbühel;Kitzbühel;3;150;AT
+tesla;70.171752;28.555541;Varangerbotn;;3;250;NO
+tesla;64.250162;-15.205568;Höfn;Víkurbraut 1, 780 Höfn;3;250;IS
+tesla;68.407049;18.676444;Björkliden;Björklidenvägen 70, 98193 Björkliden;3;250;SE
+tesla;70.999624;25.967305;Honningsvåg;;3;250;NO
+tesla;65.178995;18.746216;Malå;Storgatan 43, 93333 Arvidsjaur;3;250;SE
+tesla;64.506688;14.144891;Gäddede;Hotellplan 2, 833 61 Gäddede;3;250;SE
+tesla;66.383200;23.655156;Övertorneå;Hemvägen 13, 957 31 Övertorneå;3;250;SE
+tesla;64.144976;-21.854575;Vatnagardar;Vatnagardar, 104 Reykjavík;3;250;IS
+tesla;63.752344;-20.236434;Hvolsvöllur;Austurvergur 10, 860 Hvolsvöllur;3;250;IS
+tesla;46.217473;5.244043;Bourg en Bresse;Bourg-en-Bresse;3;250;FR
+tesla;50.818037;6.260584;Eschweiler;Eschweiler;3;250;DE
+tesla;50.112089;8.896075;Hanau;Hanau am Main;3;250;DE
+tesla;52.126888;8.675295;Herford;Herford;3;250;DE
+tesla;54.882505;8.910111;Süderlügum;Tønder;3;250;DE
+tesla;55.945371;-3.366729;Edinburgh;Queensferry;2;150;GB
+tesla;51.506511;-0.073305;London - Tower;Whitechapel;2;250;GB
+tesla;52.853247;9.702224;Bad Fallingbostel;Bad Fallingbostel;2;250;DE
+tesla;55.614676;12.613174;København-Kastrup;Tårnby;2;150;DK
+tesla;53.339542;-2.569316;Warrington;Stretton Road, WA4 4NS Warrington;2;150;GB
+tesla;51.484139;-0.452129;Heathrow;West Drayton;2;250;GB
+tesla;51.577516;-0.223678;Brent Cross;Golders Green;2;130;GB
+tesla;59.500671;17.927670;Stockholm-Kanalvägen;Kanalvägen 16, 19461 Stockholm;2;250;SE
+tesla;41.134232;1.168285;Tarragona;exit 12 Autovia T-11, 43110 Tarragona;2;150;ES
+tesla;53.489393;-1.486246;Barnsley;Hoyland Nether;2;150;GB
+tesla;53.732738;-1.585653;Leeds;Capitol Boulevard, LS27 0TS Leeds;2;150;GB
+tesla;51.167245;-1.328001;Winchester - Norton Park;près de Winchester;2;150;GB
+tesla;39.966231;-4.796456;Talavera de la Reina;Talavera de la Reina;2;250;ES
+tesla;51.787076;8.493987;Rietberg;Rietberg;2;250;DE
+tesla;51.590201;11.001029;près de Nordhausen;près de Nordhausen;2;250;DE
+tesla;39.949932;18.032546;Racale;Racale;2;250;IT
+tesla;50.335246;6.948906;près de Daun;près de Daun;2;250;DE
+tesla;51.519061;8.705141;Bad Wünnenberg;Bad Wünnenberg;2;250;DE
+tesla;39.400457;-0.491602;Torrent Northbound;km. 515 Área de Servicio GALP, Autovía del, 46900 Torrent;2;150;ES
+tesla;50.928328;1.811840;Eurotunnel Flexiplus Lounge;Calais;2;125;FR
+tesla;44.420824;7.551224;Cueno;Via Guido Martino 8, 12100 Cuneo;2;150;IT
+tesla;65.259394;-14.406497;Egilsstaðir;Kaupvangur 9, 700 Egilsstaðir;2;150;IS
+tesla;42.910038;-8.493397;Santiago de Compostela;s/n Rua Veiga Grande 65, 15884 Santiago de Compostela;2;150;ES
+tesla;59.211670;10.941180;Fredrikstad;Fredrikstad;2;150;NO
+tesla;47.727122;13.060633;Hallein;Hallein;2;250;AT
+tesla;53.620549;9.910426;Hamburg-Eidelstedt;Eidelstedt;2;250;DE
+tesla;51.978419;4.618934;Nieuwerkerk;Nieuwerkerk aan den IJssel;2;250;NL
+tesla;51.949038;13.787871;Bersteland;Lubin;1;250;DE
+tesla;47.105268;9.740729;près de Nüziders;près de Nüziders;1;250;AT
+tesla;50.037735;11.489651;Eckersdorf;Eckersdorf;1;250;DE
+tesla;52.411690;-1.779515;Solihull;Solihull;0;250;GB
+tesla;42.374920;-6.239716;près d’Astorga;près d’Astorga;0;250;ES
+tesla;47.889511;13.200205;Henndorf am Wallersee;Henndorf am Wallersee;0;250;AT
+tesla;40.750969;30.699312;Hendek;Hendek;0;250;TR
+tesla;40.869487;29.395608;près de Gebze;près de Gebze;0;250;TR
+tesla;40.262198;28.923907;Nilüfer;Nilüfer;0;250;TR
+tesla;37.753236;32.182238;près de Konya;près de Konya;0;250;TR
+tesla;53.093302;9.123141;Ottersberg;Ottersberg;0;250;DE
+tesla;45.870695;1.268417;Limoges;Rue Pierre Michaux, Couzeix;0;250;FR
+tesla;49.943036;7.775378;près de Bingen am Rhein;près de Bingen am Rhein;0;250;DE
+tesla;51.475797;6.841808;Oberhausen;Oberhausen;0;250;DE
+tesla;45.517966;6.002269;La Ravoire;La Ravoire;0;250;FR
+tesla;45.202438;7.896496;Chivasso;Chivasso;2;250;IT
+tesla;53.461771;-2.285865;Manchester;Old Trafford;0;250;GB
+tesla;59.200877;17.663143;Södertälje;Södertälje;0;250;SE
+tesla;47.043393;21.897170;Oradea;Oradea;0;250;RO
+tesla;50.056633;8.343006;Wiesbaden;Nordenstadt;0;250;DE
+tesla;51.531329;7.209725;Herne;Herne;7;250;DE
+tesla;50.223252;5.329817;Marche-en-Famenne;Marche-en-Famenne;2;250;BE
+tesla;47.376974;18.936407;Érd;Érd;0;500;HU
+tesla;52.433695;9.864038;Misburg-Nord;Misburg-Nord;0;250;DE
+tesla;52.131665;-8.645022;Mallow;Ballydaheen, Mallow;0;250;IE
+tesla;42.271685;12.528278;près de Rignano Flaminio;près de Rignano Flaminio;0;250;IT
+tesla;40.868918;35.496614;Merzifon;Merzifon;0;250;TR
+tesla;59.608656;16.453743;Västerås;Västerås;0;250;SE
+tesla;61.033777;13.338399;Transtrand;Kläppentorget 12, 78068 Transtrand;0;250;SE
+leclerc;50.283103;2.739418;E.Leclerc;;4;150
+leclerc;45.594235;5.268044;E.Leclerc;;4;240
+leclerc;49.632589;-1.592749;Leclerc - La Borne;;4;180
+leclerc;50.281339;2.781041;E.Leclerc;;4;150
+hotel;47.678225;-0.971820;Le Manoir de la Vieille Douve;Segré-en-Anjou bleu;1;0;autre;;https://www.lemanoirdelavieilledouve.com/
+hotel;48.185489;6.445179;Aire de camping-car du Port d'Épinal;;4;0;camping;;
+hotel;48.176890;6.448314;ibis;Épinal;3;0;hotel;+33 329642828;http://www.accorhotels.com/fr/hotel-0890-ibis-epinal-centre-ville/
+hotel;47.948186;6.789739;Hôtel Restaurant L'Angélus;;1;0;hotel;+33 3 29 24 68 48;https://www.angelus88.fr/
+hotel;48.048025;6.936732;Auberge des Hauts Viaux;;1;0;hotel;+33 3 29 25 45 05;https://www.hautsviaux.fr/
+hotel;43.941935;4.806246;Hôtel Ibis Avignon Centre Gare;;1;0;hotel;+33 4 90 85 38 38;http://www.ibishotel.com/
+hotel;45.890032;6.699712;La Ferme de Cupelin;;2;0;hotel;;
+hotel;50.924703;1.803593;Interhotel;;4;0;hotel;;
+hotel;49.389943;1.059765;Novotel;Saint-Étienne-du-Rouvray;12;50;hotel;+33 2 32 91 76 76;https://www.accorhotels.com/
+hotel;42.709849;3.035968;Camping Le Brasilia;Canet-en-Roussillon;2;0;camping;+33 4 68 80 23 82;http://brasilia.fr
+hotel;47.100286;6.160745;Domaine La Roche d'Ully;;0;0;camping;+33 3 81 57 17 79;http://www.camping-ornans.com/index.php?langue=fr&page=5&camping=roche-ully
+hotel;46.883955;6.457439;Le Tillau;;2;14;hotel;+33 3 81 69 46 72;https://letillau.com/
+hotel;46.185263;6.698834;La Perle des Alpes;Morzine;2;22;autre;;
+hotel;46.179663;6.702315;Champs Fleuris;;1;14;hotel;+33 4 50 79 14 44;http://www.hotel-champs-fleuris.com/fr/
+hotel;46.175388;6.707309;La Chaumière;Morzine;0;11;hotel;+33 4 50 75 76 95;https://www.hotelchaumiere.com/
+hotel;42.486791;3.126523;Hôtel des Elmes;;3;0;hotel;+33 4 68 88 03 12;https://www.hotel-des-elmes.com/
+hotel;46.940063;5.877952;Grand Hôtel des Bains;;0;0;hotel;;
+hotel;46.804682;5.620647;Domaine du Revermont;Passenans;0;0;hotel;+33 3 84 44 61 02;https://www.domaine-du-revermont.fr/
+hotel;46.393440;5.967962;Hôtel;;1;0;hotel;;
+hotel;46.334224;5.899595;Le Pré Fillet;;0;0;hotel;;
+hotel;46.521932;5.609920;Le Vouglans;;0;0;hotel;+33 3 84 25 54 80;https://www.hotel-le-vouglans.fr
+hotel;49.249064;4.026586;Hyatt Centric Reims;Reims;0;0;hotel;+33 3 26 84 49 49;https://www.hyatt.com/hyatt-centric/reict-hyatt-centric-reims
+hotel;49.254685;4.026287;Best Western Hôtel de la Paix;;0;0;hotel;+33 3 26 40 04 08;https://www.bestwestern-lapaix-reims.com/
+hotel;49.285897;4.030402;Première Classe;Reims;0;0;hotel;;
+hotel;45.045427;6.303927;Le Castillan;;0;0;hotel;+33 476 799 004;https://www.le-castillan.com
+hotel;48.069765;6.873482;Le Grand Hôtel & Spa;Gérardmer;0;0;hotel;+33 3 29 63 06 31;https://www.grandhotel-gerardmer.com/
+hotel;43.704787;5.206213;Le Moulin de Vernègues;Mallemort;0;0;hotel;+33 4 90 59 12 00;https://www.moulindevernegues.com/en/
+hotel;45.209106;3.996327;CosyCamp;;0;0;camping;+33471039112;https://www.cosycamp.com/
+hotel;43.696348;-0.378451;Chez Léonie;Eugénie-les-Bains;3;0;hotel;+33558511919;https://www.chez-leonie.fr/
+hotel;43.699505;-0.380310;Le Clos Nicolas;Eugénie-les-Bains;2;0;hotel;+33 5 58 51 90 90;https://www.hotel-clos-nicolas.fr
+hotel;46.221771;6.311877;Hôtel B&B;Saint-Cergues;0;0;hotel;+33 2 98 33 75 29;https://www.hotel-bb.com/fr/hotel/annemasse-saint-cergues
+hotel;46.658432;6.074021;L'Auberge de la Rivière;;0;0;hotel;+33 3 84 51 90 59;https://hotel-restaurant-jura.fr/
+hotel;48.782533;2.224412;B&B HOME Vélizy;Vélizy-Villacoublay;2;0;hotel;0 892 23 32 74;https://www.hotel-bb.com/fr/hotel/velizy-est
+hotel;43.240703;0.075433;Nex Hotel;;2;0;hotel;+33 5 62 36 03 60;https://www.lenexhotel.com/
+hotel;47.900210;1.922804;Orléans Youth Hostel;Orléans;2;0;autre;+33 2 38 53 60 06;http://www.aubergedejeunesseorleans.fr/
+hotel;46.150641;6.321557;Campanile;Findrol;0;0;hotel;+33 4 58 02 02 65;https://findrol-savoie-leman.campanile.com/fr-fr/
+hotel;49.022094;2.599976;The Jangle;Le Mesnil-Amelot;2;0;hotel;+33 1 60 03 63 00;https://www.janglehotel.com/
+hotel;43.203933;6.651899;Les Tournels;;2;0;camping;+334 94 55 90 90;https://www.tournels.com/
+hotel;45.457795;4.760010;Le Beau Rivage;;2;0;hotel;;
+hotel;45.284949;6.885639;Saint Charles Hôtel & Spa Val Cenis;;3;0;hotel;+33 4 26 30 36 96;https://hotel-saintcharles.com/
+hotel;47.878676;7.190519;Les Violettes;;0;0;hotel;+33389769119;https://www.les-violettes.com/
+hotel;43.681247;-1.093843;Domaine de l'Esperon;Dax;2;0;hotel;+33 5 58 89 81 43;
+hotel;43.225118;3.245494;Blue Bayou;;2;0;camping;+33 4 67 37 41 97;
+hotel;47.048801;2.345499;Hôtel Ibis Styles Bourges;;4;0;hotel;;
+hotel;47.172913;4.987945;L’Orée des Vignes;;2;0;hotel;+33 3 80 62 49 77;https://www.oreedesvignes.com/
+hotel;47.172899;4.988005;L’Orée des Vignes;;2;0;hotel;+33 3 80 62 49 77;https://www.oreedesvignes.com/
+hotel;46.672486;5.557875;Hôtel du Parc;;0;0;hotel;+33 3 84 86 10 39;https://www.hotel-parc.fr/
+hotel;49.188834;-0.300222;Hôtel Libera;;1;7;hotel;+33 231727878;http://www.libera-hotel.fr/
+hotel;49.188882;-0.300364;Hôtel Libera;;1;7;hotel;+33 231727878;http://www.libera-hotel.fr/
+hotel;46.757906;0.569040;Le Pigeonnier du Perron;;0;0;hotel;+33 5 49 19 76 08;https://www.lepigeonnierduperron.com
+hotel;47.421577;-1.638842;L'Abreuvoir;héric;3;22;hotel;;https://hotel-abreuvoir.fr/
+hotel;46.183218;6.699499;Les Bruyères;Morzine;2;22;hotel;+33 4 50 79 15 76;https://www.lesbruyeres-hotel.com/
+hotel;45.478180;4.516228;SEMOB HOTEL DIEU ST CHAMOND;;2;25;hotel;;
+hotel;43.731555;3.322840;Logis Hôtel de la Paix;Lodève;1;22;hotel;+33 467440746;https://hotel-dela-paix.com
+hotel;46.666761;0.365345;Station Cosmos;Chasseneuil-du-Poitou;0;0;hotel;+33 5 49 49 53 20;https://www.futuroscope.com/fr/hebergements/hotel-station-cosmos-au-futuroscope
+hotel;46.658812;0.364767;Alteora Futuroscope - The Originals City;;2;0;hotel;+33 5 49 49 09 10;https://hotel-alteora-site-du-futuroscope.com/
+hotel;46.658750;0.364736;Alteora Futuroscope - The Originals City;;2;0;hotel;+33 5 49 49 09 10;https://hotel-alteora-site-du-futuroscope.com/
+hotel;46.658690;0.364696;Alteora Futuroscope - The Originals City;;2;0;hotel;+33 5 49 49 09 10;https://hotel-alteora-site-du-futuroscope.com/
+hotel;43.187295;5.622888;Hôtel le Rose Thé;La Ciotat;1;7;hotel;+33 4 42 83 09 23;https://www.hotel-rosethe.com/fr
+hotel;43.950118;4.808140;Hôtel la Mirande;;1;0;hotel;+33 4 90 14 20 20;https://www.la-mirande.fr/
+hotel;48.905739;2.456939;Ibis Styles;;4;0;hotel;+33 1 48 96 07 30;https://all.accor.com/hotel/B5Z7/index.fr.shtml
+hotel;48.678854;2.198597;hotelF1;;5;50;hotel;08 91 70 52 71;https://all.accor.com/hotel/2259/index.fr.shtml
+hotel;43.567489;3.835689;Campanile;Saint-Jean-de-Védas;4;22;hotel;+33 4 67 47 99 77;https://montpellier-ouest-saint-jean-de-vedas.campanile.com
+hotel;48.935271;2.241624;Hôtel Campanile Argenteuil;;4;22;hotel;;
+hotel;48.348844;6.320585;Le Relais de Vincey;Vincey;1;11;hotel;+33 329674011;http://www.relaisdevincey.fr/
+hotel;48.348813;6.320562;Le Relais de Vincey;Vincey;1;22;hotel;+33 329674011;http://www.relaisdevincey.fr/
+hotel;48.348779;6.320535;Le Relais de Vincey;Vincey;1;22;hotel;+33 329674011;http://www.relaisdevincey.fr/
+hotel;48.655063;7.831754;Au Petit Pont;;0;0;hotel;;
+hotel;47.507936;6.799068;Hôtel de la Balance;;1;7;hotel;+333 81 96 77 41;https://www.hotellabalance.fr/
+hotel;46.602792;-1.652498;Brit Hôtel Vendée Mer;La Chapelle-Achard;2;50;hotel;+33 2 51 98 85 85;https://hotel-sables-olonne.brithotel.fr
+hotel;50.679541;3.110512;Mercure Lille Marcq Baroeul;Marcq-en-Barœul;12;50;hotel;+33 3 28 33 12 12;https://all.accor.com/ssr/app/mercure/rates/1099/index.en.shtml?destination=59700-marcq-en-bar-ul-france
+hotel;43.586764;3.891110;Hôtel Campanile Montpellier Sud;Montpellier;4;22;hotel;+33467341400;https://montpellier-sud.campanile.com/
+hotel;50.432559;3.440583;Sure Hotel;;2;0;hotel;+33 3 27 40 44 01;https://www.bestwestern.fr/fr/hotel-Saint-Amand-Les-Eaux-Sure-Hotel-by-Best-Western-St-Amand-les-Eaux-93891
+hotel;46.901234;6.330740;Kyriad;;4;0;hotel;+33 3 63 56 80 15;https://www.kyriadpontarlier.com/
+hotel;46.901128;6.331157;Kyriad;;4;0;hotel;+33 3 63 56 80 15;https://www.kyriadpontarlier.com/
+hotel;48.166286;7.297919;Hôtel de la Couronne;;2;0;hotel;;https://www.hoteldelacouronne.com/
+hotel;41.751668;9.171916;Le Tourisme;;2;0;hotel;;https://hoteldutourisme.fr/
+hotel;46.398719;6.767789;Hotel Le Léman;;2;0;hotel;;
+hotel;45.903703;6.144019;L'impérial;;3;0;hotel;;
+hotel;46.775239;6.355085;Hôtel Étoile des Neiges;;2;0;hotel;+33 3 81 49 11 21;https://www.hoteletoiledesneiges.fr/
+hotel;48.649835;7.808732;Hôtel Le Moulin de la Wantzenau;;0;0;hotel;;
+hotel;48.757421;1.945353;The Originals City La Verrière;;4;0;hotel;+33 1 30 66 30 66;https://www.theoriginalshotels.com/hotels/la-verriere
+hotel;47.621586;-2.800180;Camping de Penboc'h;Arradon;0;0;camping;+33 2 97 44 71 29;https://www.camping-penboch.fr
+hotel;46.753571;4.489602;Kyriad Montchanin;Montchanin;6;22;hotel;+33 3 85 77 85 00;http://www.novotel.com/fr/hotel-0447-novotel-le-creusot-montchanin-en-bourgogne/index.shtml
+hotel;48.084146;7.366060;Logis Hôtel Beauséjour Colmar;Colmar;4;0;hotel;+33 3 89 20 66 66;https://www.beausejour.fr/
+hotel;47.046637;2.342086;Hôtel Première Classe;;4;0;hotel;;
+hotel;41.907907;8.660560;Hotel Stella di Mare;;2;0;hotel;;
+hotel;44.390373;4.283187;Villa Font Vive;Grospierres;1;7;autre;+33633837282;https://villafontvive.com/
+hotel;47.216177;5.943258;Campanile;;4;0;hotel;;
+hotel;48.977688;4.468835;Aux Armes de Champagne;;0;0;hotel;;https://www.armesdechampagne.com/fr
+hotel;48.649097;-1.347852;Hôtel Ibis Avranches Baie du Mont Saint-Michel;;2;0;hotel;+33 2 33 89 64 89;https://all.accor.com/hotel/0882/index.fr.shtml
+hotel;48.649093;-1.347909;Hôtel Ibis Avranches Baie du Mont Saint-Michel;;2;0;hotel;+33 2 33 89 64 89;https://all.accor.com/hotel/0882/index.fr.shtml
+hotel;48.649089;-1.347978;Hôtel Ibis Avranches Baie du Mont Saint-Michel;;2;0;hotel;+33 2 33 89 64 89;https://all.accor.com/hotel/0882/index.fr.shtml
+hotel;48.649480;-1.347610;hotelF1;;2;0;hotel;08 91 70 51 74;https://all.accor.com/hotel/2468/index.fr.shtml
+hotel;48.649483;-1.347537;hotelF1;;2;0;hotel;08 91 70 51 74;https://all.accor.com/hotel/2468/index.fr.shtml
+hotel;48.358481;-4.779677;Sainte-Barbe Hôtel & Spa;;0;0;hotel;;
+hotel;48.678795;5.881308;Hôtel de l'Europe;;4;0;hotel;;https://hotel-pas-cher.hotel-europe54.com/
+hotel;44.363549;2.570847;Campanile;;1;22;hotel;;http://www.campanile.com/fr/hotels/campanile-rodez
+hotel;44.363527;2.570865;Campanile;;1;22;hotel;;http://www.campanile.com/fr/hotels/campanile-rodez
+hotel;44.363507;2.570882;Campanile;;1;22;hotel;;http://www.campanile.com/fr/hotels/campanile-rodez
+hotel;44.363482;2.570895;Campanile;;1;22;hotel;;http://www.campanile.com/fr/hotels/campanile-rodez
+hotel;44.363456;2.570904;Campanile;;1;22;hotel;;http://www.campanile.com/fr/hotels/campanile-rodez
+hotel;45.704712;5.887058;The Originals City, Hôtel L'Iroko;;0;0;hotel;;
+hotel;44.460339;-1.130251;Camping La Rive;Biscarrosse;2;0;camping;+33 5 58 78 12 33;https://www.larive.fr/
+hotel;42.787381;0.020599;Hôtel-Restaurant La Brèche de Roland;Gèdre;1;0;hotel;+33 5 62 92 48 54;https://www.logishotels.com/fr/hotel/logis-hotel-la-breche-de-roland-1764
+hotel;47.873364;-4.118896;Villa Tri Men;;0;0;hotel;;
+hotel;44.247454;1.104932;Le Belvédère;Montagudet;2;7;hotel;;https://www.lebelvedere-lauzerte.com/
+hotel;44.247343;1.104902;Le Belvédère;Montagudet;2;22;hotel;;https://www.lebelvedere-lauzerte.com/
+hotel;46.155507;4.172341;Le Relais de l'Abbaye;;0;0;hotel;+33 4 77 60 00 88;https://www.relais-abbaye.fr/
+hotel;46.155552;4.172356;Le Relais de l'Abbaye;;0;0;hotel;+33 4 77 60 00 88;https://www.relais-abbaye.fr/
+hotel;48.906275;-0.207266;Hôtel Ibis;;2;7;hotel;+33 2 31 90 11 00;https://all.accor.com/hotel/1678/index.fr.shtml
+hotel;48.906289;-0.207200;Hôtel Ibis;;2;7;hotel;+33 2 31 90 11 00;https://all.accor.com/hotel/1678/index.fr.shtml
+hotel;48.906303;-0.207134;Hôtel Ibis;;2;7;hotel;+33 2 31 90 11 00;https://all.accor.com/hotel/1678/index.fr.shtml
+hotel;49.278204;-0.703875;Hôtel de Brunville;;2;22;hotel;+33 2 31 21 18 00;https://www.hotel-de-brunville.com
+hotel;49.325835;-0.390013;Camping Côte de Nacre;;2;22;camping;+33 2 31 97 14 45;https://www.sandaya.fr/nos-campings/cote-de-nacre
+hotel;47.228325;-1.624591;Mercure hôtel;;4;0;hotel;+33 2 72 01 00 00;https://all.accor.com/hotel/B262/index.fr.shtml
+hotel;51.007083;2.310767;Ibis Budget;Grande-Synthe;0;0;hotel;08 92 68 31 63;https://all.accor.com/hotel/2542/index.fr.shtml
+hotel;49.438670;1.109520;Brit Hotel Rouen Centre;Rouen;3;22;hotel;+33 1 69 07 41 42;https://hotel-rouen-normandie.brithotel.fr
+hotel;46.686955;5.563111;Le Grill;;4;0;hotel;+33 3 84 24 78 00;https://www.hotel-grill.com/
+hotel;46.889064;-1.032584;B&B Hotel;;2;22;hotel;;
+hotel;48.977766;4.356896;ENZO Hôtel;Saint-Martin-sur-le-Pré;6;0;hotel;+33352828943;https://www.enzo-hotels.com/
+hotel;46.217611;5.863942;Le Valserine;Chézery-Forens;1;0;camping;+33 4 50 56 20 88;https://www.camping-chezery.fr/
+hotel;44.105211;6.016724;L'Hippocampe;;4;22;camping;+33 4 92 33 50 00;https://www.l-hippocampe.com/
+hotel;48.846091;-0.883216;Hôtel Moderne;;2;0;hotel;+33 2 31 68 01 39;https://hotelmodernevirenormandie.fr
+hotel;44.667141;4.794362;Hôtel Première Classe Montelimar Les Tourrettes;Les Tourrettes;0;0;hotel;+33 4 75 90 01 27;https://montelimar-les-tourettes.premiereclasse.com/fr-fr/
+hotel;44.960844;4.889832;Antipodes;;4;11;hotel;;
+hotel;44.756642;4.756594;Ibis Loriol Le Pouzin;;6;0;hotel;+33 4 75 60 00 00;https://all.accor.com/hotel/7378/index.fr.shtml
+hotel;44.536255;6.491933;Logis Hotels;Baratier;2;0;hotel;+33 4 92 43 03 47;https://www.hotel-les-peupliers.com
+hotel;44.536286;6.491942;Logis Hotels;Baratier;2;0;hotel;+33 4 92 43 03 47;https://www.hotel-les-peupliers.com
+hotel;44.536263;6.491878;Logis Hotels;Baratier;2;0;hotel;+33 4 92 43 03 47;https://www.hotel-les-peupliers.com
+hotel;48.564445;0.725812;Country Lodge;Longny les Villages;2;0;camping;+33 7 65 57 46 41;https://www.country-lodge.com/
+hotel;45.896080;3.137609;Ibis Clermont-Ferrand Nord Riom;;16;11;hotel;+33 4 73 33 47 70;https://all.accor.com/hotel/7293/index.fr.shtml
+hotel;43.586257;3.896693;hotelF1;Lattes;4;25;hotel;08 91 70 53 25;https://all.accor.com/hotel/2319/index.fr.shtml
+hotel;49.248744;1.183014;Mercure Rouen Val de Reuil;Val-de-Reuil;0;4;hotel;+33 2 32 59 09 09;https://all.accor.com/hotel/1251/index.fr.shtml
+hotel;44.779687;-0.569188;Ibis Styles;;2;0;hotel;+33 5 56 87 82 86;https://all.accor.com/hotel/1996/index.fr.shtml
+hotel;48.933456;1.992664;Campanile;;4;22;hotel;+33 1 39 75 25 22;
+hotel;44.469054;4.743154;Domaine du Colombier;Malataverne;0;22;hotel;+33475908686;https://domaine-colombier.com/fr/
+hotel;47.444160;-0.538846;Hôtel Restaurant Henriette;;0;0;hotel;;
+hotel;45.664115;6.389971;Ibis Styles;;2;0;hotel;+33 4 86 80 29 70;https://all.accor.com/hotel/B808/index.fr.shtml
+hotel;45.664131;6.389885;Ibis Styles;;2;0;hotel;+33 4 86 80 29 70;https://all.accor.com/hotel/B808/index.fr.shtml
+hotel;44.444040;-1.255664;Grand Hôtel de la Plage;Biscarrosse;0;0;hotel;+33 5 58 82 74 00;https://www.legrandhoteldelaplage.fr/
+hotel;44.392717;-1.168709;Hype Hotel;;1;0;hotel;+33 5 58 07 36 35;
+hotel;44.502907;-1.081996;Camping le Langeot;Sanguinet;2;0;camping;+33 5 58 78 66 14;https://www.campinglelangeot.com/
+hotel;48.645471;1.818825;Hôtel Mercure Relays du Château;Rambouillet;2;0;hotel;+33 1 34 57 30 00;https://lerelaysduchateau.com/
+hotel;43.392053;6.348027;Best Western Terre de Provence;;0;6;hotel;+33494607487;https://www.terre-de-provence.fr
+hotel;46.585566;1.518837;Hôtel Manoir de Boisvillers;;2;0;hotel;+33 2 54 24 13 88;https://www.manoirdeboisvillers.com/
+hotel;48.493448;-2.722937;La Pomme d'Or;;0;6;hotel;;
+hotel;48.493555;-2.722830;La Pomme d'Or;;0;6;hotel;;
+hotel;48.493540;-2.722799;La Pomme d'Or;;0;6;hotel;;
+hotel;48.493525;-2.722770;La Pomme d'Or;;0;6;hotel;;
+hotel;47.766695;2.372719;Hôtel Burgevin;Sully-sur-Loire;1;0;hotel;+33 2 38 38 13 12;https://www.hotelburgevin.fr/
+hotel;43.880444;4.589345;Camping BelleRive;Montfrin;0;0;camping;;https://www.campingbellerive.fr/
+hotel;45.935350;6.108023;Kyriad Annecy Nord Épagny;Metz-Tessy;1;22;hotel;+33 4 50 27 26 56;https://annecy-nord-epagny.kyriad.com
+hotel;45.935340;6.108049;Kyriad Annecy Nord Épagny;Metz-Tessy;1;22;hotel;+33 4 50 27 26 56;https://annecy-nord-epagny.kyriad.com
+hotel;48.854480;2.813744;Staycity Aparthotels Disneyland Paris;;2;0;hotel;;
+hotel;48.854489;2.813814;Staycity Aparthotels Disneyland Paris;;2;0;hotel;;
+hotel;48.854471;2.813664;Staycity Aparthotels Disneyland Paris;;2;0;hotel;;
+hotel;46.577886;1.547445;Éco-Gîte 1001NuitsEnBerry;;0;0;autre;;https://1001nuitsenberry.wixsite.com/1001nuitsenberry
+hotel;47.433299;1.437486;Ibis Styles Contres Cheverny;Le Controis-en-Sologne;5;0;hotel;+33246710221;https://all.accor.com/hotel/B8E1/index.fr.shtml
+hotel;49.766368;1.745716;Camping Municipal Le Grand Mail;;2;22;camping;+33 2 35 93 40 50;http://mairieaumale.free.fr/tourisme/hebergements.htm
+hotel;48.491534;-2.720247;B&B Hôtels;;12;0;hotel;;
+hotel;48.864796;2.350116;Tiquetonne Hôtel;;0;0;hotel;;
+hotel;49.003868;2.520836;Mercure Paris Roissy Charles de Gaulle Hotel;Roissy-en-France;16;22;hotel;+33 1 34 29 40 00;https://all.accor.com/hotel/1245/index.fr.shtml
+hotel;48.401803;-4.484283;Hôtel Center;;0;0;hotel;;https://www.hotelcenter.com/
+hotel;43.297897;5.536788;Youcamp Village - Marseille Provence;AUBAGNE;0;0;camping;;
+hotel;43.035381;0.566107;La Résidence;;1;0;hotel;;https://www.la-residence.co/
+hotel;49.051587;-1.460235;Inter-Hôtel Cositel;;2;22;hotel;;https://www.cositel.fr/
+hotel;49.051654;-1.460080;Inter-Hôtel Cositel;;4;22;hotel;;https://www.cositel.fr/
+hotel;48.448081;0.115844;Campanile;;4;22;hotel;;
+hotel;48.451310;0.099238;B&B Hôtel;Valframbert;12;22;hotel;;
+hotel;43.637413;1.375081;Première Classe;;4;22;hotel;;
+hotel;45.899218;6.828739;Bigsky;;4;0;hotel;;https://www.bigsky-hotel.com/
+hotel;45.148617;6.416700;Les Deux Greniers;;2;0;autre;;https://www.gites-de-france-savoie.com/Hebergements/gite/les-deux-greniers-73G306285.html
+hotel;50.515925;1.578626;Le Touquet-Paris-Plage - Hôtel Ibis;;10;50;hotel;;
+hotel;48.835860;2.548921;B&B Hôtel;;12;0;hotel;;

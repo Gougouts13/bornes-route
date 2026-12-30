@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Bornes Route</title>
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="MarkerCluster.css">
+<link rel="stylesheet" href="appli.css">
+</head>
+<body>
+<header>
+  <form id="recherche" autocomplete="off">
+    <div class="champ"><i class="pt dep"></i><input id="depart" placeholder="Départ" enterkeyhint="next" aria-label="Départ"><button type="button" id="ici" aria-label="Partir de ma position">⌖</button></div>
+    <div class="champ"><i class="pt arr"></i><input id="arrivee" placeholder="Arrivée" enterkeyhint="search" aria-label="Arrivée"><button type="button" id="inverser" aria-label="Inverser départ et arrivée">⇅</button></div>
+    <div class="ligne"><button id="calculer" type="submit">Voir les bornes du trajet</button></div>
+  </form>
+  <ul id="propositions" hidden></ul>
+  <div id="resume" hidden></div>
+  <button id="version" hidden></button>
+  <div id="rubriques" role="tablist">
+    <button data-r="route" role="tab">Recharge rapide</button>
+    <button data-r="nuit" role="tab">Hôtels et campings</button>
+  </div>
+  <div id="filtres">
+    <button data-b="tesla" aria-pressed="true"><i></i>Tesla</button>
+    <button data-b="leclerc" aria-pressed="true"><i></i>Leclerc</button>
+    <button data-b="lidl" aria-pressed="true"><i></i>Lidl</button>
+    <button data-b="hotel" aria-pressed="true"><i></i>Hôtels</button>
+    <button data-b="camping" aria-pressed="true"><i></i>Campings</button>
+    <button data-b="autre" aria-pressed="true"><i></i>Autres</button>
+    <button id="reglages" aria-label="Réglages">⚙</button>
+  </div>
+</header>
+<main><div id="carte"></div><button id="moi" aria-label="Centrer sur ma position">⌖</button><div id="message" role="status" hidden></div></main>
+<section id="liste" hidden></section>
+<div id="voile" hidden></div>
+<section id="fiche" role="dialog" aria-modal="true" hidden></section>
+<script src="leaflet.js"></script>
+<script src="leaflet.markercluster.js"></script>
+<script src="calculs.js"></script>
+<script src="appli.js"></script>
+</body>
+</html>
