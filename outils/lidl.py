@@ -103,7 +103,7 @@ for s in S:
     iso = pays(s['p'])
     if len(iso) != 2: ecart['pays inconnu'] += 1; continue
     if iso == 'FR' and s['op'].startswith('Non déclaré'): ecart['FR anonyme : la base nationale suffit'] += 1; continue
-    if iso == 'RU': print('RU', s); continue
+    if iso == 'RU': iso = 'EE'                             # Narva, sur la frontière : Lidl n'est pas présent en Russie
     v = s['v'] or ville(s['p'])
     k = {w: n for w, n in s['k'].items()}
     if len(k) > 1 and not k.get(0): k.pop(0, None)

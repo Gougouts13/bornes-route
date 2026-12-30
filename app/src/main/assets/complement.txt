@@ -4595,6 +4595,8 @@ lidl;59.442550;24.883844;Lidl Kose;Kose;2;22:1/50:1;EE;Lidl Eesti OÜ;1;OSM
 lidl;59.420882;24.696105;Lidl Tallinn;Tallinn;2;43:1/50:1;EE;Lidl;1;OSM
 lidl;59.440970;24.852224;Lidl Kose;Kose;2;43:1/50:1;EE;Lidl Eesti OÜ;1;OSM
 lidl;59.410690;24.677020;Lidl Tallinn;Tallinn;2;22:1/50:1;EE;Lidl;1;OSM
+lidl;59.388711;28.175297;Lidl Narva;Narva;2;22:1/50:1;EE;Lidl Eesti OÜ;1;OSM
+lidl;59.377862;28.190573;Lidl Narva;Narva;2;22:1/50:1;EE;Lidl Eesti OÜ;1;OSM
 lidl;54.326996;18.745705;Lidl Gdansk;Gdansk;3;0:3;PL;Lidl;1;OSM
 lidl;60.170824;24.776256;Lidl Niittykumpu latauspiste;Koukkuniemi;2;22:1/50:1;FI;Lidl;1;OSM
 lidl;60.221578;24.670457;Lidl Bemböle;Espoo;2;22:1/50:1;FI;Lidl;1;OSM
