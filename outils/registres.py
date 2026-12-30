@@ -1,5 +1,5 @@
 """Réduit les registres officiels à leurs lignes Lidl : registres.py <dossier>"""
-import json, os, sys
+import csv, io, json, os, sys
 base = sys.argv[1]
 def reduire(entree, sortie, f):
     if not os.path.exists(f'{base}/{entree}'): return
@@ -8,7 +8,10 @@ def reduire(entree, sortie, f):
 def allemagne(b):
     try: t = b.decode('utf-8-sig')
     except UnicodeDecodeError: t = b.decode('cp1252')
-    l = t.split('\n'); i = next(i for i, x in enumerate(l) if x.count(';') > 10 and 'reite' in x)
-    return '\n'.join([l[i]] + [x for x in l[i+1:] if 'lidl' in x.lower()])
+    t = t[t.index('Ladeeinrichtungs-ID;'):]
+    r = csv.reader(io.StringIO(t, newline=''), delimiter=';'); s = io.StringIO(); w = csv.writer(s, delimiter=';', lineterminator='\n'); w.writerow(next(r))
+    for x in r:                                            # certaines clés publiques contiennent un retour à la ligne
+        if 'lidl' in ' '.join(x).lower(): w.writerow([c.replace('\n', ' ') for c in x])
+    return s.getvalue()
 reduire('allemagne.csv', 'allemagne_lidl.csv', allemagne)
 reduire('paysbas.json', 'paysbas_lidl.json', lambda b: json.dumps([x for x in json.loads(b) if 'lidl' in json.dumps(x).lower()], ensure_ascii=False))

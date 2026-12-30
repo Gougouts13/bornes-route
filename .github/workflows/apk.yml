@@ -7,7 +7,6 @@ on:
 concurrency: {group: "apk-${{ github.ref }}", cancel-in-progress: true}
 permissions:
   contents: write
-  actions: read
 env:
   DEPOT: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
 jobs:
@@ -17,8 +16,7 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: {name: sources, path: base, run-id: 52849223063, github-token: '${{ github.token }}'}
+      - run: python3 outils/telecharger.py base && python3 outils/registres.py base
       - run: |
           cd base && git init -q -b sources-lidl && git add . && git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -qm "Sources Lidl"
           git push -qf "$DEPOT" sources-lidl

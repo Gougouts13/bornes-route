@@ -2,7 +2,7 @@
 
 Application Android (8 ou plus) qui montre les bornes de recharge le long d'un trajet :
 
-- **Recharge rapide** : Superchargeurs Tesla en Europe, bornes Leclerc et Lidl de 100 à 175 kW en France ;
+- **Recharge rapide** : Superchargeurs Tesla et bornes Lidl (toutes puissances) en Europe ; « Autres » : toutes les autres enseignes de 100 à 175 kW en France, Leclerc compris ;
 - **Hôtels et campings** : hébergements en France avec une borne pour la nuit ;
 - étapes, détour en minutes, plus long tronçon sans borne ;
 - ouverture dans Google Maps, envoi de la destination à une Tesla par l'appli Tesla ;
@@ -21,7 +21,8 @@ Refaire la liste des bornes depuis le fichier CSV de la base nationale : `gradle
 ## Données et services
 
 - [Base nationale des IRVE](https://www.data.gouv.fr/datasets/5448d3e0c751df01f85d0572), data.gouv.fr, Licence Ouverte 2.0
-- © les contributeurs d'[OpenStreetMap](https://www.openstreetmap.org/copyright), licence ODbL : Superchargeurs hors de France, hébergements, carte hors de France. Les fichiers `bornes.json`, `complement.txt` et `hebergements.txt`, qui en sont tirés, sont sous ODbL.
+- © les contributeurs d'[OpenStreetMap](https://www.openstreetmap.org/copyright), licence ODbL : Superchargeurs et Lidl hors de France, hébergements, carte hors de France. Les fichiers `bornes.json`, `complement.txt` et `hebergements.txt`, qui en sont tirés, sont sous ODbL.
+- Bornes Lidl : [registre de la Bundesnetzagentur](https://www.bundesnetzagentur.de) (Allemagne, CC BY 4.0) et [NDW](https://opendata.ndw.nu) (Pays-Bas)
 - [IGN Géoplateforme](https://geoservices.ign.fr) : carte, adresses et trajets en France
 - [Photon](https://photon.komoot.io) et [OSRM](https://project-osrm.org) : adresses et trajets hors de France
 - [GeoNames](https://www.geonames.org), CC BY 4.0 : noms de villes
