@@ -171,15 +171,12 @@ function reglages() {
     <label>Lidl : à partir de<select id="lidlMin"><option value="0">Toutes</option><option value="50">50 kW</option><option value="100">100 kW</option></select></label>
     <p class="gris">« Autres » regroupe toutes les enseignes de 100 à 175 kW, Leclerc compris. Un « ? » sur la carte : puissance non déclarée. Les Superchargeurs Tesla (souvent 250 kW) restent tous affichés tant que le bouton Tesla est actif.</p>
     <p class="note">Avec ce réglage : ${nb.tesla} sites Tesla en Europe, dont ${donnees.sites.filter(s => s.b === 'tesla' && !s.y).length} en France.<br>${nb.lidl} sites Lidl en Europe, dont ${donnees.sites.filter(s => s.b === 'lidl' && !s.y && retenus(s)).length} en France.<br>${nb.autres} autres sites en France.<br>Et ${nb.hotel} hôtels, campings et autres hébergements.<br>Liste du ${donnees.date.split('-').reverse().join('/')}.</p>
-    <div class="actions"><button class="principal" id="maj">Mettre les bornes à jour</button><button class="second" id="majAppli">Mettre l'appli à jour</button><button class="second" id="fermer">Fermer</button></div>
-    <p class="gris">Bornes Route ${html(Android.version())}</p>
-    <p class="gris">Bornes : base nationale IRVE (data.gouv.fr) et © OpenStreetMap. Carte, adresses et trajets : IGN en France ; OpenStreetMap, Photon et OSRM ailleurs. Lidl : aussi les registres officiels allemand et néerlandais. Autres et hébergements : France uniquement. Vérifiez l'état d'une borne dans l'appli de l'enseigne avant de compter dessus.</p>`);
+    <div class="actions"><button class="principal" id="maj">Mettre les bornes à jour</button><button class="second" id="fermer">Fermer</button></div>`);
   $('max').value = String(etat.max);
   $('max').onchange = e => { etat.max = +e.target.value; garder(); dessiner(); reglages(); };
   $('lidlMin').value = String(etat.lidlMin);
   $('lidlMin').onchange = e => { etat.lidlMin = +e.target.value; garder(); dessiner(); reglages(); };
   $('fermer').onclick = fermerFiche;
-  $('majAppli').onclick = () => { demande = true; $('majAppli').disabled = true; $('majAppli').textContent = 'Recherche…'; Android.chercherVersion(); };
   $('maj').onclick = () => { $('maj').disabled = true; $('maj').textContent = 'Téléchargement…'; Android.mettreAJour(); };
 }
 $('reglages').onclick = reglages;
@@ -196,24 +193,37 @@ let version = null;
 const jour = () => new Date().toDateString();
 window.versionTrouvee = (nom, notes) => {
   version = { nom, notes }; etat.verifie = jour(); garder();
-  $('version').textContent = `${nom} est disponible : installer`; $('version').hidden = false;
+  $('version').textContent = `${nom} est disponible : installer`; $('version').hidden = false; $('apropos').classList.add('neuf');
   carte.invalidateSize();
   if (demande) { demande = false; proposerVersion(); }
 };
 window.versionAbsente = erreur => {
   if (!erreur) { etat.verifie = jour(); garder(); }
   if (!demande) return;
-  demande = false; fermerFiche();
-  dire(erreur ? `Recherche impossible : ${erreur}.` : `Vous avez la dernière version (${Android.version()}).`);
+  demande = false;
+  const t = erreur ? `Recherche impossible : ${erreur}.` : `Vous avez la dernière version (${Android.version()}).`;
+  if ($('etatMaj')) { $('etatMaj').textContent = t; $('majAppli').disabled = false; $('majAppli').textContent = 'Mettre le logiciel à jour'; } else dire(t);
 };
 function proposerVersion() {
   ouvrirFiche(`<h2>${html(version.nom)}</h2><p style="white-space:pre-line">${html(version.notes)}</p>
-    <p class="gris">Vos réglages et votre trajet sont conservés. Android demande une confirmation ; la première fois, il faut aussi autoriser Bornes Route à installer des applications.</p>
+    <p class="gris">Vos réglages et votre trajet sont conservés. Android demande une confirmation ; la première fois, il faut aussi autoriser RV Bornes à installer des applications.</p>
     <div class="actions"><button class="principal" id="installer">Installer</button><button class="second" id="fermer">Plus tard</button></div>`);
   $('fermer').onclick = fermerFiche;
   $('installer').onclick = () => { $('installer').disabled = true; $('installer').textContent = 'Téléchargement…'; Android.installerVersion(); };
 }
 $('version').onclick = proposerVersion;
+$('apropos').onclick = () => {
+  ouvrirFiche(`<div class="apropos"><h2>RV Bornes</h2><p>Version ${html(Android.version())}</p><p class="auteur">Fait par Herve.g</p>
+    <div class="actions"><button class="principal" id="majAppli">${version ? 'Installer ' + html(version.nom) : 'Mettre le logiciel à jour'}</button></div>
+    <p class="gris" id="etatMaj" role="status">${version ? 'Une nouvelle version est disponible.' : 'Recherche la dernière version publiée et l\'installe.'}</p></div>
+    <p class="gris">Bornes : base nationale IRVE (data.gouv.fr) et © OpenStreetMap. Carte, adresses et trajets : IGN en France ; OpenStreetMap, Photon et OSRM ailleurs. Lidl : aussi les registres officiels allemand et néerlandais. Autres et hébergements : France uniquement. Vérifiez l'état d'une borne dans l'appli de l'enseigne avant de compter dessus.</p>
+    <div class="actions"><button class="second" id="fermer">Fermer</button></div>`);
+  $('fermer').onclick = fermerFiche;
+  $('majAppli').onclick = () => {
+    if (version) return proposerVersion();
+    demande = true; $('majAppli').disabled = true; $('majAppli').textContent = 'Recherche…'; Android.chercherVersion();
+  };
+};
 window.versionProgres = p => { if ($('installer')) $('installer').textContent = `Téléchargement ${p} %`; };
 window.versionPrete = () => { if ($('installer')) { $('installer').disabled = false; $('installer').textContent = 'Installer'; } };
 window.versionEchec = e => { fermerFiche(); dire(`Mise à jour impossible : ${e}.`, 9000); };
@@ -383,10 +393,10 @@ function dire(t, ms = 6000) { $('message').textContent = t; $('message').hidden 
 function taire() { clearTimeout(fin); $('message').hidden = true; }
 $('message').onclick = taire;
 function montrerRubrique() {
-  document.querySelectorAll('#rubriques button').forEach(b => b.setAttribute('aria-selected', b.dataset.r === etat.rubrique));
+  document.querySelectorAll('#rubriques [data-r]').forEach(b => b.setAttribute('aria-selected', b.dataset.r === etat.rubrique));
   document.querySelectorAll('#filtres [data-b]').forEach(b => { b.hidden = (b.dataset.b in etat.types) !== nuit(); });
 }
-document.querySelectorAll('#rubriques button').forEach(b => { b.onclick = () => { etat.rubrique = b.dataset.r; garder(); montrerRubrique(); dessiner(); $('liste').scrollTop = 0; }; });
+document.querySelectorAll('#rubriques [data-r]').forEach(b => { b.onclick = () => { etat.rubrique = b.dataset.r; garder(); montrerRubrique(); dessiner(); $('liste').scrollTop = 0; }; });
 montrerRubrique();
 document.querySelectorAll('#filtres [data-b]').forEach(b => {
   const choix = b.dataset.b in etat.types ? etat.types : etat.marques;

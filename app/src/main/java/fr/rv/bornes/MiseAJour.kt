@@ -19,7 +19,7 @@ object MiseAJour {
     private fun ouvrir(url: String) = (URL(url).openConnection() as HttpURLConnection).apply {
         connectTimeout = 15000
         readTimeout = 60000
-        setRequestProperty("User-Agent", "BornesRoute")
+        setRequestProperty("User-Agent", "RVBornes")
     }
 
     /** Dernière version publiée, ou null s'il n'y en a aucune. L'étiquette « v5 » porte le versionCode. */

@@ -9,7 +9,7 @@
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="Bornes Route"
+        android:label="RV Bornes"
         android:theme="@style/Theme.Bornes">
         <activity
             android:name=".MainActivity"

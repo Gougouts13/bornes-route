@@ -1,4 +1,4 @@
-# Bornes Route
+# RV Bornes
 
 Application Android (8 ou plus) qui montre les bornes de recharge le long d'un trajet :
 
@@ -7,11 +7,11 @@ Application Android (8 ou plus) qui montre les bornes de recharge le long d'un t
 - adresses de départ et d'arrivée gardées en mémoire sur le téléphone, effaçables une par une ou toutes ;
 - étapes, détour en minutes, plus long tronçon sans borne ;
 - ouverture dans Google Maps, envoi de la destination à une Tesla par l'appli Tesla ;
-- mise à jour depuis l'appli.
+- mise à jour depuis l'onglet « À propos » de l'appli.
 
 ## Installer
 
-Télécharger `BornesRoute.apk` depuis la [dernière version](https://github.com/Gougouts13/bornes-route/releases/latest), l'ouvrir sur le téléphone et accepter l'installation. Ensuite, les nouvelles versions sont proposées dans l'appli.
+Télécharger `RV_Bornes.apk` depuis la [dernière version](https://github.com/Gougouts13/bornes-route/releases/latest), l'ouvrir sur le téléphone et accepter l'installation. Ensuite, les nouvelles versions sont proposées dans l'appli.
 
 ## Compiler
 

@@ -31,8 +31,11 @@ header{position:relative;z-index:1100;padding:8px 12px;border-bottom:1px solid v
 #resume span{color:var(--gris);font-size:14px}
 #version{width:100%;margin-top:8px;border-radius:10px;background:#fff3cd;color:#5c4300;font-weight:600;padding:0 12px}
 #rubriques{display:flex;margin-top:8px;background:var(--fond);border-radius:10px;padding:3px}
-#rubriques button{flex:1;border-radius:8px;color:var(--gris);min-height:42px;padding:0 4px}
+#rubriques button{flex:auto;font-size:15px;white-space:nowrap;border-radius:8px;color:var(--gris);min-height:42px;padding:0 4px}
 #rubriques [aria-selected=true]{background:#fff;color:var(--encre);font-weight:600;box-shadow:0 1px 3px #0003}
+#rubriques .neuf{position:relative}
+#rubriques .neuf::after{content:"";position:absolute;top:6px;right:0;width:9px;height:9px;border-radius:50%;background:var(--tesla)}
+@media (max-width:379px){#rubriques button{font-size:14px;padding:0 2px}}
 #filtres{display:flex;gap:6px;margin-top:8px}
 #filtres button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--trait);border-radius:22px;color:var(--gris);padding:0 4px}
 #filtres i{width:12px;height:12px;border-radius:50%;border:2px solid currentColor}
@@ -74,6 +77,9 @@ select{border:1px solid var(--trait);border-radius:8px;height:44px;padding:0 8px
 .arret b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .arret small{color:var(--gris)}
 .arret.fait b::before{content:"✓ ";color:var(--vert)}
+.apropos{text-align:center}
+#fiche .apropos h2{font-size:26px}
+#fiche .auteur{font-weight:600;margin:10px 0 16px}
 #voile{position:fixed;inset:0;background:#0006;z-index:1200}
 #fiche{position:fixed;left:0;right:0;bottom:0;z-index:1300;background:#fff;border-radius:16px 16px 0 0;padding:18px 18px 20px;max-height:82%;overflow:auto}
 #fiche h2{margin:0 0 2px;font-size:20px;line-height:1.25}

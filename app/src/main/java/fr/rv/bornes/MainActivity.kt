@@ -76,7 +76,7 @@ class MainActivity : AppCompatActivity() {
             allowContentAccess = false
             textZoom = 100
             // Les serveurs OpenStreetMap demandent que chaque appli s'identifie.
-            userAgentString += " BornesRoute/" + packageManager.getPackageInfo(packageName, 0).versionName
+            userAgentString += " RVBornes/" + packageManager.getPackageInfo(packageName, 0).versionName
         }
         web.addJavascriptInterface(Pont(), "Android")
         web.webViewClient = object : WebViewClient() {
