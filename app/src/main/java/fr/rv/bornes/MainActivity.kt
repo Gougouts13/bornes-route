@@ -76,7 +76,7 @@ class MainActivity : AppCompatActivity() {
             allowContentAccess = false
             textZoom = 100
             // Les serveurs OpenStreetMap demandent que chaque appli s'identifie.
-            userAgentString += " BornesRoute/" + packageManager.getPackageInfo(packageName, 0).versionName
+            userAgentString += " RVBornes/" + packageManager.getPackageInfo(packageName, 0).versionName
         }
         web.addJavascriptInterface(Pont(), "Android")
         web.webViewClient = object : WebViewClient() {
@@ -170,6 +170,11 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface fun ouvrirTrajet(url: String) {
             if (url.startsWith("https://www.google.com/maps/dir/")) runOnUiThread { ouvrir(Uri.parse(url)) }
+        }
+
+        /** Menu de partage d'Android : SMS, WhatsApp, courriel… */
+        @JavascriptInterface fun partager(texte: String) = runOnUiThread {
+            startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, texte), "Partager le trajet"))
         }
 
         /** Partage vers l'appli Tesla, qui transmet la destination à la voiture ; sinon, menu de partage. */

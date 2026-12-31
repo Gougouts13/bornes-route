@@ -5,15 +5,18 @@ import java.text.Normalizer
 import java.util.Locale
 import kotlin.math.PI
 import kotlin.math.cos
+import kotlin.math.floor
 import kotlin.math.hypot
 
 /**
- * Extrait de la base nationale IRVE (CSV data.gouv.fr) les sites Tesla, Leclerc et Lidl
- * ayant au moins une borne de 100 kW, et les hébergements ayant une borne lente (50 kW au plus) pour la nuit.
+ * Extrait de la base nationale IRVE (CSV data.gouv.fr) les sites Tesla de 100 kW et plus, les sites Lidl de plus de 22 kW,
+ * les autres enseignes de 100 à 175 kW (Leclerc compris), et les hébergements ayant une borne lente (50 kW au plus) pour la nuit.
  * Aucune dépendance Android : le même code sert dans l'appli et pour fabriquer bornes.json.
  */
 object Extracteur {
     const val PUISSANCE_MINI = 100.0
+    const val PUISSANCE_MAXI_AUTRES = 175.0
+    const val PUISSANCE_LENTE = 22
     const val PUISSANCE_MAXI_NUIT = 50.0
     private const val RAYON_SITE_M = 150.0
 
@@ -117,6 +120,14 @@ object Extracteur {
         var col: Map<String, Int> = emptyMap()
         val sites = ArrayList<Site>()
         val vus = HashSet<String>()
+        // Sites rangés par case d'environ 500 m : on ne compare une borne qu'à ses voisines.
+        val cases = HashMap<Long, ArrayList<Site>>()
+        fun case(lat: Double, lon: Double, dy: Int = 0, dx: Int = 0) =
+            (floor(lat * 200).toLong() + dy) * 1_000_000 + floor(lon * 200).toLong() + dx
+        fun voisins(lat: Double, lon: Double) = sequence {
+            for (dy in -1..1) for (dx in -1..1) cases[case(lat, lon, dy, dx)]?.let { yieldAll(it) }
+        }
+        fun ajouter(s: Site) { sites.add(s); cases.getOrPut(case(s.lat, s.lon)) { ArrayList() }.add(s) }
         val connus = HashMap<String, Boolean>()   // les mêmes noms reviennent à chaque borne d'un site
 
         lireCsv(csv) { l ->
@@ -130,7 +141,7 @@ object Extracteur {
 
             var kw = v("puissance_nominale").replace(',', '.').toDoubleOrNull() ?: return@lireCsv
             if (kw > 1000) kw /= 1000            // certains exploitants déclarent des watts
-            if (kw < PUISSANCE_MINI && kw > PUISSANCE_MAXI_NUIT) return@lireCsv
+            if (kw < 0) return@lireCsv         // 0 = non déclarée
             val lat = v("consolidated_latitude").toDoubleOrNull() ?: return@lireCsv
             val lon = v("consolidated_longitude").toDoubleOrNull() ?: return@lireCsv
             if (lat == 0.0 && lon == 0.0) return@lireCsv
@@ -144,25 +155,26 @@ object Extracteur {
                 exploitant.any { it.contains("lidl", true) } || nom.contains("lidl", true) -> "lidl"
                 exploitant.any(::citeLeclerc) || E_LECLERC.containsMatchIn(nom) || E_LECLERC.containsMatchIn(adresse) ||
                     (citeLeclerc(nom) && !RUE.containsMatchIn(adresse)) -> "leclerc"
-
                 else -> null
             }
             var fiche: Hebergement? = null
             var nomNuit = ""
-            val marque = if (kw >= PUISSANCE_MINI) enseigne ?: return@lireCsv else {
-                if (enseigne != null) return@lireCsv
+            val marque = if (enseigne == "lidl") "lidl" else if (kw >= PUISSANCE_MINI) {
+                if (enseigne == "tesla") "tesla" else if (kw <= PUISSANCE_MAXI_AUTRES) "autres" else return@lireCsv
+            } else {
+                if (enseigne != null || kw > PUISSANCE_MAXI_NUIT) return@lireCsv
                 val champ = listOf(nom, propre(v("nom_enseigne")), propre(v("nom_amenageur"))).firstOrNull { connus.getOrPut(it) { estHebergement(it) } }
                 if (champ == null && !v("implantation_station").contains("la client", true)) return@lireCsv
-                val voisins = hebergements.filter { kotlin.math.abs(it.lat - lat) < 0.003 && distance(lat, lon, it.lat, it.lon) < 250 }
+                val proches = hebergements.filter { kotlin.math.abs(it.lat - lat) < 0.003 && distance(lat, lon, it.lat, it.lon) < 250 }
                 if (champ != null) {
                     val m = mots("$nom $champ")
                     // La fiche OSM (téléphone, site) n'est reprise que si le nom concorde, ou s'il n'y a qu'un seul voisin immédiat.
-                    fiche = voisins.map { it to it.mots.intersect(m).size }.filter { it.second > 0 }
+                    fiche = proches.map { it to it.mots.intersect(m).size }.filter { it.second > 0 }
                         .maxWithOrNull(compareBy({ it.second }, { -distance(lat, lon, it.first.lat, it.first.lon) }))?.first
-                        ?: voisins.singleOrNull()?.takeIf { distance(lat, lon, it.lat, it.lon) < 80 }
+                        ?: proches.singleOrNull()?.takeIf { distance(lat, lon, it.lat, it.lon) < 80 }
                     nomNuit = fiche?.nom ?: nettoyer(champ)
                 } else {
-                    fiche = voisins.minByOrNull { distance(lat, lon, it.lat, it.lon) }?.takeIf { distance(lat, lon, it.lat, it.lon) < 60 } ?: return@lireCsv
+                    fiche = proches.minByOrNull { distance(lat, lon, it.lat, it.lon) }?.takeIf { distance(lat, lon, it.lat, it.lon) < 60 } ?: return@lireCsv
                     nomNuit = fiche!!.nom
                 }
                 "hotel"
@@ -172,18 +184,19 @@ object Extracteur {
             if (id.length > 5 && !vus.add(id)) return@lireCsv
 
             val operateur = propre(v("nom_enseigne").ifBlank { v("nom_operateur") })
-            val site = sites.firstOrNull {
+            val site = voisins(lat, lon).firstOrNull {
                 it.marque == marque && (if (marque == "hotel") it.nom.equals(nomNuit, true) else it.operateur.equals(operateur, true)) && distance(it.lat, it.lon, lat, lon) < RAYON_SITE_M
             } ?: run {
                 val ville = propre(v("consolidated_code_postal") + " " + v("consolidated_commune"))
                 val commune = v("consolidated_commune")
                 val complete = if (commune.isNotBlank() && !adresse.contains(commune, true)) "$adresse, $ville" else adresse
-                Site(marque, lat, lon, nomNuit.ifEmpty { nom.removeSuffix(", France") }, complete, operateur).also { s ->
+                val enseigneNom = if (enseigne == "leclerc" && !nom.contains("leclerc", true)) "E.Leclerc $nom" else nom
+                Site(marque, lat, lon, nomNuit.ifEmpty { enseigneNom.removeSuffix(", France") }, complete, operateur).also { s ->
                     if (marque == "hotel") {
                         s.type = fiche?.type ?: if (CAMPING.containsMatchIn(nomNuit)) "camping" else if (AUTRE.containsMatchIn(nomNuit)) "autre" else "hotel"
                         s.tel = fiche?.tel ?: ""; s.web = fiche?.web ?: ""
                     }
-                    sites.add(s)
+                    ajouter(s)
                 }
             }
             site.puissances.merge(Math.round(kw).toInt(), 1, Int::plus)
@@ -196,18 +209,29 @@ object Extracteur {
             site.gratuit = site.gratuit || vrai(v("gratuit"))
         }
 
-        // Superchargeurs d'Europe et hébergements connus d'OpenStreetMap mais absents de la base nationale.
+        // Superchargeurs et Lidl d'Europe, hébergements connus d'OpenStreetMap mais absents de la base nationale.
         complement.lines().filter { it.isNotBlank() }.forEach { t ->
             val c = t.split(';')
             val lat = c[1].toDouble(); val lon = c[2].toDouble()
-            if (sites.none { it.marque == c[0] && distance(it.lat, it.lon, lat, lon) < (if (c[0] == "hotel") 200 else 600) })
-                sites.add(Site(c[0], lat, lon, c[3], c[4], when (c[0]) { "tesla" -> "TESLA SUPERCHARGER"; "leclerc" -> "E.Leclerc"; else -> "" }).apply {
-                    puissances[c[6].toInt()] = c[5].toInt(); ccs = c[0] != "hotel"; source = "OSM"
-                    if (c[0] == "tesla") pays = c.getOrElse(7) { "FR" }
+            if (sites.none { it.marque == c[0] && distance(it.lat, it.lon, lat, lon) < when (c[0]) { "hotel" -> 200; "lidl" -> 300; else -> 600 } })
+                sites.add(Site(c[0], lat, lon, c[3], c[4], when (c[0]) { "tesla" -> "TESLA SUPERCHARGER"; "lidl" -> c[8]; else -> "" }).apply {
+                    // Lidl : « 22:2/150:4 » (puissance:nombre) ; 0 = non déclaré.
+                    if (c[0] == "lidl") c[6].split('/').forEach { val (p, n) = it.split(':'); puissances[p.toInt()] = n.toInt() }
+                    else puissances[c[6].toInt()] = c[5].toInt()
+                    ccs = if (c[0] == "lidl") c[9] == "1" else c[0] != "hotel"
+                    source = if (c[0] == "lidl") c[10] else "OSM"
+                    if (c[0] == "tesla" || c[0] == "lidl") pays = c.getOrElse(7) { "FR" }
                     if (c[0] == "hotel") { type = c[7]; tel = c[8]; web = c[9] }
                 })
         }
-        for (m in listOf("tesla", "leclerc", "lidl"))
+        // Lidl : pas de borne lente. Retirées ici seulement, pour que le complément ne ramène pas un site déjà écarté.
+        for (s in sites) if (s.marque == "lidl") {
+            // 20 kW est une prise CCS lente : ce qui reste non déclaré à côté est de l'alternatif, encore plus lent.
+            val lent = 20 in s.puissances
+            s.puissances.keys.removeAll { it in 1..PUISSANCE_LENTE || (it == 0 && lent) }
+        }
+        sites.removeAll { it.marque == "lidl" && it.puissances.isEmpty() }
+        for (m in listOf("tesla", "autres", "lidl"))
             check(sites.any { it.marque == m }) { "Aucune borne $m dans le fichier reçu" }
 
         return buildString {

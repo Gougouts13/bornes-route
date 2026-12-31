@@ -1,6 +1,6 @@
 'use strict';
 const $ = id => document.getElementById(id);
-const NOMS = { tesla: 'Tesla', leclerc: 'Leclerc', lidl: 'Lidl' };
+const NOMS = { tesla: 'Tesla', lidl: 'Lidl' };
 const GEO = 'https://data.geopf.fr/';                 // IGN : France
 const PHOTON = 'https://photon.komoot.io/api/';       // adresses hors de France
 const OSRM = 'https://router.project-osrm.org/route/v1/driving/';   // trajets hors de France
@@ -9,8 +9,11 @@ const html = t => String(t ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)}
 const km = m => m < 9950 ? (m / 1000).toFixed(1).replace('.', ',') : String(Math.round(m / 1000));
 const duree = s => { const m = Math.round(s / 60); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`; };
 
-const etat = Object.assign({ marques: { tesla: true, leclerc: true, lidl: true }, max: 175, largeur: 2000, rubrique: 'route', types: { hotel: true, camping: true, autre: true }, largeurNuit: 5000, depart: null, arrivee: null, trajet: null },
+const etat = Object.assign({ marques: { tesla: true, lidl: true, autres: true }, max: 175, lidlMin: 0, largeur: 2000, rubrique: 'route', types: { hotel: true, camping: true, autre: true }, largeurNuit: 5000, depart: null, arrivee: null, trajet: null, lieux: null },
   JSON.parse(localStorage.getItem('etat') || '{}'));
+if (etat.max > 175) etat.max = 175;
+etat.marques = { tesla: etat.marques.tesla, lidl: etat.marques.lidl, autres: etat.marques.autres ?? true };   // avant la 1.5 : Leclerc à part
+const retenus = s => Calculs.retenus(s, etat.max, etat.lidlMin);
 const nuit = () => etat.rubrique === 'nuit';
 const genre = s => s.b === 'hotel' ? s.k : s.b;   // couleur et filtre
 const garder = () => localStorage.setItem('etat', JSON.stringify(etat));
@@ -51,7 +54,7 @@ function marqueur(s, r) {
 
 function visibles() {
   const r = [];
-  for (const s of donnees.sites) { if ((s.b === 'hotel') !== nuit() || !(nuit() ? etat.types[s.k] : etat.marques[s.b])) continue; const c = Calculs.retenus(s, etat.max); if (c) r.push([s, c]); }
+  for (const s of donnees.sites) { if ((s.b === 'hotel') !== nuit() || !(nuit() ? etat.types[s.k] : etat.marques[s.b])) continue; const c = retenus(s); if (c) r.push([s, c]); }
   return r;
 }
 
@@ -63,7 +66,7 @@ function dessiner() {
     groupes.addLayers(v.map(([s, c]) => marqueur(s, c)));
   } else {
     const compte = new Map(v);
-    for (const e of etapes) if (!compte.has(e)) compte.set(e, Calculs.retenus(e, Infinity));
+    for (const e of etapes) if (!compte.has(e)) compte.set(e, Calculs.retenus(e, Infinity, -1));
     // Les étapes choisies restent listées, même hors du filtre de distance.
     const libres = [...compte.keys()].filter(s => !etapes.includes(s));
     const l = [...Calculs.surTrajet(libres, base.c, base.cum, nuit() ? etat.largeurNuit : etat.largeur),
@@ -83,18 +86,19 @@ function lister(l, compte) {
     (l.length ? l.map((x, i) => {
       const c = compte.get(x.s), e = etapes.includes(x.s);
       return `<button class="site${e ? ' etape' : ''}" data-i="${i}" data-b="${genre(x.s)}"><span class="km">${km(x.pos)}<small>km</small></span>
-        <span class="txt"><b><i class="marque"></i>${html(titre(x.s))}</b>${x.s.b === 'hotel' && x.s.a ? `<span class="lieu">${html(x.s.a)}</span>` : x.s.y ? `<span class="lieu">${html(nomPays(x.s.y))}</span>` : ''}<span>${points(c)} · à ${km(x.ecart)} km de la route</span></span>${e ? '<em>Étape</em>' : ''}</button>`;
+        <span class="txt"><b><i class="marque"></i>${html(titre(x.s))}</b>${x.s.b === 'hotel' && x.s.a ? `<span class="lieu">${html(x.s.a)}</span>` : x.s.b === 'autres' && x.s.o ? `<span class="lieu">${html(x.s.o)}</span>` : x.s.y ? `<span class="lieu">${html(nomPays(x.s.y))}</span>` : ''}<span>${points(c)} · à ${km(x.ecart)} km de la route</span></span>${e ? '<em>Étape</em>' : ''}</button>`;
     }).join('') : '<p class="vide">Aucune borne à cette distance de la route. Élargissez la recherche ci-dessus, ou réactivez un filtre.</p>') +
-    '<div class="pied"><button class="principal" id="partir">Ouvrir le trajet dans Google Maps</button><button class="tesla" id="versTesla">Envoyer à ma Tesla</button></div>';
+    '<div class="pied"><button class="principal" id="partir">Google Maps</button><button class="tesla" id="versTesla">Tesla</button><button class="second" id="partager">Partager</button></div>';
   $('liste').hidden = false;
   $('largeur').onchange = e => { etat[nuit() ? 'largeurNuit' : 'largeur'] = +e.target.value; garder(); dessiner(); };
   $('partir').onclick = partir;
   $('versTesla').onclick = panneauTesla;
+  $('partager').onclick = () => Android.partager(lienTrajet());
   $('liste').querySelectorAll('.site').forEach(b => { b.onclick = () => { const x = l[+b.dataset.i]; carte.setView([x.s.la, x.s.lo], Math.max(carte.getZoom(), 12)); fiche(x.s, x); }; });
 }
 
-const points = c => !c.kw ? `${c.nb ? c.nb + ' borne' + (c.nb > 1 ? 's' : '') : 'Borne'}, puissance non déclarée` : c.mixte ? `${c.nb} bornes, jusqu'à ${c.kw} kW` : `${c.nb ? c.nb + ' × ' : ''}${c.kw} kW`;
-const titre = s => s.b === 'hotel' ? s.n : s.n.toLowerCase().includes(s.b) ? s.n : `${NOMS[s.b]} ${s.n}`;
+const points = c => !c.kw ? `${c.nb ? c.nb + ' borne' + (c.nb > 1 ? 's' : '') : 'Borne'}, puissance non déclarée` : c.mixte ? `${c.nb ? c.nb + ' bornes, j' : 'J'}usqu'à ${c.kw} kW` : `${c.nb ? c.nb + ' × ' : ''}${c.kw} kW`;
+const titre = s => s.b === 'hotel' || s.b === 'autres' ? s.n : s.n.toLowerCase().includes(s.b) ? s.n : `${NOMS[s.b]} ${s.n}`;
 
 /* ---------- Fiches ---------- */
 function ouvrirFiche(contenu) { $('fiche').innerHTML = contenu; $('fiche').scrollTop = 0; $('fiche').hidden = $('voile').hidden = false; }
@@ -111,30 +115,35 @@ function fiche(s) {
 
     <dl>${ligne('Bornes', tous)}${h ? ligne('Type', TYPES[s.k]) + ligne('Nuit de 10 h', kw ? `environ ${Math.round(Math.min(kw, 11) * 10)} kWh` : '') : ''}
     ${h && s.tel ? `<dt>Téléphone</dt><dd><a href="tel:${html(s.tel.replace(/[^+\d]/g, ''))}">${html(s.tel)}</a></dd>` : ''}${h && /^https?:/.test(s.web) ? `<dt>Site</dt><dd><a href="${html(s.web)}">Ouvrir le site</a></dd>` : ''}
-    ${h ? '' : ligne('Prise', s.ccs ? 'Combo CCS' : 'CCS non déclarée')}${ligne('Exploitant', s.b === 'leclerc' || (h && s.o.toLowerCase() !== s.n.toLowerCase()) ? s.o : '')}
+    ${h ? '' : ligne('Prise', s.ccs ? 'Combo CCS' : 'CCS non déclarée')}${ligne('Exploitant', s.b === 'autres' || (s.b === 'lidl' && !/lidl/i.test(s.o)) || (h && s.o.toLowerCase() !== s.n.toLowerCase()) ? s.o : '')}
     ${ligne('Tarif', s.t || (s.g ? 'Gratuit' : ''))}${ligne('Horaires', s.h)}${ligne('Accès', s.c)}${ligne('Carte bancaire', s.cb ? 'Acceptée' : '')}
-    ${ligne('Déclaré le', s.m ? s.m.slice(0, 10).split('-').reverse().join('/') : 'Source OpenStreetMap')}</dl>
+    ${ligne('Déclaré le', s.m ? s.m.slice(0, 10).split('-').reverse().join('/') : 'Source ' + ({ OSM: 'OpenStreetMap' }[s.s] || s.s))}</dl>
     ${h ? '<p class="note">Avant de réserver, demandez si la borne est disponible pour les clients et à quel prix.</p>' : ''}
     <div class="actions"><button class="principal" id="yaller">Y aller</button><button class="tesla" id="teslaUn">Envoyer à ma Tesla</button>
     ${base ? `<button class="second" id="etape">${e ? "Retirer l'étape" : 'Ajouter comme étape'}</button>` : ''}<button class="second" id="fermer">Fermer</button></div>`);
   $('fermer').onclick = fermerFiche;
   $('yaller').onclick = () => Android.yAller(s.la, s.lo, titre(s));
   $('teslaUn').onclick = () => Android.partagerTesla(lienTesla(s));
-  if (base) $('etape').onclick = async () => {
-    const avant = etapes;
-    if (!e && etapes.length >= 9) return dire('Google Maps accepte 9 étapes au maximum.');
-    etapes = e ? etapes.filter(x => x !== s) : [...etapes, s];
-    const rang = new Map(etapes.map(x => [x, Calculs.projeter(x.la, x.lo, base.c, base.cum).pos]));
-    etapes.sort((a, b) => rang.get(a) - rang.get(b));
-    fermerFiche();
-    try { const n = ++numero; const t = await itineraire(etapes, base.moteur);
-      // Une étape à l'étranger change de calculateur : on refait aussi le trajet direct, pour un détour comparable.
-      const b = t.moteur === base.moteur ? base : await itineraire([], t.moteur);
-      if (n !== numero) return; base = b; trajet = t; }
-    catch (x) { etapes = avant; dire("Trajet non recalculé : " + x.message); }
-    tracer();
-  };
+  if (base) $('etape').onclick = () => { fermerFiche(); basculer(s); };
 }
+// Ajoute ou retire une étape, puis recalcule le trajet.
+async function basculer(s) {
+  const avant = etapes, e = etapes.includes(s);
+  if (!e && etapes.length >= 9) return dire('Google Maps accepte 9 étapes au maximum.');
+  const n = ++numero;
+  etapes = (e ? etapes.filter(x => x !== s) : [...etapes, s]).sort((a, b) => place(a) - place(b));
+  tracer();                                              // l'étape s'affiche tout de suite, le détour suit
+  dire('Calcul du trajet…', 45000);
+  try {
+    const t = await itineraire(etapes, base.moteur);
+    // Une étape à l'étranger change de calculateur : on refait aussi le trajet direct, pour un détour comparable.
+    const b = t.moteur === base.moteur ? base : await itineraire([], t.moteur);
+    if (n !== numero) return;
+    base = b; trajet = t; taire();
+  } catch (x) { if (n !== numero) return; etapes = avant; dire('Trajet non recalculé : ' + x.message); }
+  tracer();
+}
+const place = x => Calculs.projeter(x.la, x.lo, base.c, base.cum).pos;
 
 /* ---------- Tesla ---------- */
 const lienTesla = x => `https://maps.google.com/?q=${(x.lat ?? x.la).toFixed(6)},${(x.lon ?? x.lo).toFixed(6)}`;
@@ -161,19 +170,19 @@ function retenir() { etat.trajet = base ? { etapes: etapes.map(cle), envoyes } :
 const retrouver = cles => cles.map(k => donnees.sites.find(s => cle(s) === k)).filter(Boolean);
 
 function reglages() {
-  const nb = { tesla: 0, leclerc: 0, lidl: 0, hotel: 0 };
-  for (const s of donnees.sites) if (Calculs.retenus(s, etat.max)) nb[s.b]++;
+  const nb = { tesla: 0, lidl: 0, autres: 0, hotel: 0 };
+  for (const s of donnees.sites) if (retenus(s)) nb[s.b]++;
   ouvrirFiche(`<h2>Réglages</h2>
-    <label>Puissance maximale<select id="max"><option value="150">150 kW</option><option value="175">175 kW</option><option value="9999">Sans limite</option></select></label>
-    <p class="gris">Minimum : 100 kW. La limite concerne Leclerc et Lidl, pas les hébergements. Les Superchargeurs Tesla (souvent 250 kW) restent tous affichés tant que le bouton Tesla est actif.</p>
-    <p class="note">Avec ce réglage : ${nb.tesla} sites Tesla en Europe, dont ${donnees.sites.filter(s => s.b === 'tesla' && !s.y).length} en France, ${nb.leclerc} Leclerc, ${nb.lidl} Lidl.<br>Et ${nb.hotel} hôtels, campings et autres hébergements.<br>Liste du ${donnees.date.split('-').reverse().join('/')}.</p>
-    <div class="actions"><button class="principal" id="maj">Mettre les bornes à jour</button><button class="second" id="majAppli">Mettre l'appli à jour</button><button class="second" id="fermer">Fermer</button></div>
-    <p class="gris">Bornes Route ${html(Android.version())}</p>
-    <p class="gris">Bornes : base nationale IRVE (data.gouv.fr) et © OpenStreetMap. Carte, adresses et trajets : IGN en France ; OpenStreetMap, Photon et OSRM ailleurs. Leclerc, Lidl et hébergements : France uniquement. Vérifiez l'état d'une borne dans l'appli de l'enseigne avant de compter dessus.</p>`);
+    <label>Autres : jusqu'à<select id="max"><option value="150">150 kW</option><option value="175">175 kW</option></select></label>
+    <label>Lidl<select id="lidlMin"><option value="0">Plus de 22 kW</option><option value="50">50 kW</option><option value="100">100 kW</option><option value="-1">Aussi puissance inconnue</option></select></label>
+    <p class="gris">« Autres » regroupe toutes les enseignes de 100 à 175 kW, Leclerc compris. Les bornes Lidl de 22 kW et moins sont retirées. Un « ? » sur la carte : puissance non déclarée. Les Superchargeurs Tesla (souvent 250 kW) restent tous affichés tant que le bouton Tesla est actif.</p>
+    <p class="note">Avec ce réglage : ${nb.tesla} sites Tesla en Europe, dont ${donnees.sites.filter(s => s.b === 'tesla' && !s.y).length} en France.<br>${nb.lidl} sites Lidl en Europe, dont ${donnees.sites.filter(s => s.b === 'lidl' && !s.y && retenus(s)).length} en France.<br>${nb.autres} autres sites en France.<br>Et ${nb.hotel} hôtels, campings et autres hébergements.<br>Liste du ${donnees.date.split('-').reverse().join('/')}.</p>
+    <div class="actions"><button class="principal" id="maj">Mettre les bornes à jour</button><button class="second" id="fermer">Fermer</button></div>`);
   $('max').value = String(etat.max);
   $('max').onchange = e => { etat.max = +e.target.value; garder(); dessiner(); reglages(); };
+  $('lidlMin').value = String(etat.lidlMin);
+  $('lidlMin').onchange = e => { etat.lidlMin = +e.target.value; garder(); dessiner(); reglages(); };
   $('fermer').onclick = fermerFiche;
-  $('majAppli').onclick = () => { demande = true; $('majAppli').disabled = true; $('majAppli').textContent = 'Recherche…'; Android.chercherVersion(); };
   $('maj').onclick = () => { $('maj').disabled = true; $('maj').textContent = 'Téléchargement…'; Android.mettreAJour(); };
 }
 $('reglages').onclick = reglages;
@@ -190,24 +199,37 @@ let version = null;
 const jour = () => new Date().toDateString();
 window.versionTrouvee = (nom, notes) => {
   version = { nom, notes }; etat.verifie = jour(); garder();
-  $('version').textContent = `${nom} est disponible : installer`; $('version').hidden = false;
+  $('version').textContent = `${nom} est disponible : installer`; $('version').hidden = false; $('apropos').classList.add('neuf');
   carte.invalidateSize();
   if (demande) { demande = false; proposerVersion(); }
 };
 window.versionAbsente = erreur => {
   if (!erreur) { etat.verifie = jour(); garder(); }
   if (!demande) return;
-  demande = false; fermerFiche();
-  dire(erreur ? `Recherche impossible : ${erreur}.` : `Vous avez la dernière version (${Android.version()}).`);
+  demande = false;
+  const t = erreur ? `Recherche impossible : ${erreur}.` : `Vous avez la dernière version (${Android.version()}).`;
+  if ($('etatMaj')) { $('etatMaj').textContent = t; $('majAppli').disabled = false; $('majAppli').textContent = 'Mettre le logiciel à jour'; } else dire(t);
 };
 function proposerVersion() {
   ouvrirFiche(`<h2>${html(version.nom)}</h2><p style="white-space:pre-line">${html(version.notes)}</p>
-    <p class="gris">Vos réglages et votre trajet sont conservés. Android demande une confirmation ; la première fois, il faut aussi autoriser Bornes Route à installer des applications.</p>
+    <p class="gris">Vos réglages et votre trajet sont conservés. Android demande une confirmation ; la première fois, il faut aussi autoriser RV Bornes à installer des applications.</p>
     <div class="actions"><button class="principal" id="installer">Installer</button><button class="second" id="fermer">Plus tard</button></div>`);
   $('fermer').onclick = fermerFiche;
   $('installer').onclick = () => { $('installer').disabled = true; $('installer').textContent = 'Téléchargement…'; Android.installerVersion(); };
 }
 $('version').onclick = proposerVersion;
+$('apropos').onclick = () => {
+  ouvrirFiche(`<div class="apropos"><h2>RV Bornes</h2><p>Version ${html(Android.version())}</p><p class="auteur">Fait par Herve.g</p>
+    <div class="actions"><button class="principal" id="majAppli">${version ? 'Installer ' + html(version.nom) : 'Mettre le logiciel à jour'}</button></div>
+    <p class="gris" id="etatMaj" role="status">${version ? 'Une nouvelle version est disponible.' : 'Recherche la dernière version publiée et l\'installe.'}</p></div>
+    <p class="gris">Bornes : base nationale IRVE (data.gouv.fr) et © OpenStreetMap. Carte, adresses et trajets : IGN en France ; OpenStreetMap, Photon et OSRM ailleurs. Lidl : aussi les registres officiels allemand et néerlandais. Autres et hébergements : France uniquement. Vérifiez l'état d'une borne dans l'appli de l'enseigne avant de compter dessus.</p>
+    <div class="actions"><button class="second" id="fermer">Fermer</button></div>`);
+  $('fermer').onclick = fermerFiche;
+  $('majAppli').onclick = () => {
+    if (version) return proposerVersion();
+    demande = true; $('majAppli').disabled = true; $('majAppli').textContent = 'Recherche…'; Android.chercherVersion();
+  };
+};
 window.versionProgres = p => { if ($('installer')) $('installer').textContent = `Téléchargement ${p} %`; };
 window.versionPrete = () => { if ($('installer')) { $('installer').disabled = false; $('installer').textContent = 'Installer'; } };
 window.versionEchec = e => { fermerFiche(); dire(`Mise à jour impossible : ${e}.`, 9000); };
@@ -242,22 +264,52 @@ async function chercherPartout(q) {
   return [...(f.value || []), ...(e.value || [])].map((x, i) => [exact(x), i, x]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2])
     .filter(x => { const k = x.nom + x.detail; return !vus.has(k) && vus.add(k); }).slice(0, 7);
 }
+// Adresses déjà utilisées, de la plus récente à la plus ancienne. « Ma position » change : on ne la garde pas.
+const memeLieu = (a, b) => Math.abs(a.lat - b.lat) < 1e-4 && Math.abs(a.lon - b.lon) < 1e-4;
+function memoriser(...lieux) {
+  for (const x of lieux) if (x && x.nom !== 'Ma position') etat.lieux = [x, ...etat.lieux.filter(y => !memeLieu(x, y))].slice(0, 30);
+}
+if (!etat.lieux) { etat.lieux = []; memoriser(etat.depart, etat.arrivee); }
+function connus(cote, q) {
+  const autre = etat[cote === 'depart' ? 'arrivee' : 'depart'], s = simple(q);
+  return etat.lieux.filter(x => !(autre && memeLieu(x, autre)) && (!s || (' ' + simple(x.nom + ' ' + (x.detail || ''))).includes(' ' + s)));
+}
+// `q` vide : toutes les adresses gardées ; sinon celles qui correspondent, puis les réponses du service d'adresses.
+function proposer(cote, q, trouves = []) {
+  const c = $(cote), p = $('propositions'), gardes = connus(cote, q).slice(0, q ? 3 : 30);
+  const l = [...gardes, ...trouves.filter(x => !gardes.some(y => memeLieu(x, y)))];
+  const bas = !q && (c.value || gardes.length);
+  if (!l.length && !bas) { p.hidden = true; return; }
+  p.innerHTML = l.map((x, i) => `<li data-i="${i}"><div>${i < gardes.length ? '<i>↺</i>' : ''}${html(x.nom)}<small>${html(x.detail)}</small></div>${i < gardes.length ? `<button type="button" data-o="${i}" aria-label="Oublier ${html(x.nom)}">✕</button>` : ''}</li>`).join('') +
+    (bas ? `<li class="bas">${c.value ? '<button type="button" id="vider">Vider le champ</button>' : ''}${gardes.length ? '<button type="button" id="oublier">Tout oublier</button>' : ''}</li>` : '');
+  p.style.top = c.parentElement.offsetTop + c.parentElement.offsetHeight + 'px';
+  if (p.hidden) p.scrollTop = 0;
+  p.hidden = false;
+  p.querySelectorAll('[data-i]').forEach(li => { li.onclick = () => { choisir(cote, l[+li.dataset.i]); if (cote === 'depart' && !etat.arrivee) $('arrivee').focus(); else c.blur(); }; });
+  p.querySelectorAll('[data-o]').forEach(b => { b.onclick = ev => { ev.stopPropagation(); const x = l[+b.dataset.o]; etat.lieux = etat.lieux.filter(y => y !== x); garder(); proposer(cote, q, trouves); }; });
+  if ($('vider')) $('vider').onclick = () => { choisir(cote, null); c.focus(); proposer(cote, ''); };
+  if ($('oublier')) $('oublier').onclick = () => {
+    if (!$('oublier').dataset.sur) { $('oublier').dataset.sur = 1; $('oublier').textContent = 'Confirmer : tout oublier'; return; }
+    etat.lieux = []; garder(); proposer(cote, '');
+  };
+}
+// Toucher la liste ne ferme pas le clavier ; toucher ailleurs ferme la liste.
+$('propositions').onmousedown = e => e.preventDefault();
+document.addEventListener('pointerdown', e => { if (!e.target.closest('#propositions, .champ input')) $('propositions').hidden = true; }, true);
 for (const cote of ['depart', 'arrivee']) {
   const c = $(cote);
   c.oninput = () => {
-    etat[cote] = null; clearTimeout(minuterie); $('propositions').hidden = true;
+    etat[cote] = null; clearTimeout(minuterie);
     const q = c.value.trim();
+    proposer(cote, q);
     if (q.length < 3) return;
     minuterie = setTimeout(async () => {
       let l; try { l = await chercherPartout(q); } catch { return; }
-      if (c.value.trim() !== q || document.activeElement !== c || !l.length) return;
-      $('propositions').innerHTML = l.map((x, i) => `<li data-i="${i}">${html(x.nom)}<small>${html(x.detail)}</small></li>`).join('');
-      $('propositions').style.top = c.parentElement.offsetTop + c.parentElement.offsetHeight + 'px';
-      $('propositions').hidden = false;
-      $('propositions').querySelectorAll('li').forEach(li => { li.onclick = () => { choisir(cote, l[+li.dataset.i]); if (cote === 'depart' && !etat.arrivee) $('arrivee').focus(); else c.blur(); }; });
+      if (c.value.trim() !== q || document.activeElement !== c) return;
+      proposer(cote, q, l);
     }, 300);
   };
-  c.onfocus = () => c.select();
+  c.onfocus = () => { clearTimeout(minuterie); c.select(); proposer(cote, ''); };
 }
 function choisir(cote, lieu) { etat[cote] = lieu; $(cote).value = lieu ? lieu.nom : ''; $('propositions').hidden = true; garder(); }
 
@@ -311,6 +363,7 @@ $('recherche').onsubmit = async ev => {
     const t = await itineraire([]);
     if (n !== numero) return;
     base = trajet = t; etapes = []; envoyes = [];
+    memoriser(etat.depart, etat.arrivee);
     garder(); taire(); tracer(); $('liste').scrollTop = 0;
     carte.fitBounds(trace.getBounds(), { padding: [30, 30] });
   } catch (e) { dire('Trajet impossible : ' + e.message + '.'); }
@@ -325,9 +378,15 @@ function tracer() {
   traceFond.setLatLngs(pts); trace.setLatLngs(pts);
   if (actif) {
     for (const l of [etat.depart, etat.arrivee]) L.circleMarker([l.lat, l.lon], { radius: 8, color: '#0e3b43', weight: 4, fillColor: '#fff', fillOpacity: 1 }).addTo(bouts);
-    const plus = etapes.length ? ` · ${etapes.length} étape${etapes.length > 1 ? 's' : ''} (détour +${Math.max(0, Math.round((trajet.duree - base.duree) / 60))} min)` : '';
-    $('resume').innerHTML = `<div><b>${html(etat.depart.nom)} → ${html(etat.arrivee.nom)}</b><span>${km(trajet.distance)} km · ${duree(trajet.duree)}${plus}</span></div><button class="second" id="modifier">Modifier</button>`;
+    const plus = etapes.length ? ` · ${etapes.length} étape${etapes.length > 1 ? 's' : ''} (+${Math.max(0, Math.round((trajet.duree - base.duree) / 60))} min)` : '';
+    const noms = !etapes.length ? `<b>${html(etat.depart.nom)} → ${html(etat.arrivee.nom)}</b>` : `<ul class="parcours"><li><i class="pt dep"></i><b>${html(etat.depart.nom)}</b></li>
+      ${etapes.map((s, i) => `<li data-b="${genre(s)}"><i class="num">${i + 1}</i><button class="nom" data-v="${i}">${html(titre(s))}</button><small>km ${km(place(s))}</small><button class="oter" data-x="${i}" aria-label="Retirer l'étape ${html(titre(s))}">✕</button></li>`).join('')}
+      <li><i class="pt arr"></i><b>${html(etat.arrivee.nom)}</b></li></ul>`;
+    document.body.classList.toggle('etapes', etapes.length > 0);
+    $('resume').innerHTML = `<div>${noms}<span>${km(trajet.distance)} km · ${duree(trajet.duree)}${plus}</span></div><button class="second" id="modifier">Modifier</button>`;
     $('modifier').onclick = effacerTrajet;
+    $('resume').querySelectorAll('[data-v]').forEach(b => { b.onclick = () => { const s = etapes[+b.dataset.v]; carte.setView([s.la, s.lo], Math.max(carte.getZoom(), 12)); fiche(s); }; });
+    $('resume').querySelectorAll('[data-x]').forEach(b => { b.onclick = () => basculer(etapes[+b.dataset.x]); });
   }
   dessiner();
 }
@@ -346,10 +405,10 @@ function dire(t, ms = 6000) { $('message').textContent = t; $('message').hidden 
 function taire() { clearTimeout(fin); $('message').hidden = true; }
 $('message').onclick = taire;
 function montrerRubrique() {
-  document.querySelectorAll('#rubriques button').forEach(b => b.setAttribute('aria-selected', b.dataset.r === etat.rubrique));
+  document.querySelectorAll('#rubriques [data-r]').forEach(b => b.setAttribute('aria-selected', b.dataset.r === etat.rubrique));
   document.querySelectorAll('#filtres [data-b]').forEach(b => { b.hidden = (b.dataset.b in etat.types) !== nuit(); });
 }
-document.querySelectorAll('#rubriques button').forEach(b => { b.onclick = () => { etat.rubrique = b.dataset.r; garder(); montrerRubrique(); dessiner(); $('liste').scrollTop = 0; }; });
+document.querySelectorAll('#rubriques [data-r]').forEach(b => { b.onclick = () => { etat.rubrique = b.dataset.r; garder(); montrerRubrique(); dessiner(); $('liste').scrollTop = 0; }; });
 montrerRubrique();
 document.querySelectorAll('#filtres [data-b]').forEach(b => {
   const choix = b.dataset.b in etat.types ? etat.types : etat.marques;
