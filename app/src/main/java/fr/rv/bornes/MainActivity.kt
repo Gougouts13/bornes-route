@@ -172,6 +172,11 @@ class MainActivity : AppCompatActivity() {
             if (url.startsWith("https://www.google.com/maps/dir/")) runOnUiThread { ouvrir(Uri.parse(url)) }
         }
 
+        /** Menu de partage d'Android : SMS, WhatsApp, courriel… */
+        @JavascriptInterface fun partager(texte: String) = runOnUiThread {
+            startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, texte), "Partager le trajet"))
+        }
+
         /** Partage vers l'appli Tesla, qui transmet la destination à la voiture ; sinon, menu de partage. */
         @JavascriptInterface fun partagerTesla(texte: String) = runOnUiThread {
             val envoi = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, texte)

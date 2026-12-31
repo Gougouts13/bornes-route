@@ -88,11 +88,12 @@ function lister(l, compte) {
       return `<button class="site${e ? ' etape' : ''}" data-i="${i}" data-b="${genre(x.s)}"><span class="km">${km(x.pos)}<small>km</small></span>
         <span class="txt"><b><i class="marque"></i>${html(titre(x.s))}</b>${x.s.b === 'hotel' && x.s.a ? `<span class="lieu">${html(x.s.a)}</span>` : x.s.b === 'autres' && x.s.o ? `<span class="lieu">${html(x.s.o)}</span>` : x.s.y ? `<span class="lieu">${html(nomPays(x.s.y))}</span>` : ''}<span>${points(c)} · à ${km(x.ecart)} km de la route</span></span>${e ? '<em>Étape</em>' : ''}</button>`;
     }).join('') : '<p class="vide">Aucune borne à cette distance de la route. Élargissez la recherche ci-dessus, ou réactivez un filtre.</p>') +
-    '<div class="pied"><button class="principal" id="partir">Ouvrir le trajet dans Google Maps</button><button class="tesla" id="versTesla">Envoyer à ma Tesla</button></div>';
+    '<div class="pied"><button class="principal" id="partir">Google Maps</button><button class="tesla" id="versTesla">Tesla</button><button class="second" id="partager">Partager</button></div>';
   $('liste').hidden = false;
   $('largeur').onchange = e => { etat[nuit() ? 'largeurNuit' : 'largeur'] = +e.target.value; garder(); dessiner(); };
   $('partir').onclick = partir;
   $('versTesla').onclick = panneauTesla;
+  $('partager').onclick = () => Android.partager(lienTrajet());
   $('liste').querySelectorAll('.site').forEach(b => { b.onclick = () => { const x = l[+b.dataset.i]; carte.setView([x.s.la, x.s.lo], Math.max(carte.getZoom(), 12)); fiche(x.s, x); }; });
 }
 
@@ -123,21 +124,26 @@ function fiche(s) {
   $('fermer').onclick = fermerFiche;
   $('yaller').onclick = () => Android.yAller(s.la, s.lo, titre(s));
   $('teslaUn').onclick = () => Android.partagerTesla(lienTesla(s));
-  if (base) $('etape').onclick = async () => {
-    const avant = etapes;
-    if (!e && etapes.length >= 9) return dire('Google Maps accepte 9 étapes au maximum.');
-    etapes = e ? etapes.filter(x => x !== s) : [...etapes, s];
-    const rang = new Map(etapes.map(x => [x, Calculs.projeter(x.la, x.lo, base.c, base.cum).pos]));
-    etapes.sort((a, b) => rang.get(a) - rang.get(b));
-    fermerFiche();
-    try { const n = ++numero; const t = await itineraire(etapes, base.moteur);
-      // Une étape à l'étranger change de calculateur : on refait aussi le trajet direct, pour un détour comparable.
-      const b = t.moteur === base.moteur ? base : await itineraire([], t.moteur);
-      if (n !== numero) return; base = b; trajet = t; }
-    catch (x) { etapes = avant; dire("Trajet non recalculé : " + x.message); }
-    tracer();
-  };
+  if (base) $('etape').onclick = () => { fermerFiche(); basculer(s); };
 }
+// Ajoute ou retire une étape, puis recalcule le trajet.
+async function basculer(s) {
+  const avant = etapes, e = etapes.includes(s);
+  if (!e && etapes.length >= 9) return dire('Google Maps accepte 9 étapes au maximum.');
+  const n = ++numero;
+  etapes = (e ? etapes.filter(x => x !== s) : [...etapes, s]).sort((a, b) => place(a) - place(b));
+  tracer();                                              // l'étape s'affiche tout de suite, le détour suit
+  dire('Calcul du trajet…', 45000);
+  try {
+    const t = await itineraire(etapes, base.moteur);
+    // Une étape à l'étranger change de calculateur : on refait aussi le trajet direct, pour un détour comparable.
+    const b = t.moteur === base.moteur ? base : await itineraire([], t.moteur);
+    if (n !== numero) return;
+    base = b; trajet = t; taire();
+  } catch (x) { if (n !== numero) return; etapes = avant; dire('Trajet non recalculé : ' + x.message); }
+  tracer();
+}
+const place = x => Calculs.projeter(x.la, x.lo, base.c, base.cum).pos;
 
 /* ---------- Tesla ---------- */
 const lienTesla = x => `https://maps.google.com/?q=${(x.lat ?? x.la).toFixed(6)},${(x.lon ?? x.lo).toFixed(6)}`;
@@ -372,9 +378,15 @@ function tracer() {
   traceFond.setLatLngs(pts); trace.setLatLngs(pts);
   if (actif) {
     for (const l of [etat.depart, etat.arrivee]) L.circleMarker([l.lat, l.lon], { radius: 8, color: '#0e3b43', weight: 4, fillColor: '#fff', fillOpacity: 1 }).addTo(bouts);
-    const plus = etapes.length ? ` · ${etapes.length} étape${etapes.length > 1 ? 's' : ''} (détour +${Math.max(0, Math.round((trajet.duree - base.duree) / 60))} min)` : '';
-    $('resume').innerHTML = `<div><b>${html(etat.depart.nom)} → ${html(etat.arrivee.nom)}</b><span>${km(trajet.distance)} km · ${duree(trajet.duree)}${plus}</span></div><button class="second" id="modifier">Modifier</button>`;
+    const plus = etapes.length ? ` · ${etapes.length} étape${etapes.length > 1 ? 's' : ''} (+${Math.max(0, Math.round((trajet.duree - base.duree) / 60))} min)` : '';
+    const noms = !etapes.length ? `<b>${html(etat.depart.nom)} → ${html(etat.arrivee.nom)}</b>` : `<ul class="parcours"><li><i class="pt dep"></i><b>${html(etat.depart.nom)}</b></li>
+      ${etapes.map((s, i) => `<li data-b="${genre(s)}"><i class="num">${i + 1}</i><button class="nom" data-v="${i}">${html(titre(s))}</button><small>km ${km(place(s))}</small><button class="oter" data-x="${i}" aria-label="Retirer l'étape ${html(titre(s))}">✕</button></li>`).join('')}
+      <li><i class="pt arr"></i><b>${html(etat.arrivee.nom)}</b></li></ul>`;
+    document.body.classList.toggle('etapes', etapes.length > 0);
+    $('resume').innerHTML = `<div>${noms}<span>${km(trajet.distance)} km · ${duree(trajet.duree)}${plus}</span></div><button class="second" id="modifier">Modifier</button>`;
     $('modifier').onclick = effacerTrajet;
+    $('resume').querySelectorAll('[data-v]').forEach(b => { b.onclick = () => { const s = etapes[+b.dataset.v]; carte.setView([s.la, s.lo], Math.max(carte.getZoom(), 12)); fiche(s); }; });
+    $('resume').querySelectorAll('[data-x]').forEach(b => { b.onclick = () => basculer(etapes[+b.dataset.x]); });
   }
   dessiner();
 }

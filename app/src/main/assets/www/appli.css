@@ -29,6 +29,21 @@ header{position:relative;z-index:1100;padding:8px 12px;border-bottom:1px solid v
 #resume div{flex:1;min-width:0}
 #resume b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #resume span{color:var(--gris);font-size:14px}
+#resume .parcours{list-style:none;margin:0 0 4px;padding:0;max-height:160px;overflow:auto}
+.etapes #resume{position:relative}
+.etapes #resume>div{padding-bottom:6px}
+.etapes #resume span{display:block;padding-right:100px}
+.etapes #modifier{position:absolute;right:0;bottom:0;min-height:36px}
+.etapes #liste{height:36%}
+.parcours li:last-child{position:sticky;bottom:0;background:#fff}
+.parcours li{display:flex;align-items:center;gap:8px;min-height:32px}
+.parcours .pt{margin:0 5px}
+.parcours b,.parcours .nom{flex:1;min-width:0;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0}
+.parcours small{color:var(--gris);white-space:nowrap}
+.parcours .num{flex:none;width:21px;height:21px;border-radius:50%;background:var(--c);color:#fff;font:700 12px/21px Roboto,sans-serif;text-align:center}
+.parcours [data-b=lidl] .num{color:#1c1c1c}
+.parcours button{min-height:32px}
+.parcours .oter{flex:none;width:44px;color:var(--gris)}
 #version{width:100%;margin-top:8px;border-radius:10px;background:#fff3cd;color:#5c4300;font-weight:600;padding:0 12px}
 #rubriques{display:flex;margin-top:8px;background:var(--fond);border-radius:10px;padding:3px}
 #rubriques button{flex:auto;font-size:15px;white-space:nowrap;border-radius:8px;color:var(--gris);min-height:42px;padding:0 4px}
@@ -69,8 +84,8 @@ select{border:1px solid var(--trait);border-radius:8px;height:44px;padding:0 8px
 .vide{padding:20px 16px;color:var(--gris)}
 .site .lieu{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #fiche a{color:#0066b3}
-.pied{padding:12px 14px;display:flex;flex-direction:column;gap:8px}
-.pied button{flex:none}
+.pied{position:sticky;bottom:0;z-index:2;background:#fff;border-top:1px solid var(--trait);padding:8px 14px;display:flex;gap:8px}
+.pied button{flex:auto}
 .tesla{background:var(--tesla);color:#fff;border-radius:10px;font-weight:600;min-height:46px;padding:0 14px}
 .arret{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--trait)}
 .arret div{flex:1;min-width:0}
