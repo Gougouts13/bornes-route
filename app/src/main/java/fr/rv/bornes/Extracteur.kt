@@ -9,13 +9,14 @@ import kotlin.math.floor
 import kotlin.math.hypot
 
 /**
- * Extrait de la base nationale IRVE (CSV data.gouv.fr) les sites Tesla de 100 kW et plus, tous les sites Lidl,
+ * Extrait de la base nationale IRVE (CSV data.gouv.fr) les sites Tesla de 100 kW et plus, les sites Lidl de plus de 22 kW,
  * les autres enseignes de 100 à 175 kW (Leclerc compris), et les hébergements ayant une borne lente (50 kW au plus) pour la nuit.
  * Aucune dépendance Android : le même code sert dans l'appli et pour fabriquer bornes.json.
  */
 object Extracteur {
     const val PUISSANCE_MINI = 100.0
     const val PUISSANCE_MAXI_AUTRES = 175.0
+    const val PUISSANCE_LENTE = 22
     const val PUISSANCE_MAXI_NUIT = 50.0
     private const val RAYON_SITE_M = 150.0
 
@@ -223,6 +224,13 @@ object Extracteur {
                     if (c[0] == "hotel") { type = c[7]; tel = c[8]; web = c[9] }
                 })
         }
+        // Lidl : pas de borne lente. Retirées ici seulement, pour que le complément ne ramène pas un site déjà écarté.
+        for (s in sites) if (s.marque == "lidl") {
+            // 20 kW est une prise CCS lente : ce qui reste non déclaré à côté est de l'alternatif, encore plus lent.
+            val lent = 20 in s.puissances
+            s.puissances.keys.removeAll { it in 1..PUISSANCE_LENTE || (it == 0 && lent) }
+        }
+        sites.removeAll { it.marque == "lidl" && it.puissances.isEmpty() }
         for (m in listOf("tesla", "autres", "lidl"))
             check(sites.any { it.marque == m }) { "Aucune borne $m dans le fichier reçu" }
 

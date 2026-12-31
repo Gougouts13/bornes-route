@@ -35,7 +35,7 @@ class ExtracteurTest {
 
     @Test fun puissanceDoublonsEtRegroupement() {
         assertEquals(3, nb(ex("")))
-        assertEquals("Lidl de toute puissance", 4, nb(ex("LIDL,LIDL,LIDL,Lidl X,r,22,44.0,4.0,FRLDL9\n")))
+        assertEquals("Lidl 22 kW ignoré", 3, nb(ex("LIDL,LIDL,LIDL,Lidl X,r,22,44.0,4.0,FRLDL9\n")))
         for ((kw, n) in listOf(60 to 3, 99 to 3, 100 to 4, 175 to 4, 176 to 3, 350 to 3))
             assertEquals("Autres $kw kW", n, nb(ex("Izivia,Izivia,X,Fast,r,$kw,44.0,4.0,FRIZV9\n")))
         assertTrue("même site regroupé", ex("LIDL,LIDL,LIDL,Lidl Lyon,rue B,120,45.8001,4.8,FRLDL002\n").contains("\"120\":2"))
@@ -48,7 +48,10 @@ class ExtracteurTest {
         assertFalse("plus de catégorie Leclerc", leclerc.contains("\"b\":\"leclerc\""))
         assertTrue("Leclerc rangé dans Autres", leclerc.contains("\"b\":\"autres\",\"n\":\"E.Leclerc Massy\""))
         val lidl = ex("", comp = "lidl;52.5;13.4;Berlin;Hauptstr. 1, Berlin;6;22:2/150:4;DE;Lidl;1;OSM")
-        assertTrue(lidl.contains("\"p\":{\"22\":2,\"150\":4}") && lidl.contains("\"y\":\"DE\""))
+        assertFalse("Lidl lent écarté sans revenir par le complément", ex("LIDL,LIDL,LIDL,Lidl X,r,22,44.0,4.0,FRLDL9\n", comp = "lidl;44.0;4.0;Lidl X;r;2;0:2;FR;Lidl;0;OSM").contains("Lidl X"))
+        assertFalse(ex("", comp = "lidl;38.0;23.0;Grèce;r;3;0:1/20:2;GR;Lidl;1;OSM").contains("Grèce"))
+        assertTrue("puissance inconnue gardée", ex("", comp = "lidl;52.5;13.4;Berlin;r;2;0:2/22:1;DE;Lidl;1;OSM").contains("\"p\":{\"0\":2}"))
+        assertTrue(lidl.contains("\"p\":{\"150\":4}") && lidl.contains("\"y\":\"DE\""))
         assertEquals("déjà connu", 3, nb(ex("", comp = "tesla;45.701;4.8;SC;Lyon;8;250")))
         assertTrue(ex("", comp = "tesla;52.5;13.4;Berlin;Berlin;8;250;DE").contains("\"y\":\"DE\""))
         assertFalse(ex("").contains("\"y\":"))
@@ -68,7 +71,7 @@ class ExtracteurTest {
         val h = "X,X,X,Hôtel Aquilon - 5,r,22,44.0,4.0,FRHOT001\n"
         assertTrue(ex(h).contains("\"k\":\"hotel\""))
         assertTrue("hôtel sans puissance déclarée gardé", ex(h.replace(",22,", ",0,")).contains("\"p\":{\"0\":1}"))
-        assertEquals("Lidl 22 kW n'est pas un hôtel", 3 + 1, nb(ex("LIDL,LIDL,LIDL,Lidl Hôtel,r,22,44.0,4.0,FRLDL7\n")))
+        assertEquals("Lidl 22 kW n'est pas un hôtel", 3, nb(ex("LIDL,LIDL,LIDL,Lidl Hôtel,r,22,44.0,4.0,FRLDL7\n")))
         assertEquals("charge rapide rangée dans Autres", 4, nb(ex(h.replace(",22,", ",150,"))))
         assertFalse(ex(h.replace(",22,", ",150,")).contains("\"b\":\"hotel\""))
         val osm = listOf(Extracteur.Hebergement(44.0008, 4.0, "hotel", "Campanile", "01", ""), Extracteur.Hebergement(44.001, 4.0, "hotel", "Aquilon", "02", ""))

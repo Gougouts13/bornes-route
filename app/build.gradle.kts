@@ -18,8 +18,8 @@ android {
         applicationId = "fr.rv.bornes"
         minSdk = 26
         targetSdk = 35
-        versionCode = 8
-        versionName = "1.7"
+        versionCode = 9
+        versionName = "1.8"
         // Dépôt GitHub où sont publiées les nouvelles versions (étiquette « v<versionCode> »)
         buildConfigField("String", "DEPOT", "\"Gougouts13/bornes-route\"")
     }

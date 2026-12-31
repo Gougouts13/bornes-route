@@ -66,7 +66,7 @@ function dessiner() {
     groupes.addLayers(v.map(([s, c]) => marqueur(s, c)));
   } else {
     const compte = new Map(v);
-    for (const e of etapes) if (!compte.has(e)) compte.set(e, Calculs.retenus(e, Infinity));
+    for (const e of etapes) if (!compte.has(e)) compte.set(e, Calculs.retenus(e, Infinity, -1));
     // Les étapes choisies restent listées, même hors du filtre de distance.
     const libres = [...compte.keys()].filter(s => !etapes.includes(s));
     const l = [...Calculs.surTrajet(libres, base.c, base.cum, nuit() ? etat.largeurNuit : etat.largeur),
@@ -168,8 +168,8 @@ function reglages() {
   for (const s of donnees.sites) if (retenus(s)) nb[s.b]++;
   ouvrirFiche(`<h2>Réglages</h2>
     <label>Autres : jusqu'à<select id="max"><option value="150">150 kW</option><option value="175">175 kW</option></select></label>
-    <label>Lidl : à partir de<select id="lidlMin"><option value="0">Toutes</option><option value="50">50 kW</option><option value="100">100 kW</option></select></label>
-    <p class="gris">« Autres » regroupe toutes les enseignes de 100 à 175 kW, Leclerc compris. Un « ? » sur la carte : puissance non déclarée. Les Superchargeurs Tesla (souvent 250 kW) restent tous affichés tant que le bouton Tesla est actif.</p>
+    <label>Lidl<select id="lidlMin"><option value="0">Plus de 22 kW</option><option value="50">50 kW</option><option value="100">100 kW</option><option value="-1">Aussi puissance inconnue</option></select></label>
+    <p class="gris">« Autres » regroupe toutes les enseignes de 100 à 175 kW, Leclerc compris. Les bornes Lidl de 22 kW et moins sont retirées. Un « ? » sur la carte : puissance non déclarée. Les Superchargeurs Tesla (souvent 250 kW) restent tous affichés tant que le bouton Tesla est actif.</p>
     <p class="note">Avec ce réglage : ${nb.tesla} sites Tesla en Europe, dont ${donnees.sites.filter(s => s.b === 'tesla' && !s.y).length} en France.<br>${nb.lidl} sites Lidl en Europe, dont ${donnees.sites.filter(s => s.b === 'lidl' && !s.y && retenus(s)).length} en France.<br>${nb.autres} autres sites en France.<br>Et ${nb.hotel} hôtels, campings et autres hébergements.<br>Liste du ${donnees.date.split('-').reverse().join('/')}.</p>
     <div class="actions"><button class="principal" id="maj">Mettre les bornes à jour</button><button class="second" id="fermer">Fermer</button></div>`);
   $('max').value = String(etat.max);

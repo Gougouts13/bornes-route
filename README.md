@@ -2,7 +2,7 @@
 
 Application Android (8 ou plus) qui montre les bornes de recharge le long d'un trajet :
 
-- **Recharge rapide** : Superchargeurs Tesla et bornes Lidl (toutes puissances) en Europe ; « Autres » : toutes les autres enseignes de 100 à 175 kW en France, Leclerc compris ;
+- **Recharge rapide** : Superchargeurs Tesla et bornes Lidl (plus de 22 kW) en Europe ; « Autres » : toutes les autres enseignes de 100 à 175 kW en France, Leclerc compris ;
 - **Hôtels et campings** : hébergements en France avec une borne pour la nuit ;
 - adresses de départ et d'arrivée gardées en mémoire sur le téléphone, effaçables une par une ou toutes ;
 - étapes, détour en minutes, plus long tronçon sans borne ;

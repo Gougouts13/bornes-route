@@ -1,12 +1,15 @@
 'use strict';
 // Calculs purs (sans carte ni réseau).
 const Calculs = {
-  // Points de charge retenus pour un site. Autres : de 100 kW à `max` ; Lidl : toutes, à partir de `lidlMin` (0 = puissance non déclarée).
+  // Points de charge retenus pour un site. Autres : de 100 kW à `max` ; Lidl : à partir de `lidlMin`.
+  // `lidlMin` 0 : plus de 22 kW, ou puissance inconnue mais prise CCS déclarée ; -1 : aussi toutes les puissances inconnues.
   // Tesla ne déclare que du 250 kW : ses bornes ne sont pas plafonnées, on les masque avec le bouton Tesla.
   retenus(site, max, lidlMin = 0) {
     let nb = 0, kw = 0, sortes = 0;
     // Hébergement : bornes lentes ; 0 = puissance non déclarée.
-    if (site.b === 'hotel' || (site.b === 'lidl' && !lidlMin)) { for (const [p, n] of Object.entries(site.p)) { nb += n; kw = Math.max(kw, +p); sortes++; } return { nb, kw, mixte: sortes > 1 }; }
+    if (site.b === 'hotel' || (site.b === 'lidl' && lidlMin <= 0)) {
+      if (site.b === 'lidl' && !lidlMin && !site.ccs && !Object.keys(site.p).some(p => +p)) return null;
+      for (const [p, n] of Object.entries(site.p)) { nb += n; kw = Math.max(kw, +p); sortes++; } return { nb, kw, mixte: sortes > 1 }; }
     for (const [p, n] of Object.entries(site.p)) {
       const v = +p;
       if (site.b === 'lidl' ? v < lidlMin : v < 100 || (site.b !== 'tesla' && v > max)) continue;
