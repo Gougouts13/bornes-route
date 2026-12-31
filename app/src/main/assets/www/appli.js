@@ -9,7 +9,7 @@ const html = t => String(t ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)}
 const km = m => m < 9950 ? (m / 1000).toFixed(1).replace('.', ',') : String(Math.round(m / 1000));
 const duree = s => { const m = Math.round(s / 60); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`; };
 
-const etat = Object.assign({ marques: { tesla: true, lidl: true, autres: true }, max: 175, lidlMin: 0, largeur: 2000, rubrique: 'route', types: { hotel: true, camping: true, autre: true }, largeurNuit: 5000, depart: null, arrivee: null, trajet: null },
+const etat = Object.assign({ marques: { tesla: true, lidl: true, autres: true }, max: 175, lidlMin: 0, largeur: 2000, rubrique: 'route', types: { hotel: true, camping: true, autre: true }, largeurNuit: 5000, depart: null, arrivee: null, trajet: null, lieux: null },
   JSON.parse(localStorage.getItem('etat') || '{}'));
 if (etat.max > 175) etat.max = 175;
 etat.marques = { tesla: etat.marques.tesla, lidl: etat.marques.lidl, autres: etat.marques.autres ?? true };   // avant la 1.5 : Leclerc à part
@@ -248,22 +248,52 @@ async function chercherPartout(q) {
   return [...(f.value || []), ...(e.value || [])].map((x, i) => [exact(x), i, x]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2])
     .filter(x => { const k = x.nom + x.detail; return !vus.has(k) && vus.add(k); }).slice(0, 7);
 }
+// Adresses déjà utilisées, de la plus récente à la plus ancienne. « Ma position » change : on ne la garde pas.
+const memeLieu = (a, b) => Math.abs(a.lat - b.lat) < 1e-4 && Math.abs(a.lon - b.lon) < 1e-4;
+function memoriser(...lieux) {
+  for (const x of lieux) if (x && x.nom !== 'Ma position') etat.lieux = [x, ...etat.lieux.filter(y => !memeLieu(x, y))].slice(0, 30);
+}
+if (!etat.lieux) { etat.lieux = []; memoriser(etat.depart, etat.arrivee); }
+function connus(cote, q) {
+  const autre = etat[cote === 'depart' ? 'arrivee' : 'depart'], s = simple(q);
+  return etat.lieux.filter(x => !(autre && memeLieu(x, autre)) && (!s || (' ' + simple(x.nom + ' ' + (x.detail || ''))).includes(' ' + s)));
+}
+// `q` vide : toutes les adresses gardées ; sinon celles qui correspondent, puis les réponses du service d'adresses.
+function proposer(cote, q, trouves = []) {
+  const c = $(cote), p = $('propositions'), gardes = connus(cote, q).slice(0, q ? 3 : 30);
+  const l = [...gardes, ...trouves.filter(x => !gardes.some(y => memeLieu(x, y)))];
+  const bas = !q && (c.value || gardes.length);
+  if (!l.length && !bas) { p.hidden = true; return; }
+  p.innerHTML = l.map((x, i) => `<li data-i="${i}"><div>${i < gardes.length ? '<i>↺</i>' : ''}${html(x.nom)}<small>${html(x.detail)}</small></div>${i < gardes.length ? `<button type="button" data-o="${i}" aria-label="Oublier ${html(x.nom)}">✕</button>` : ''}</li>`).join('') +
+    (bas ? `<li class="bas">${c.value ? '<button type="button" id="vider">Vider le champ</button>' : ''}${gardes.length ? '<button type="button" id="oublier">Tout oublier</button>' : ''}</li>` : '');
+  p.style.top = c.parentElement.offsetTop + c.parentElement.offsetHeight + 'px';
+  if (p.hidden) p.scrollTop = 0;
+  p.hidden = false;
+  p.querySelectorAll('[data-i]').forEach(li => { li.onclick = () => { choisir(cote, l[+li.dataset.i]); if (cote === 'depart' && !etat.arrivee) $('arrivee').focus(); else c.blur(); }; });
+  p.querySelectorAll('[data-o]').forEach(b => { b.onclick = ev => { ev.stopPropagation(); const x = l[+b.dataset.o]; etat.lieux = etat.lieux.filter(y => y !== x); garder(); proposer(cote, q, trouves); }; });
+  if ($('vider')) $('vider').onclick = () => { choisir(cote, null); c.focus(); proposer(cote, ''); };
+  if ($('oublier')) $('oublier').onclick = () => {
+    if (!$('oublier').dataset.sur) { $('oublier').dataset.sur = 1; $('oublier').textContent = 'Confirmer : tout oublier'; return; }
+    etat.lieux = []; garder(); proposer(cote, '');
+  };
+}
+// Toucher la liste ne ferme pas le clavier ; toucher ailleurs ferme la liste.
+$('propositions').onmousedown = e => e.preventDefault();
+document.addEventListener('pointerdown', e => { if (!e.target.closest('#propositions, .champ input')) $('propositions').hidden = true; }, true);
 for (const cote of ['depart', 'arrivee']) {
   const c = $(cote);
   c.oninput = () => {
-    etat[cote] = null; clearTimeout(minuterie); $('propositions').hidden = true;
+    etat[cote] = null; clearTimeout(minuterie);
     const q = c.value.trim();
+    proposer(cote, q);
     if (q.length < 3) return;
     minuterie = setTimeout(async () => {
       let l; try { l = await chercherPartout(q); } catch { return; }
-      if (c.value.trim() !== q || document.activeElement !== c || !l.length) return;
-      $('propositions').innerHTML = l.map((x, i) => `<li data-i="${i}">${html(x.nom)}<small>${html(x.detail)}</small></li>`).join('');
-      $('propositions').style.top = c.parentElement.offsetTop + c.parentElement.offsetHeight + 'px';
-      $('propositions').hidden = false;
-      $('propositions').querySelectorAll('li').forEach(li => { li.onclick = () => { choisir(cote, l[+li.dataset.i]); if (cote === 'depart' && !etat.arrivee) $('arrivee').focus(); else c.blur(); }; });
+      if (c.value.trim() !== q || document.activeElement !== c) return;
+      proposer(cote, q, l);
     }, 300);
   };
-  c.onfocus = () => c.select();
+  c.onfocus = () => { clearTimeout(minuterie); c.select(); proposer(cote, ''); };
 }
 function choisir(cote, lieu) { etat[cote] = lieu; $(cote).value = lieu ? lieu.nom : ''; $('propositions').hidden = true; garder(); }
 
@@ -317,6 +347,7 @@ $('recherche').onsubmit = async ev => {
     const t = await itineraire([]);
     if (n !== numero) return;
     base = trajet = t; etapes = []; envoyes = [];
+    memoriser(etat.depart, etat.arrivee);
     garder(); taire(); tracer(); $('liste').scrollTop = 0;
     carte.fitBounds(trace.getBounds(), { padding: [30, 30] });
   } catch (e) { dire('Trajet impossible : ' + e.message + '.'); }

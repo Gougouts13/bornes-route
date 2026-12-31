@@ -2,7 +2,7 @@ name: Bornes et APK
 # Télécharge les sources, teste et compile un APK non signé ; résultats dans les branches « sources-lidl » et « resultat ».
 on:
   push:
-    branches: [version-1.5]
+    branches: ['version-*']
   workflow_dispatch:
 concurrency: {group: "apk-${{ github.ref }}", cancel-in-progress: true}
 permissions:

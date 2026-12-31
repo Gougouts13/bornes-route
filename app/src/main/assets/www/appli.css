@@ -17,7 +17,12 @@ header{position:relative;z-index:1100;padding:8px 12px;border-bottom:1px solid v
 #calculer:disabled{opacity:.6}
 .second{border:1px solid var(--trait);border-radius:10px;padding:0 14px}
 #propositions{position:absolute;left:12px;right:12px;top:112px;margin:0;padding:0;list-style:none;background:#fff;border:1px solid var(--trait);border-radius:10px;box-shadow:0 8px 24px #0003;max-height:50vh;overflow:auto}
-#propositions li{padding:12px 14px;border-bottom:1px solid var(--trait)}
+#propositions li{display:flex;align-items:center;border-bottom:1px solid var(--trait)}
+#propositions li div{flex:1;min-width:0;padding:12px 14px}
+#propositions i{font-style:normal;color:var(--vert);margin-right:8px}
+#propositions [data-o]{flex:none;width:52px;align-self:stretch;color:var(--gris);font-size:18px}
+#propositions .bas{position:sticky;bottom:0;background:var(--fond)}
+#propositions .bas button{flex:1;color:var(--vert);font-weight:600;font-size:14px;min-height:48px}
 #propositions li:last-child{border:0}
 #propositions small{display:block;color:var(--gris)}
 #resume{display:flex;align-items:center;gap:10px}
